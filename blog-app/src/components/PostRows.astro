@@ -51,6 +51,12 @@ const {
   .post-empty > span { font: 2rem var(--font-mono); color: var(--color-orange); }
   .post-empty h2 { margin: 16px 0 8px; font-size: 1.55rem; }
   .post-empty p { margin: 0; color: var(--color-muted); }
+  /* 네 칸이면 제목 칸이 너무 좁아지는 폭: 그림 옆에 분류, 제목, 날짜를 차례로 쌓는다 */
+  @media (min-width: 761px) and (max-width: 1000px) {
+    .post-rows article { grid-template-columns: 12rem minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 12px 32px; }
+    .post-rows__thumb { grid-row: 1 / -1; align-self: start; }
+    .post-rows__category { display: flex; flex-wrap: wrap; }
+  }
   @media (max-width: 760px) {
     .post-rows article { grid-template-columns: 1fr; gap: 12px; padding: 28px 0; }
     .post-rows__category { display: flex; flex-wrap: wrap; }
