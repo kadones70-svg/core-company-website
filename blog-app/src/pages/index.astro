@@ -19,6 +19,7 @@ const featuredTitleFontStack = featured?.data.titleFont ? TITLE_FONT_STACKS[feat
   title="AI와 IoT를 현장에 적용하는 방법 | Core Company Blog"
   description="숙박·오피스·중소기업 운영자를 위한 AI, IoT, 자동화 도입 기준과 실무 가이드"
   canonicalPath="/blog/"
+  image="/assets/images/og-main.jpg"
 >
   <main id="main-content" data-pagefind-ignore>
 
@@ -26,7 +27,7 @@ const featuredTitleFontStack = featured?.data.titleFont ? TITLE_FONT_STACKS[feat
     <section class="hero section-shell" aria-labelledby="hero-title">
       <div class="hero__text">
         <p class="eyebrow">CORE COMPANY EDITORIAL · 2026</p>
-        <h1 id="hero-title">AI와 IoT를<br />현장에 적용하는 방법</h1>
+        <h1 id="hero-title">AI와 IoT를 <br />현장에 적용하는 방법</h1>
         <p class="hero__desc">숙박·오피스·중소기업 운영자가 기술을 도입하기 전에 확인해야 할 기준을, 실제 업무 흐름과 공간 관점에서 쉽게 정리합니다.</p>
         <div class="hero__chips">
           <span class="chip">기술보다 운영 문제를 먼저</span>
@@ -124,10 +125,6 @@ const featuredTitleFontStack = featured?.data.titleFont ? TITLE_FONT_STACKS[feat
             <span class="trust__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9a8 8 0 1 1 0 6"/><path d="M4 4v6h6"/><path d="M12 8v4l3 2"/></svg></span>
             <div><h3>수정 이력을 남깁니다</h3><p>언제 무엇을 누가 고쳤는지 글 안에 투명하게 기록합니다.</p></div>
           </div>
-          <div class="trust__item reveal">
-            <span class="trust__icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            <div><h3>사람이 검수합니다</h3><p>AI가 초안을 돕고, 공개 전에는 사람이 검토·승인합니다.</p></div>
-          </div>
         </div>
       </div>
     </section>
@@ -193,9 +190,10 @@ const featuredTitleFontStack = featured?.data.titleFont ? TITLE_FONT_STACKS[feat
 
   /* TRUST BAND */
   .trust { margin-top: clamp(32px, 5vw, 56px); border-top: 1px solid var(--color-border); background: linear-gradient(180deg, #fbe8da, #f6dac8); }
-  .trust__inner { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; padding-block: clamp(40px, 5vw, 56px); }
-  .trust__head { grid-column: 1 / -1; max-width: 42ch; }
+  .trust__inner { display: grid; gap: 26px; padding-block: clamp(40px, 5vw, 56px); }
+  .trust__head { max-width: 42ch; }
   .trust__head h2 { margin: 10px 0 0; font-size: clamp(1.5rem, 2.3vw, 1.9rem); }
+  .trust__items { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
   .trust__item { display: flex; gap: 14px; }
   .trust__icon { flex: none; width: 44px; height: 44px; border-radius: 12px; background: #fff; display: flex; align-items: center; justify-content: center; color: var(--color-orange); }
   .trust__item h3 { margin: 0; font-size: 1.05rem; }
@@ -209,7 +207,8 @@ const featuredTitleFontStack = featured?.data.titleFont ? TITLE_FONT_STACKS[feat
     .featured { grid-template-columns: 1fr; }
     .featured__media { min-height: 0; aspect-ratio: 16 / 9; }
     .cat-grid, .pick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .trust__inner { grid-template-columns: 1fr; gap: 20px; }
+    .trust__inner { gap: 20px; }
+    .trust__items { grid-template-columns: 1fr; gap: 20px; }
   }
   @media (max-width: 560px) {
     .hero h1 br { display: none; }

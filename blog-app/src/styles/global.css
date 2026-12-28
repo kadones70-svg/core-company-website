@@ -451,6 +451,8 @@ body {
   color: var(--color-ink);
   font-size: 1rem;
   line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
   -webkit-font-smoothing: antialiased;
 }
 
