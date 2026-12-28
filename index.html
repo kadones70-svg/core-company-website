@@ -129,13 +129,18 @@ label{font-size:14px}
 .hero-art>.hero-image{border-radius:28px;object-fit:cover}
 .hero-art>.hero-image-caption{border-radius:14px;animation:captionGlow 4s ease-in-out infinite}
 @keyframes captionGlow{0%,100%{box-shadow:0 0 0 rgba(232,98,10,0)}50%{box-shadow:0 0 18px rgba(232,98,10,.45)}}
-/* 메인 쇼케이스. 정지 그림은 3D와 같은 식으로 놓는다(main.js size) */
+/* 메인 쇼케이스. 첫 장면 그림 위에 같은 크기의 영상을 얹는다. 영상은 5:6 */
 .space-map.hero-art{--cap:20px;height:575px;min-height:0;container-type:size;background:#111112}
-.hero-art>.hero-image.hero-still{inset:auto;left:50%;top:calc(50% - var(--cap)/2);width:calc(min(100cqw/17.3,(100cqh - var(--cap))/20)*27);height:auto;max-width:none;aspect-ratio:1;object-fit:fill;border-radius:0;transform:translate(-50%,-50%)}
+.hero-art>.hero-film{position:absolute;inset:0;z-index:1;display:block}
+.hero-film>img,.hero-film>video{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:0;object-fit:cover}
+.hero-film>video{opacity:0;transition:opacity .6s ease}
+.hero-film>video.on{opacity:1}
+/* 자리가 5:6이 아닌 폭: 방이 잘리지 않게 전체를 위쪽에 맞추고(온실이 캡션에서 떨어진다) 가장자리를 바탕에 녹인다 */
+@media(max-width:1279px){.hero-art>.hero-film{inset:0 auto auto 50%;width:min(100cqw,83.333cqh);aspect-ratio:5/6;transform:translateX(-50%);-webkit-mask:linear-gradient(0deg,transparent,#000 7%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(0deg,transparent,#000 7%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}}
+@media(min-width:561px) and (max-width:900px){.space-map.hero-art{background:radial-gradient(56% 78% at 50% 56%,#2b2828 30%,#1b1a1b 68%,#111112)}}
 @media(min-width:901px) and (max-width:1279px){.space-map.hero-art{--cap:36px;height:auto;aspect-ratio:.79;align-self:center}}
 @media(max-width:900px){.space-map.hero-art{height:460px}}
 @media(max-width:560px){.space-map.hero-art{--cap:34px;height:452px}}
-.hero-art>canvas.hero-canvas{opacity:0;transition:opacity .7s ease}
 .hero-art>.hero-image-caption{right:28px;bottom:24px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;animation:none;font-family:var(--sans);letter-spacing:0;text-align:right;text-shadow:0 1px 12px rgba(0,0,0,.55)}
 .hero-art>.hero-image-caption br{display:none}
 .hero-art>.hero-image-caption b{display:block;color:rgba(255,255,255,.62);font-size:12px;line-height:18px;font-weight:400}
@@ -208,8 +213,11 @@ h1{font-size:clamp(48px,5vw,68px)}
 <button type="button" class="btn secondary" id="introVideoTrigger" aria-haspopup="dialog" aria-controls="introVideoModal">회사소개 영상 보기</button>
 <p class="hero-note">적용 범위, 기술 구성, 비용과 계약은 각 공간의 조건을 바탕으로 개별 검토합니다.</p>
 </div>
-<figure class="space-map hero-art" data-showcase="assets/showcase/" aria-label="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 하나의 공간 통합 체계로 연결하는 건축적 비주얼">
-<img class="hero-image hero-still" src="assets/showcase/still.webp" width="1512" height="1512" fetchpriority="high" alt="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 다섯 공간이 가운데 코어에 빛 선으로 이어진 3D 건축 모형">
+<figure class="space-map hero-art" aria-label="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 하나의 공간 통합 체계로 연결하는 건축적 비주얼">
+<div class="hero-film">
+<img src="assets/video/main/showcase-first.webp" width="1080" height="1296" fetchpriority="high" alt="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 다섯 공간이 가운데 코어에 빛 선으로 이어진 건축 모형">
+<video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" data-av1="assets/video/main/showcase-av1.mp4" data-mp4="assets/video/main/showcase.mp4"></video>
+</div>
 <figcaption class="hero-image-caption">
 <b>Physical AI</b>
 <br><span class="hero-space" data-space="Space · Data · Operation">Space · Data · Operation</span>
@@ -721,7 +729,38 @@ h1{font-size:clamp(48px,5vw,68px)}
   cards.forEach(function(c){ io.observe(c); });
 })();
 </script>
-<script type="module" src="assets/showcase/showcase.js"></script>
+<script>
+/* 메인 영상: 첫 장면 그림이 뜬 뒤에 받고, 화면에 보일 때만 돈다. 움직임 줄이기, 데이터 절약, 재생이 막힌 기기에는 그림만 남는다 */
+(function(){
+  var film=document.querySelector('.hero-film');if(!film||!window.IntersectionObserver)return;
+  var img=film.querySelector('img'),v=film.querySelector('video'),net=navigator.connection;
+  var calm=matchMedia('(prefers-reduced-motion: reduce)'),thin=matchMedia('(prefers-reduced-data: reduce)');
+  var seen=false,blocked=false,loaded=false,plain=false;
+  function off(){blocked=true;v.pause();v.classList.remove('on')}
+  function source(url,type){var s=document.createElement('source');s.src=url;s.type=type;v.appendChild(s);return s}
+  function sync(){
+    if(calm.matches||thin.matches||(net&&net.saveData)){v.pause();v.classList.remove('on');return}
+    if(blocked||!seen||document.hidden){v.pause();return}
+    if(!loaded){
+      loaded=true;v.muted=true;
+      source(v.dataset.av1,'video/mp4; codecs="av01.0.08M.10"');
+      source(v.dataset.mp4,'video/mp4').addEventListener('error',off);
+      v.load();
+    }
+    var p=v.play();if(p)p.catch(function(e){if(e.name==='NotAllowedError')off()});
+  }
+  v.addEventListener('playing',function(){
+    var show=function(){if(!v.paused)v.classList.add('on')};
+    if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(show);else show();
+  });
+  /* AV1을 틀다 멈추면 H.264로 한 번 더 */
+  v.addEventListener('error',function(){v.classList.remove('on');if(plain)return off();plain=true;v.src=v.dataset.mp4;sync()});
+  document.addEventListener('visibilitychange',sync);
+  [calm,thin].forEach(function(q){if(q.addEventListener)q.addEventListener('change',sync)});
+  var ready=img.decode?img.decode().catch(function(){}):Promise.resolve();
+  ready.then(function(){new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;sync()},{threshold:.05}).observe(film)});
+})();
+</script>
 </body>
 </html>
 
