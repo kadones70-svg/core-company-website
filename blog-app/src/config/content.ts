@@ -42,7 +42,7 @@ export const CATEGORIES = [
   {
     name: '자동화·IoT',
     slug: 'automation-iot',
-    short: 'IoT·자동화',
+    short: '자동화·IoT',
     description: '센서, 도어락과 기기 연동을 운영 절차와 함께 설계하는 기준입니다.',
     accent: '#E8620A',
     image: '/blog/images/categories/automation-iot.webp',
