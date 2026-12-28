@@ -132,7 +132,7 @@ label{font-size:14px}
 /* 메인 쇼케이스. 첫 장면 그림 위에 같은 크기의 영상을 얹는다. 영상은 5:6 */
 .space-map.hero-art{--cap:20px;height:575px;min-height:0;container-type:size;background:#111112}
 .hero-art>.hero-film{position:absolute;inset:0;z-index:1;display:block}
-.hero-film>img,.hero-film>video{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:0;object-fit:cover}
+.hero-film img,.hero-film>video{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:0;object-fit:cover}
 .hero-film>video{opacity:0;transition:opacity .6s ease}
 .hero-film>video.on{opacity:1}
 /* 자리가 5:6이 아닌 폭: 방이 잘리지 않게 전체를 위쪽에 맞추고(온실이 캡션에서 떨어진다) 가장자리를 바탕에 녹인다 */
@@ -215,8 +215,8 @@ h1{font-size:clamp(48px,5vw,68px)}
 </div>
 <figure class="space-map hero-art" aria-label="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 하나의 공간 통합 체계로 연결하는 건축적 비주얼">
 <div class="hero-film">
-<img src="assets/video/main/showcase-first.webp" width="1080" height="1296" fetchpriority="high" alt="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 다섯 공간이 가운데 코어에 빛 선으로 이어진 건축 모형">
-<video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" data-av1="assets/video/main/showcase-av1.mp4" data-mp4="assets/video/main/showcase.mp4"></video>
+<picture><source media="(max-width:560px)" srcset="assets/video/main/showcase-first-m.webp" width="720" height="864"><img src="assets/video/main/showcase-first.webp" width="1080" height="1296" fetchpriority="high" alt="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 다섯 공간이 가운데 코어에 빛 선으로 이어진 건축 모형"></picture>
+<video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" data-av1="assets/video/main/showcase-av1.mp4" data-mp4="assets/video/main/showcase.mp4" data-av1-small="assets/video/main/showcase-m-av1.mp4" data-mp4-small="assets/video/main/showcase-m.mp4"></video>
 </div>
 <figcaption class="hero-image-caption">
 <b>Physical AI</b>
@@ -730,12 +730,13 @@ h1{font-size:clamp(48px,5vw,68px)}
 })();
 </script>
 <script>
-/* 메인 영상: 첫 장면 그림이 뜬 뒤에 받고, 화면에 보일 때만 돈다. 움직임 줄이기, 데이터 절약, 재생이 막힌 기기에는 그림만 남는다 */
+/* 메인 영상: 첫 장면 그림이 뜬 뒤, 자리가 화면에 보일 때 받기 시작하고 보일 때만 돈다. 560폭 이하는 720폭 판을 받는다. 움직임 줄이기, 데이터 절약, 재생이 막힌 기기에는 그림만 남는다 */
 (function(){
   var film=document.querySelector('.hero-film');if(!film||!window.IntersectionObserver)return;
   var img=film.querySelector('img'),v=film.querySelector('video'),net=navigator.connection;
   var calm=matchMedia('(prefers-reduced-motion: reduce)'),thin=matchMedia('(prefers-reduced-data: reduce)');
-  var seen=false,blocked=false,loaded=false,plain=false;
+  var seen=false,blocked=false,loaded=false,plain=false,small=matchMedia('(max-width:560px)').matches;
+  var av1=small?v.dataset.av1Small:v.dataset.av1,mp4=small?v.dataset.mp4Small:v.dataset.mp4;
   function off(){blocked=true;v.pause();v.classList.remove('on')}
   function source(url,type){var s=document.createElement('source');s.src=url;s.type=type;v.appendChild(s);return s}
   function sync(){
@@ -743,8 +744,8 @@ h1{font-size:clamp(48px,5vw,68px)}
     if(blocked||!seen||document.hidden){v.pause();return}
     if(!loaded){
       loaded=true;v.muted=true;
-      source(v.dataset.av1,'video/mp4; codecs="av01.0.08M.10"');
-      source(v.dataset.mp4,'video/mp4').addEventListener('error',off);
+      source(av1,small?'video/mp4; codecs="av01.0.04M.08"':'video/mp4; codecs="av01.0.08M.08"');
+      source(mp4,'video/mp4').addEventListener('error',off);
       v.load();
     }
     var p=v.play();if(p)p.catch(function(e){if(e.name==='NotAllowedError')off()});
@@ -754,7 +755,7 @@ h1{font-size:clamp(48px,5vw,68px)}
     if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(show);else show();
   });
   /* AV1을 틀다 멈추면 H.264로 한 번 더 */
-  v.addEventListener('error',function(){v.classList.remove('on');if(plain)return off();plain=true;v.src=v.dataset.mp4;sync()});
+  v.addEventListener('error',function(){v.classList.remove('on');if(plain)return off();plain=true;v.src=mp4;sync()});
   document.addEventListener('visibilitychange',sync);
   [calm,thin].forEach(function(q){if(q.addEventListener)q.addEventListener('change',sync)});
   var ready=img.decode?img.decode().catch(function(){}):Promise.resolve();
