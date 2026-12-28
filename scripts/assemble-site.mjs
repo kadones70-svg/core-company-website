@@ -3,9 +3,10 @@
 // Astro 블로그 빌드(blog-app/dist/*)를 dist/blog/ 로 합친다.
 // 실행: (blog-app에서 npm run build 후) `node scripts/assemble-site.mjs`
 // Cloudflare 설정: Build output directory = dist
-import { cpSync, rmSync, mkdirSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { cpSync, rmSync, mkdirSync, existsSync, readdirSync, statSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { SHOW_PRICES, withPrices, leakedPrice } from './catalog-prices.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'dist');
@@ -25,7 +26,7 @@ let copied = [];
 for (const name of readdirSync(root)) {
   const src = join(root, name);
   if (name.endsWith('.html') && statSync(src).isFile()) {
-    cpSync(src, join(out, name));
+    writeFileSync(join(out, name), withPrices(name, readFileSync(src, 'utf8')));
     copied.push(name);
   }
 }
@@ -48,6 +49,18 @@ if (existsSync(assets)) {
   cpSync(assets, join(out, 'assets'), { recursive: true });
   copied.push('assets/');
 }
+
+// 금액을 숨긴 상태인데 올릴 파일(블로그 제외)에 금액이 남아 있으면 멈춘다.
+for (const name of readdirSync(out, { recursive: true })) {
+  if (!/\.(html|js|css|xml|txt|json)$/.test(name)) continue;
+  const found = leakedPrice(readFileSync(join(out, name), 'utf8'));
+  if (found) {
+    console.error(`[assemble] 숨긴 금액 ${found}이(가) ${name}에 남아 있습니다.`);
+    rmSync(out, { recursive: true, force: true });
+    process.exit(1);
+  }
+}
+console.log(`[assemble] 카탈로그 금액: ${SHOW_PRICES ? '보임' : '숨김'}`);
 
 // 3) 블로그 빌드를 /blog 아래로 (base=/blog 이므로 dist 루트가 블로그 콘텐츠)
 cpSync(blogDist, join(out, 'blog'), { recursive: true });
