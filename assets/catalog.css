@@ -1,5 +1,5 @@
 /* 카탈로그 다섯 페이지 (2026-12-28 다시 정리). 색과 메뉴는 site-header.css, 공통 규칙은 common.css에 있다. */
-@font-face{font-family:'Cafe24 Ssurround';src:url('/blog/fonts/Cafe24Ssurround.woff') format('woff');font-weight:400 900;font-display:swap}
+@font-face{font-family:'Cafe24 Ssurround';src:url('/blog/fonts/Cafe24Ssurround.woff2') format('woff2'),url('/blog/fonts/Cafe24Ssurround.woff') format('woff');font-weight:400 900;font-display:swap}
 body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
 [hidden]{display:none!important}
 .skip{position:absolute;left:-9999px}
