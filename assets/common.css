@@ -1,0 +1,28 @@
+/* 첫 페이지와 카탈로그가 함께 쓰는 규칙 (2026-12-28). 두 곳 모두 맨 나중에 불러온다. */
+/* 고정폭 글꼴 목록에 한글 글꼴을 넣어, 한글이 도트 글씨로 바뀌지 않게 한다 */
+:root{--mono:"DM Mono","SFMono-Regular",Consolas,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",monospace}
+/* 낱말 중간에서 줄이 끊기지 않게 한다 */
+body{word-break:keep-all;overflow-wrap:break-word}
+/* 이름표와 바로 아래 제목 사이 */
+.tag{margin-bottom:16px}
+.leadhead>.tag{margin-bottom:0}
+/* 위 메뉴 */
+.brand small{font-size:12px;white-space:nowrap}
+.navlinks a,.catalog-nav>button{white-space:nowrap}
+.catalog-submenu a{color:var(--ink);font-size:14px}
+.menu{width:44px;height:44px;padding:0;color:var(--ink);line-height:1;cursor:pointer}
+@media(max-width:1100px){
+  .menu{display:block}
+  .navlinks{display:none}
+  .header.open .navlinks{position:absolute;top:76px;left:0;right:0;display:flex;align-items:stretch;flex-direction:column;gap:20px;max-height:calc(100vh - 76px);padding:20px 24px 24px;overflow:auto;background:var(--paper);border-bottom:1px solid var(--line)}
+  .header.open .navlinks>a:not(.btn){display:block}
+  .header.open .navlinks .btn{display:inline-flex}
+  .header.open .catalog-nav>button{display:block;pointer-events:none}
+  .header.open .catalog-nav>button .caret{display:none}
+  .header.open .catalog-submenu{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:auto;margin-top:10px;padding:8px;border:0;border-radius:12px;box-shadow:none;background:#f2f0eb}
+}
+@media(max-width:560px){
+  .header.open .navlinks{padding:18px 15px 20px;gap:16px}
+}
+/* 단추 글자 크기를 두 곳에서 같게 */
+.btn{font-size:15px}
