@@ -421,7 +421,7 @@
   --color-code-background: #23211f;
   --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
   --font-display: 'Cafe24 Ssurround', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
-  --font-mono: "DM Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-mono: "DM Mono", "SFMono-Regular", Consolas, "Liberation Mono", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", monospace;
   --container: 75rem;
   --content: 45rem;
   --radius-card: 18px;
