@@ -8,7 +8,7 @@ import EditorialDiagram from '@/components/EditorialDiagram.astro';
 import { categoryToSlug, TITLE_FONT_STACKS, tagToSlug } from '@/config/content';
 import { SITE } from '@/config/site';
 import { articlePath, withBase } from '@/lib/paths';
-import { formatDate, getPostSlug, getVisiblePosts, isoDate, readingMinutes, type PostEntry } from '@/lib/posts';
+import { formatDate, getPostSlug, getVisiblePosts, isReviewPending, isoDate, readingMinutes, revisionRows, type PostEntry } from '@/lib/posts';
 
 export async function getStaticPaths() {
   const posts = await getVisiblePosts();
@@ -27,10 +27,13 @@ const related = post.data.relatedPosts
   .filter(Boolean) as PostEntry[];
 const canonicalPath = articlePath(slug);
 const articleImage = post.data.thumbnail ? new URL(post.data.thumbnail, 'https://corecompany.net').href : undefined;
+const aiDisclosure = isReviewPending(post)
+  ? '이 글은 AI 도움으로 초안을 썼고, 아직 기술 책임자 검토 전입니다.'
+  : post.data.aiDisclosure;
 const tocHeadings = [
   ...headings,
   { depth: 2, slug: 'sources-title', text: '출처' },
-  { depth: 2, slug: 'change-log-title', text: '변경 이력' },
+  { depth: 2, slug: 'change-log-title', text: '수정 기록' },
   { depth: 2, slug: 'credit-title', text: '작성과 검수' }
 ];
 const articleJsonLd = {
@@ -80,7 +83,7 @@ const articleJsonLd = {
         <div class="article-lead-diagram" data-pagefind-ignore><EditorialDiagram compact /></div>
         <Content />
 
-        <ContactCta position="article-inline" article={slug} category={categoryToSlug(post.data.category)} heading="이 기준을 우리 환경에 대입해 보세요" description="현재 운영 흐름을 먼저 확인하면 필요한 기술 범위를 줄일 수 있습니다." />
+        <ContactCta position="article-inline" article={slug} category={categoryToSlug(post.data.category)} heading="이 기준을 우리 환경에 대입해 보세요" description="현재 운영 흐름을 먼저 확인하면 필요한 기술 범위를 줄일 수 있습니다. 도와드리는 범위와 비용은 상담 후 정합니다." />
 
         <section class="sources" aria-labelledby="sources-title" data-testid="article-sources">
           <h2 id="sources-title">출처</h2>
@@ -94,15 +97,13 @@ const articleJsonLd = {
         </section>
 
         <section class="change-log" aria-labelledby="change-log-title" data-testid="article-change-log">
-          <h2 id="change-log-title">변경 이력</h2>
-          <div class="table-scroll" tabindex="0" aria-label="변경 이력 표, 가로로 스크롤할 수 있습니다">
-            <table><caption>이 글의 수정과 검수 기록</caption><thead><tr><th scope="col">날짜</th><th scope="col">변경 내용</th><th scope="col">검수자</th></tr></thead><tbody>{post.data.changeLog.map((item) => <tr><th scope="row"><time datetime={isoDate(item.date)}>{formatDate(item.date)}</time></th><td>{item.description}</td><td>{item.reviewer}</td></tr>)}</tbody></table>
-          </div>
+          <h2 id="change-log-title">수정 기록</h2>
+          <table><caption>이 글의 수정 기록</caption><thead><tr><th scope="col">날짜</th><th scope="col">검수</th></tr></thead><tbody>{revisionRows(post).map((row) => <tr><th scope="row"><time datetime={row.date}>{formatDate(row.date)}</time></th><td>{row.review}</td></tr>)}</tbody></table>
         </section>
 
         <section class="credit-box" aria-labelledby="credit-title">
           <h2 id="credit-title">작성과 검수</h2>
-          <dl><div><dt>작성</dt><dd>{post.data.author}</dd></div><div><dt>기술 검토</dt><dd>{post.data.reviewer}</dd></div>{post.data.aiDisclosure && <div><dt>AI 활용 공개</dt><dd>{post.data.aiDisclosure}</dd></div>}</dl>
+          <dl><div><dt>작성</dt><dd>{post.data.author}</dd></div><div><dt>기술 검토</dt><dd>{post.data.reviewer}</dd></div>{aiDisclosure && <div><dt>AI 활용 공개</dt><dd>{aiDisclosure}</dd></div>}</dl>
         </section>
       </article>
       <ArticleToc headings={tocHeadings} variant="desktop" />
@@ -168,6 +169,7 @@ const articleJsonLd = {
   .sources dl { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 8px 0 0; color: var(--color-muted); font-size:0.875rem; }
   .sources dl div, .credit-box dl div { display: flex; gap: 8px; }
   .sources dd, .credit-box dd { margin: 0; }
+  .change-log table { display: table; min-width: 0; }
   .table-scroll { max-width: 100%; overflow-x: auto; }
   .table-scroll:focus-visible { outline: 2px solid var(--color-blue); outline-offset: 3px; }
   .credit-box { margin-bottom: 80px; }

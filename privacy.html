@@ -8,29 +8,52 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon-256.png">
 <link rel="apple-touch-icon" href="assets/favicon-256.png">
+<meta name="theme-color" content="#F8F7F4">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/catalog.css">
+<link rel="stylesheet" href="assets/site-header.css">
+<link rel="stylesheet" href="assets/common.css">
 <style>
-body{margin:0;background:#F8F7F4;color:#1A1917;font:15px/1.8 "Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-.wrap{width:min(760px,calc(100% - 40px));margin:auto;padding:54px 0}
-a{color:#8B3AC8}
-h1{font-size:34px;letter-spacing:-.04em}
-h2{margin-top:38px;font-size:19px}
-h3{margin:0 0 10px;font-size:16px}
-p,li,dd{color:#3D3832}
-.date{font-size:14px;color:#4A443D}
+.doc{width:min(760px,calc(100% - 40px));margin:auto;padding:54px 0 72px;font-size:15px;line-height:1.8;overflow-wrap:anywhere}
+.doc a{color:#8B3AC8}
+.doc h1{font-size:clamp(32px,4vw,42px);line-height:1.2}
+.doc h2{margin:42px 0 12px;font-size:21px;line-height:1.35}
+.doc h3{margin:0 0 10px;font-size:17px}
+.doc p{margin:0 0 14px}
+.box p{margin:0}
+.doc p,.doc li,.doc dd{color:#3D3832}
+.doc .date{margin:14px 0 20px;font-size:14px;color:#4A443D}
 .box{padding:18px 20px;background:#fff;border:1px solid #E6E2DA;border-radius:6px}
 .service{margin-top:14px}
 dl{display:grid;grid-template-columns:7.5em 1fr;gap:6px 16px;margin:0}
 dt{font-weight:700}
 dd{margin:0}
 .tel{white-space:nowrap}
-footer{border-top:1px solid #E6E2DA;margin-top:40px;padding-top:24px;font-size:14px}
 @media(max-width:560px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}}
 </style>
 </head>
 <body>
-<main class="wrap">
-<a href="index.html">← 홈페이지로</a>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="header" id="siteHeader">
+<div class="wrap headin">
+<a href="/" class="brand">
+<img src="assets/logo/logo_color.webp" alt="Core Company">
+<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small>
+</span>
+</a>
+<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+<nav class="navlinks" aria-label="주요 메뉴">
+<a href="/#spaces"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h2M13 10h2M9 14h2M13 14h2M9 18h2M13 18h2"/></svg>적용 공간</a>
+<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="/#catalog">로컬 AI</a><a href="/catalog-manufacturing">제조 현장</a><a href="/catalog-office">스마트 오피스</a><a href="/catalog-hospitality">숙박·민박</a><a href="/catalog-home">주거</a><a href="/catalog-farm">스마트팜</a></div></div>
+<a href="/#method"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h5l0 4M14 12h3l0 4"/></svg>진행 방식</a>
+<a href="/#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>아키텍처</a>
+<a href="/#faq"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
+<a href="/blog/"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>블로그</a>
+<a class="btn" href="/#contact">도입 진단 문의</a>
+</nav>
+</div>
+</header>
+<main class="doc" id="main">
 <h1>개인정보처리방침</h1>
 <p class="date">시행일: <time id="effective-date" datetime="2026-08-01">2026년 8월 1일</time></p>
 <div class="box"><p>Core Company(이하 “회사”)는 공간 AI 도입 진단 문의에 답하고 홈페이지를 운영하는 데 필요한 범위에서만 개인정보를 처리합니다.</p></div>
@@ -38,7 +61,7 @@ footer{border-top:1px solid #E6E2DA;margin-top:40px;padding-top:24px;font-size:1
 <h2>1. 수집 항목과 방법</h2>
 <p>문의 양식에서 회사명, 이름·직책, 이메일, 우선 검토할 공간, 문의 내용과 동의 여부를 받습니다. 모두 문의 접수에 필요한 항목입니다. “도입 진단 문의” 단추를 누르면 입력한 내용이 외부 서비스 FormSubmit으로 전송되고, FormSubmit이 회사에 이메일로 전달합니다.</p>
 <p>이메일로 직접 문의하면 보낸 분의 이메일 주소와 메일에 적은 내용을 받습니다.</p>
-<p>홈페이지에 접속하면 IP 주소, 브라우저와 운영체제 정보 같은 접속 정보가 4항의 외부 서비스에 자동으로 전달됩니다.</p>
+<p>홈페이지에 접속하면 IP 주소, 브라우저와 운영체제 정보 같은 접속 정보가 Cloudflare에 자동으로 전달됩니다. FormSubmit에는 문의 양식을 제출할 때, Mux에는 회사소개 영상을 재생할 때만 전달됩니다.</p>
 
 <h2>2. 이용 목적</h2>
 <p>문의 양식과 이메일로 받은 정보는 공간 AI 도입 진단 문의의 접수·확인·회신과 상담에 이용합니다. 접속 정보는 홈페이지를 보여 주고, 보호하고, 방문 통계를 보는 데 쓰입니다.</p>
@@ -101,7 +124,24 @@ footer{border-top:1px solid #E6E2DA;margin-top:40px;padding-top:24px;font-size:1
 
 <h2>8. 문의 및 변경</h2>
 <p>개인정보 관련 요청은 <a href="mailto:contact@corecompany.net">contact@corecompany.net</a>으로 보내주세요. 회사의 실제 운영 방식이나 이용하는 외부 서비스가 바뀌면 본 방침도 그에 맞춰 갱신합니다.</p>
-<footer>© 2026 Core Company · <a href="index.html">홈으로</a></footer>
 </main>
+<footer class="footer">
+<div class="wrap footin">
+<div class="footbrand">
+<img src="assets/logo/logo_color.webp" alt="Core Company">
+<div>
+<strong>CORE COMPANY</strong>
+<small>On-Premise AI, Rooted in Space.</small>
+</div>
+</div>
+<div class="footlinks">
+<a href="/privacy">개인정보처리방침</a>
+<a href="/blog/">블로그</a>
+<a href="/#contact">도입 진단 문의</a>
+<p>© 2026 Core Company. All rights reserved.</p>
+</div>
+</div>
+</footer>
+<script src="assets/menu.js"></script>
 </body>
 </html>
