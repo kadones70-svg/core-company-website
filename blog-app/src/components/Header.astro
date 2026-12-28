@@ -8,20 +8,12 @@ export interface Props {
 
 const { activePath = Astro.url.pathname } = Astro.props;
 
-const categoryNames = [
-  '숙박·민박 운영',
-  '오피스·사무실 운영',
-  '문서·데이터 AI',
-  'AI 도입·비용',
-  '자동화·IoT'
-] as const;
-
 const navigation = [
   { label: '블로그 홈', href: `${SITE.basePath}/` },
-  ...categoryNames.map((name) => {
-    const category = CATEGORY_DEFINITIONS.find((item) => item.name === name)!;
-    return { label: category.shortLabel, href: categoryPath(category.name) };
-  })
+  ...CATEGORY_DEFINITIONS.map((category) => ({
+    label: category.shortLabel,
+    href: categoryPath(category.name)
+  }))
 ];
 
 const searchHref = `${SITE.basePath}/search/`;
@@ -103,7 +95,7 @@ const isCurrent = (href: string) => {
         data-testid="contact-cta"
         data-cta-position="header"
       >
-        도입 문의
+        도입 진단 문의
       </a>
     </nav>
   </div>

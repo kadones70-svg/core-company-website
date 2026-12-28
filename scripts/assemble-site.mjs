@@ -1,5 +1,5 @@
 // assemble-site.mjs — Cloudflare Pages git-build 병합 스크립트
-// 홈페이지 정적파일(루트 *.html + assets/)을 dist/ 로,
+// 홈페이지 정적파일(루트 *.html + robots.txt + sitemap.xml + assets/)을 dist/ 로,
 // Astro 블로그 빌드(blog-app/dist/*)를 dist/blog/ 로 합친다.
 // 실행: (blog-app에서 npm run build 후) `node scripts/assemble-site.mjs`
 // Cloudflare 설정: Build output directory = dist
@@ -28,6 +28,20 @@ for (const name of readdirSync(root)) {
     cpSync(src, join(out, name));
     copied.push(name);
   }
+}
+// 검색 안내 파일. 404.html이 없으면 Cloudflare Pages가 없는 주소에도 첫 페이지를 200으로 보낸다.
+for (const name of ['robots.txt', 'sitemap.xml']) {
+  const src = join(root, name);
+  if (!existsSync(src)) {
+    console.error(`[assemble] ${name} 없음 — 저장소 루트에 있어야 합니다.`);
+    process.exit(1);
+  }
+  cpSync(src, join(out, name));
+  copied.push(name);
+}
+if (!copied.includes('404.html')) {
+  console.error('[assemble] 404.html 없음 — 저장소 루트에 있어야 합니다.');
+  process.exit(1);
 }
 const assets = join(root, 'assets');
 if (existsSync(assets)) {

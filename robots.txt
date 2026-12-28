@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://corecompany.net/sitemap.xml
+Sitemap: https://corecompany.net/blog/sitemap-index.xml
