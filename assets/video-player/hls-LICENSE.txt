@@ -1,3 +1,5 @@
+hls.js 1.7.5 | https://github.com/video-dev/hls.js | https://registry.npmjs.org/hls.js/-/hls.js-1.7.5.tgz (dist/hls.min.js) | SHA-256 99a4302fc2142d36c221ab34a88a0804efe1f4670b4420da8e2a712f4f77d85a
+
 Copyright (c) 2017 Dailymotion (http://www.dailymotion.com)
 
 Licensed under the Apache License, Version 2.0 (the "License");
