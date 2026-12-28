@@ -11,7 +11,7 @@ tags:
   - "EU AI Act"
 contentType: "뉴스 해설"
 author: "Core Company"
-reviewer: "사용자 검수 완료"
+reviewer: "검수 완료"
 publishedAt: "2026-08-10"
 updatedAt: "2026-08-11"
 draft: false
@@ -34,13 +34,13 @@ sources:
 changeLog:
   - date: "2026-08-11"
     description: "V3: updatedAt 2026-08-11 변경 — 기존 featured 4건과의 정렬 충돌 해소, 홈 FEATURED ARTICLE + 최신 6개 목록 최상단 노출"
-    reviewer: "사용자 승인"
+    reviewer: "검수 완료"
   - date: "2026-08-10"
     description: "V2: featured:true 설정 — 홈 FEATURED ARTICLE 상단 고정 노출 (동일 날짜 글 다수로 제목순 정렬 밀림 문제 해결)"
-    reviewer: "사용자 승인"
+    reviewer: "검수 완료"
   - date: "2026-08-10"
     description: "V1: ZDNet 루나 무료화 기사 기반 뉴스 해설 작성 — 사실/해석/검증불가 구분, 교차 보도 검증(Google News RSS), 이미지 2건 '개념 이미지' 캡션 적용"
-    reviewer: "사용자 검수 완료"
+    reviewer: "검수 완료"
 aiDisclosure: "본문은 ZDNet Korea(2026-08-10) 기사와 교차 보도를 바탕으로 Core Company가 작성한 뉴스 해설입니다. 생성 이미지는 실제 사진이 아닌 개념 일러스트레이션입니다."
 relatedPosts: []
 sample: false

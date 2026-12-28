@@ -51,12 +51,14 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags))].slice(0, 12);
   .archive-heading h2 { margin: 10px 0 0; font-size: clamp(2rem, 3vw, 2.8rem); }
   .archive-heading nav { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
   .archive-heading nav a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 12px; border: 1px solid var(--color-border); border-radius: 999px; color: var(--color-blue); font-size:0.875rem; text-decoration: none; }
+  @media (max-width: 1000px) {
+    .archive-heading { align-items: start; flex-direction: column; }
+    .archive-heading nav { justify-content: start; }
+  }
   @media (max-width: 700px) {
     .archive-header { padding-bottom: 54px; }
     .archive-index { margin-top: 36px; }
     .archive-banner { aspect-ratio: 16 / 9; }
     .archive-header h1 { font-size: 2.7rem; }
-    .archive-heading { align-items: start; flex-direction: column; }
-    .archive-heading nav { justify-content: start; }
   }
 </style>
