@@ -27,20 +27,32 @@
 .sector{display:flex;min-height:0;padding:0;overflow:hidden;flex-direction:column}.sector-media{position:relative;display:block;height:156px;overflow:hidden;background:#211f1d}.sector-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.03),rgba(26,25,23,.26))}.sector-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.sector:hover .sector-media img{transform:scale(1.035)}.sector-body{display:flex;min-height:236px;padding:20px;flex:1;flex-direction:column}.sector h3{margin-top:30px}.sector span{margin-top:auto;padding-top:20px}@media(max-width:1000px){.sector-media{height:174px}}@media(max-width:560px){.sector-media{height:205px}.sector-body{min-height:0;padding:21px 20px 23px}.sector h3{margin-top:25px}}
 .catalog{background:#f2f0eb}.catalog-intro{display:grid;grid-template-columns:1fr .92fr;gap:58px;align-items:end;margin-bottom:44px}.catalog-intro .copy{max-width:620px}.catalog-visual{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff}.catalog-visual img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.catalog-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.catalog-badges span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.65);font:500 10px var(--mono);letter-spacing:.035em}.catalog-note{margin:20px 0 28px;color:var(--muted);font-size:12px}.catalog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.catalog-card{display:flex;min-height:500px;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;flex-direction:column}.catalog-card:nth-child(1){border-top:4px solid var(--teal)}.catalog-card:nth-child(2){border-top:4px solid var(--amber)}.catalog-card:nth-child(3){border-top:4px solid var(--coral)}.catalog-card:nth-child(4){border-top:4px solid var(--blue)}.catalog-card:nth-child(5){border-top:4px solid var(--purple)}.catalog-card:nth-child(6){border-top:4px solid var(--green)}.catalog-media{height:168px;overflow:hidden;background:#ede9e2}.catalog-media img{display:block;width:100%;height:100%;object-fit:cover}.catalog-icon{position:relative;display:grid;height:168px;place-items:center;overflow:hidden;background:linear-gradient(135deg,#f7f4ef,#eeeae1)}.catalog-icon:before,.catalog-icon:after{content:"";position:absolute;border:1px solid #b7afa4;border-radius:8px;background:#fff}.catalog-icon:before{width:72px;height:91px;transform:translate(-20px,-6px)}.catalog-icon:after{width:72px;height:91px;transform:translate(20px,8px);background:linear-gradient(135deg,#fff,#eee9df)}.catalog-icon i{position:relative;z-index:2;width:84px;height:2px;background:linear-gradient(90deg,var(--orange),var(--purple),var(--blue));box-shadow:0 -20px 0 #c9c2b7,0 20px 0 #c9c2b7}.catalog-body{display:flex;padding:20px 21px 22px;flex:1;flex-direction:column}.catalog-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.catalog-top .num{color:var(--muted);font:10px var(--mono);letter-spacing:.08em}.state{padding:5px 8px;border-radius:999px;font:500 10px var(--mono);letter-spacing:.04em}.state.base{background:#e0f0e8;color:#125d45}.state.option{background:#ebe3f7;color:#63399d}.catalog-card h3{margin-top:20px;font-size:20px}.stack{margin-top:8px;color:#4f4942;font:10px/1.55 var(--mono);letter-spacing:.025em}.catalog-card p{margin-top:14px;color:var(--muted);font-size:13px}.catalog-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:17px}.catalog-tags span{padding:5px 7px;border:1px solid var(--line);border-radius:999px;color:#4f4942;font:10px var(--mono)}.catalog-emphasis,.catalog-caution{margin-top:auto;padding-top:16px;font-size:12px;line-height:1.6}.catalog-emphasis{color:var(--teal);font-weight:700}.catalog-caution{color:#725531}.catalog-foundation{margin-top:50px;padding:28px;border:1px solid var(--line);border-radius:18px;background:#1a1917;color:#fff}.catalog-foundation h3{font-size:24px}.foundation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:25px;border-top:1px solid rgba(255,255,255,.22)}.foundation-item{padding:18px 19px;border-right:1px solid rgba(255,255,255,.22)}.foundation-item:last-child{border-right:0}.foundation-item b{display:block;color:#ffad6d;font:11px var(--mono);letter-spacing:.08em}.foundation-item strong{display:block;margin-top:12px;font-size:15px}.foundation-item p{margin-top:7px;color:#d7d1c8;font-size:12px}.catalog-flow{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}.flow-item{position:relative;padding:23px 25px;border-right:1px solid var(--line)}.flow-item:last-child{border-right:0}.flow-item small{color:var(--muted);font:10px var(--mono);letter-spacing:.08em}.flow-item strong{display:block;margin-top:10px;font-size:17px}.flow-item p{margin-top:6px;color:var(--muted);font-size:12px}.catalog-cta{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:36px;padding:28px;border-top:3px solid var(--orange);border-radius:18px;background:#fff}.catalog-cta p{margin-top:8px;color:var(--muted)}.catalog-cta-actions{display:flex;gap:10px;flex-wrap:wrap}.btn.secondary{background:#fff;color:var(--ink);border-color:var(--ink)}.btn.secondary:hover{background:var(--orange);border-color:var(--orange);color:#fff}@media(max-width:1000px){.catalog-grid{grid-template-columns:repeat(2,1fr)}.catalog-intro{grid-template-columns:1fr;gap:28px}.foundation-grid{grid-template-columns:1fr 1fr}.foundation-item:nth-child(2){border-right:0}.foundation-item:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.22)}}@media(max-width:560px){.catalog-grid,.catalog-flow,.foundation-grid{grid-template-columns:1fr}.catalog-card{min-height:0}.catalog-media,.catalog-icon{height:190px}.foundation-item,.foundation-item:nth-child(2){border-right:0;border-bottom:1px solid rgba(255,255,255,.22)}.foundation-item:last-child{border-bottom:0}.flow-item{border-right:0;border-bottom:1px solid var(--line)}.flow-item:last-child{border-bottom:0}.catalog-cta{align-items:flex-start;flex-direction:column}.catalog-cta-actions{width:100%}.catalog-cta-actions .btn{width:100%}}
 .catalog-nav{position:relative}.catalog-nav>button{padding:0;border:0;background:transparent;color:#5c564f;font:inherit;font-size:13px;cursor:pointer}.catalog-submenu{position:absolute;top:24px;left:-14px;display:none;width:190px;padding:8px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 24px rgba(26,25,23,.14)}.catalog-nav:hover .catalog-submenu,.catalog-nav:focus-within .catalog-submenu{display:block}.catalog-submenu a{display:block;padding:7px 9px;text-decoration:none;font-size:13px}.catalog-submenu a:hover{background:#f2f0eb}@media(max-width:560px){.catalog-nav>button{display:none}.header.open .catalog-nav{display:block}.header.open .catalog-nav>button{display:none}.header.open .catalog-submenu{position:static;display:block;width:auto;margin-top:8px;padding:6px;border:0;box-shadow:none;background:#f2f0eb}}
-.video-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:24px}
-.video-modal.open{display:flex}
-.video-modal-backdrop{position:absolute;inset:0;background:rgba(26,25,23,.82);backdrop-filter:blur(4px)}
-.video-modal-dialog{position:relative;z-index:1;width:min(960px,100%);background:#fff;border:1px solid var(--line);box-shadow:0 24px 64px rgba(0,0,0,.45)}
-.video-modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border-bottom:1px solid var(--line)}
+/* 회사소개 영상 창 */
+.video-modal{width:min(960px,calc(100vw - 48px),calc((100vh - 170px)*16/9));width:min(960px,calc(100vw - 48px),calc((100dvh - 170px)*16/9));max-width:none;max-height:none;padding:0;border:1px solid var(--line);background:#fff;color:var(--ink);box-shadow:0 24px 64px rgba(0,0,0,.45)}
+.video-modal::backdrop{background:rgba(26,25,23,.82);backdrop-filter:blur(4px)}
+.video-modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;border-bottom:1px solid var(--line)}
 .video-modal-head h3{margin:0;font-size:16px}
-.video-modal-close{width:40px;height:40px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:24px/1 var(--mono);cursor:pointer;transition:.15s}
+.video-modal-close{flex:none;width:44px;height:44px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:24px/1 var(--mono);cursor:pointer;transition:.15s}
 .video-modal-close:hover{background:var(--orange);border-color:var(--orange);color:#fff}
-.video-modal-body{background:#161513}
-.video-modal-body video{display:block;width:100%;aspect-ratio:16/9;background:#000}
-.video-modal-note{padding:12px 18px;color:var(--muted);font-size:12px}
+.video-modal-body{position:relative;aspect-ratio:16/9;background:#161513 center/cover no-repeat}
+.video-modal-body video{position:absolute;inset:0;display:block;width:100%;height:100%;background:#000}
+.video-modal-panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:20px 20px 34px;background:linear-gradient(180deg,rgba(16,15,14,0) 42%,rgba(16,15,14,.82) 84%);color:#fff;text-align:center;outline:0}
+.video-modal-panel[data-panel="failed"]{justify-content:center;padding-block:16px;background:rgba(16,15,14,.84)}
+.video-modal-body video[hidden],.video-modal-panel[hidden]{display:none}
+.video-modal-panel h4{margin:0;font-size:22px;line-height:1.4;letter-spacing:-.04em}
+.video-modal-panel p{max-width:34em;color:#e4dfd7;font-size:15px;line-height:1.6;word-break:keep-all}
+.video-modal-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:10px}
+.video-modal .btn{min-height:46px;border-color:#fff;background:#fff;color:var(--ink)}
+.video-modal button.btn{border-color:rgba(255,255,255,.7);background:transparent;color:#fff}
+.video-modal .btn:hover{border-color:var(--orange);background:var(--orange);color:#fff}
+.video-modal :is(button,a,video):focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.video-modal-body :is(button,a,video):focus-visible{outline-color:#fff;outline-offset:-5px}
+.video-modal-note{padding:12px 18px;color:#4A443D;font-size:13px;line-height:1.6;word-break:keep-all}
+.video-modal-sr{position:absolute;top:0;left:0;margin:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:560px){.video-modal{width:100vw;border:0}.video-modal-panel{gap:4px;padding:12px 14px 16px}.video-modal-panel h4{font-size:17px}.video-modal-panel p{font-size:13px;line-height:1.5}.video-modal-actions{gap:8px;margin-top:6px}.video-modal .btn{min-height:44px;padding:0 18px;font-size:14px}}
+@media(max-height:480px){.video-modal{width:min(calc(100vw - 24px),calc((100vh - 72px)*16/9));width:min(calc(100vw - 24px),calc((100dvh - 72px)*16/9))}.video-modal-head{padding:4px 12px}.video-modal-note{display:none}}
 .hero-copy .btn + .btn{margin-left:10px}
 body.modal-open{overflow:hidden}
-@media(max-width:560px){.video-modal{padding:0}.video-modal-dialog{width:100%;border:0}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"어떤 공간에 적용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"제조 현장, 오피스, 숙박·민박, 주거, 스마트팜 등 공간별 조건과 운영 목적을 진단한 뒤 적합성을 검토합니다."}},{"@type":"Question","name":"온프레미스와 클라우드는 어떻게 선택하나요?","acceptedAnswer":{"@type":"Answer","text":"데이터 등급, 연결성, 사용량, 지연 허용치, 운영 인력과 예산을 함께 검토해 적합한 구성을 제안합니다."}},{"@type":"Question","name":"비용은 어떻게 산정하나요?","acceptedAnswer":{"@type":"Answer","text":"진단 범위, 연동 대상, 장비, 운영 방식, 유지보수와 계약 구조를 바탕으로 고객별로 검토합니다. 일률 가격이나 개선 효과를 사전에 제시하지 않습니다."}},{"@type":"Question","name":"데이터·개인정보·현장 안전은 어떻게 다루나요?","acceptedAnswer":{"@type":"Answer","text":"데이터 흐름과 접근 권한, 개인정보 처리 필요성, 현장 안전 책임을 PoC 범위와 계약 협의 단계에서 확인합니다."}}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -189,7 +201,7 @@ h1{font-size:clamp(48px,5vw,68px)}
 <h1>AI·센서·자동화를<br>공간에 연결합니다.</h1>
 <p class="copy">제조 현장부터 오피스, 숙박, 주거, 스마트팜까지. 공간의 조건과 운영 목적을 먼저 진단하고, AI·센서·자동화를 운영 가능한 방식으로 통합 설계합니다.</p>
 <a class="btn" href="#contact">도입 진단 문의</a>
-<button type="button" class="btn secondary" id="introVideoTrigger" aria-haspopup="dialog" aria-controls="introVideoModal">32초 회사소개 보기</button>
+<button type="button" class="btn secondary" id="introVideoTrigger" aria-haspopup="dialog" aria-controls="introVideoModal">회사소개 영상 보기</button>
 <p class="hero-note">적용 범위, 기술 구성, 비용과 계약은 각 공간의 조건을 바탕으로 개별 검토합니다.</p>
 </div>
 <figure class="space-map hero-art" data-showcase="assets/showcase/" aria-label="제조, 오피스, 숙박, 주거, 스마트팜을 하나의 공간 통합 체계로 연결하는 건축적 비주얼">
@@ -559,22 +571,139 @@ h1{font-size:clamp(48px,5vw,68px)}
 </footer>
 <script src="assets/menu.js"></script>
 <script>document.getElementById('inquiryForm').addEventListener('submit',function(){document.getElementById('formStatus').textContent='문의가 전송 중입니다.'});</script>
-<div class="video-modal" id="introVideoModal" role="dialog" aria-modal="true" aria-labelledby="introVideoTitle">
-  <div class="video-modal-backdrop" data-video-close></div>
-  <div class="video-modal-dialog" tabindex="-1">
-    <div class="video-modal-head">
-      <h3 id="introVideoTitle">Core Company 회사소개 (32초)</h3>
-      <button type="button" class="video-modal-close" data-video-close aria-label="영상 닫기">×</button>
-    </div>
-    <div class="video-modal-body">
-      <video id="introVideo" controls preload="none" playsinline poster="assets/images/core-company-intro-poster.webp">
-        <source src="assets/video/core-company-intro-32s-720p.mp4" type="video/mp4">
-      </video>
-    </div>
-    <p class="video-modal-note">AI·센서·자동화를 공간에 연결합니다 — Core Company 회사소개 (32초)</p>
+<!-- 회사소개 영상 창
+     data-mux-id    : Mux 재생 번호(Playback ID). 가입한 뒤 여기 하나만 채운다.
+     data-backup    : 예비 파일을 쓰면 on, 안 쓰면 off. Mux가 막히면 이 파일로 넘어간다.
+     data-backup-src: 사이트 안의 720p 예비 파일. 한 개 25MiB(26,214,400바이트) 이하. -->
+<dialog class="video-modal" id="introVideoModal" aria-labelledby="introVideoTitle" aria-describedby="introVideoAbout"
+  data-mux-id=""
+  data-backup="on"
+  data-backup-src="assets/video/core-company-film-720p.mp4"
+  data-poster="assets/images/core-company-film-poster.webp"
+  data-hls-src="assets/video-player/hls-1.7.5.min.js">
+  <div class="video-modal-head">
+    <h3 id="introVideoTitle">Core Company 회사소개</h3>
+    <button type="button" class="video-modal-close" data-video-close aria-label="영상 닫기">×</button>
   </div>
-</div>
-<script>(function(){var t=document.getElementById('introVideoTrigger'),m=document.getElementById('introVideoModal'),v=document.getElementById('introVideo'),l=null;function openM(){l=document.activeElement;m.classList.add('open');document.body.classList.add('modal-open');var d=m.querySelector('.video-modal-dialog');if(d)d.focus()}function closeM(){m.classList.remove('open');document.body.classList.remove('modal-open');if(v)v.pause();if(l)l.focus()}if(t)t.addEventListener('click',function(e){e.preventDefault();openM()});m.addEventListener('click',function(e){if(e.target.closest('[data-video-close]'))closeM()});m.addEventListener('keydown',function(e){if(e.key==='Escape'){closeM();return}if(e.key!=='Tab')return;var f=m.querySelectorAll('button,[href],video,[tabindex]:not([tabindex="-1"])');if(!f.length)return;var a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}})})();</script>
+  <div class="video-modal-body">
+    <video id="introVideo" controls preload="none" playsinline aria-label="Core Company 회사소개 영상"></video>
+    <div class="video-modal-panel" data-panel="ended" role="group" aria-labelledby="introVideoEnded" tabindex="-1" hidden>
+      <h4 id="introVideoEnded">우리 공간에는 어떻게 적용할 수 있을까요?</h4>
+      <div class="video-modal-actions">
+        <a class="btn" href="#contact" data-video-leave>도입 진단 문의</a>
+        <button type="button" class="btn" data-video-again>다시 보기</button>
+      </div>
+    </div>
+    <div class="video-modal-panel" data-panel="failed" role="group" aria-labelledby="introVideoFailed" aria-describedby="introVideoFailedWhy" tabindex="-1" hidden>
+      <h4 id="introVideoFailed">영상을 불러오지 못했습니다</h4>
+      <p id="introVideoFailedWhy">회사 통신망이나 인터넷 연결 때문일 수 있습니다. 영상을 보지 않아도 바로 문의하실 수 있습니다.</p>
+      <div class="video-modal-actions">
+        <a class="btn" href="#contact" data-video-leave>도입 진단 문의</a>
+        <button type="button" class="btn" data-video-again>다시 시도</button>
+      </div>
+    </div>
+  </div>
+  <p class="video-modal-note">배경과 인물, 목소리와 음악은 AI로 생성했습니다. 기기와 그래픽은 이해를 돕기 위한 연출이며 실제와 다를 수 있습니다.</p>
+  <p class="video-modal-sr" id="introVideoAbout">농장, 공장, 사무실, 집에서 AI가 사람의 일을 돕는 모습을 보여 주는 영상입니다. 소리가 나오며, 음성 안내는 화면 자막으로도 나옵니다.</p>
+  <p class="video-modal-sr" role="status" data-video-status></p>
+</dialog>
+<script>
+/* 회사소개 영상 창: 버튼을 누르기 전에는 표지, 재생기, 영상을 하나도 받지 않는다. */
+(function(){
+  var trigger=document.getElementById('introVideoTrigger'),modal=document.getElementById('introVideoModal');
+  if(!trigger||!modal)return;
+  if(!modal.showModal){trigger.hidden=true;return}
+  var set=modal.dataset,video=document.getElementById('introVideo'),body=modal.querySelector('.video-modal-body'),
+      status=modal.querySelector('[data-video-status]'),panels=modal.querySelectorAll('[data-panel]'),
+      HLS='application/vnd.apple.mpegurl',WAIT=15000,queue=[],hls=null,library=null,timer=0,turn=0;
+
+  function show(state){
+    var panel=null;
+    panels.forEach(function(p){p.hidden=p.dataset.panel!==state;if(!p.hidden)panel=p});
+    video.hidden=!!panel;
+    status.textContent=state==='loading'?'영상을 불러오는 중입니다.':'';
+    if(panel)panel.focus();
+  }
+  function unload(){
+    turn++;clearTimeout(timer);
+    if(hls){hls.destroy();hls=null}
+    video.pause();video.removeAttribute('src');video.load();
+  }
+  /* 15초 동안 화면이 나오지 않으면 다음 방법으로 넘어간다. */
+  function watch(){clearTimeout(timer);timer=setTimeout(function(){next(video.currentTime)},WAIT)}
+  function calm(){clearTimeout(timer)}
+
+  function begin(){
+    queue=[];
+    if(set.muxId)queue.push(playMux);
+    if(set.backup==='on')queue.push(playBackup);
+    next(0);
+  }
+  function next(at){
+    unload();
+    var way=queue.shift();
+    if(!way){show('failed');return}
+    show('loading');watch();way(at,turn);
+  }
+  function play(mine){
+    var p=video.play();
+    if(p)p.catch(function(e){
+      if(mine===turn&&e.name==='NotAllowedError'){calm();status.textContent='재생 단추를 누르면 시작합니다.'}
+    });
+  }
+  function direct(src,at,mine){
+    if(at)video.addEventListener('loadedmetadata',function(){if(mine===turn)video.currentTime=at},{once:true});
+    video.src=src;play(mine);
+  }
+  function playBackup(at,mine){direct(set.backupSrc,at,mine)}
+  function playMux(at,mine){
+    var src='https://stream.mux.com/'+set.muxId+'.m3u8',native=video.canPlayType(HLS);
+    /* 사파리와 아이폰은 그대로 재생한다. 나머지는 hls.js를 이때 받는다. */
+    if(native&&window.WebKitPlaybackTargetAvailabilityEvent){direct(src,at,mine);return}
+    load().then(function(Hls){
+      if(mine!==turn)return;
+      if(!Hls.isSupported()){if(native)direct(src,at,mine);else next(at);return}
+      hls=new Hls({startPosition:at||-1,capLevelToPlayerSize:true});
+      hls.on(Hls.Events.ERROR,function(e,data){if(data.fatal&&mine===turn)next(video.currentTime||at)});
+      hls.loadSource(src);hls.attachMedia(video);play(mine);
+    },function(){if(mine===turn)next(at)});
+  }
+  function load(){
+    return library||(library=new Promise(function(done,fail){
+      var s=document.createElement('script');
+      s.src=set.hlsSrc;
+      s.onload=function(){window.Hls?done(window.Hls):fail()};
+      s.onerror=function(){library=null;s.remove();fail()};
+      document.head.appendChild(s);
+    }));
+  }
+
+  video.addEventListener('playing',function(){calm();status.textContent=''});
+  video.addEventListener('timeupdate',calm);
+  video.addEventListener('waiting',function(){if(!video.paused&&!video.ended)watch()});
+  video.addEventListener('play',function(){if(video.readyState<3)watch()});
+  video.addEventListener('pause',function(){if(video.readyState)calm()});
+  video.addEventListener('error',function(){if(!hls&&video.getAttribute('src'))next(video.currentTime)});
+  video.addEventListener('ended',function(){
+    calm();
+    if(document.fullscreenElement)document.exitFullscreen();
+    if(video.webkitDisplayingFullscreen)video.webkitExitFullscreen();
+    show('ended');
+  });
+
+  trigger.addEventListener('click',function(){
+    video.poster=set.poster;body.style.backgroundImage='url("'+set.poster+'")';
+    document.body.classList.add('modal-open');
+    modal.showModal();begin();
+  });
+  function leave(){document.body.classList.remove('modal-open');modal.close()}
+  modal.addEventListener('close',function(){document.body.classList.remove('modal-open');unload();show('')});
+  modal.addEventListener('click',function(e){
+    if(e.target===modal||e.target.closest('[data-video-close],[data-video-leave]'))leave();
+    else if(e.target.closest('[data-video-again]')){begin();video.focus()}
+  });
+})();
+</script>
 <script>
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
