@@ -21,12 +21,17 @@ if (!existsSync(blogDist)) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 
+// 안쪽 링크에서 .html을 뗀다. 원본 파일은 .html이 있어야 이 PC에서 바로 열어도 넘어가고,
+// Cloudflare Pages는 .html 주소를 한 번 더 넘기므로 올릴 때는 없는 쪽이 맞다.
+const cleanLinks = (html) =>
+  html.replace(/href="(?:\.?\/)?([\w-]+)\.html(#[\w-]*)?"/g, (all, page, hash = '') => `href="/${page === 'index' ? '' : page}${hash}"`);
+
 // 2) 홈페이지 정적자산: 루트의 *.html 전부 + assets/ 디렉터리
 let copied = [];
 for (const name of readdirSync(root)) {
   const src = join(root, name);
   if (name.endsWith('.html') && statSync(src).isFile()) {
-    writeFileSync(join(out, name), withPrices(name, readFileSync(src, 'utf8')));
+    writeFileSync(join(out, name), cleanLinks(withPrices(name, readFileSync(src, 'utf8'))));
     copied.push(name);
   }
 }
