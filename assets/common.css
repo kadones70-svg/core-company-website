@@ -26,3 +26,5 @@ body{word-break:keep-all;overflow-wrap:break-word}
 }
 /* 단추 글자 크기를 두 곳에서 같게 */
 .btn{font-size:15px}
+/* 그림 안내: 이미 있는 안내 글 바로 아래 작은 글씨 */
+.pic-note{display:block;margin:10px 0 0;color:#5C564F;font-size:13px;line-height:1.6}
