@@ -28,3 +28,4 @@ body{word-break:keep-all;overflow-wrap:break-word}
 .btn{font-size:15px}
 /* 그림 안내: 이미 있는 안내 글 바로 아래 작은 글씨 */
 .pic-note{display:block;margin:10px 0 0;color:#5C564F;font-size:13px;line-height:1.6}
+.catalog-note .pic-note{margin-top:4px;color:inherit}
