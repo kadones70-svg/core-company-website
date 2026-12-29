@@ -1,14 +1,30 @@
 ---
-import { CATEGORY_DEFINITIONS, SITE, categoryPath } from '../config/site';
+import { SITE } from '../config/site';
 import { buildContactUrl } from '../lib/tracking';
 
 const year = new Date().getFullYear();
+const quickLinks = [
+  { label: '적용 공간', href: '/#spaces' },
+  { label: '제조 현장', href: '/catalog-manufacturing' },
+  { label: '스마트 오피스', href: '/catalog-office' },
+  { label: '숙박·민박', href: '/catalog-hospitality' },
+  { label: '주거', href: '/catalog-home' },
+  { label: '스마트팜', href: '/catalog-farm' },
+  { label: '로컬 AI', href: '/catalog-local-ai' },
+  { label: '블로그', href: `${SITE.basePath}/` },
+  {
+    label: '도입 진단 문의',
+    href: buildContactUrl({ cta: 'footer' }),
+    isContact: true
+  },
+  { label: '개인정보처리방침', href: '/privacy' }
+];
 ---
 
 <footer class="site-footer" data-pagefind-ignore="all">
   <div class="container site-footer__grid">
     <div class="site-footer__brand">
-      <a href={SITE.homeUrl} class="site-footer__brand-link">
+      <a href="/" class="site-footer__brand-link">
         <img src={SITE.logoPath} width="48" height="48" alt="" loading="lazy" decoding="async" />
         <span>
           <strong>CORE COMPANY</strong>
@@ -18,43 +34,40 @@ const year = new Date().getFullYear();
       <p>현장의 문제를 먼저 살피고, 필요한 기술의 범위와 운영 기준을 함께 정리합니다.</p>
     </div>
 
-    <nav class="site-footer__nav" aria-label="블로그 카테고리">
-      <h2>블로그 카테고리</h2>
+    <nav class="site-footer__nav" aria-label="바로가기">
+      <h2>바로가기</h2>
       <ul>
-        {CATEGORY_DEFINITIONS.map((category) => (
-          <li><a href={categoryPath(category.name)}>{category.name}</a></li>
+        {quickLinks.map((item) => (
+          <li>
+            {item.isContact ? (
+              <a
+                href={item.href}
+                data-analytics-event="contact_cta_click"
+                data-analytics-cta="footer"
+                data-testid="contact-cta"
+                data-cta-position="footer"
+              >
+                {item.label}
+              </a>
+            ) : (
+              <a href={item.href}>{item.label}</a>
+            )}
+          </li>
         ))}
       </ul>
     </nav>
 
-    <nav class="site-footer__nav" aria-label="Core Company 관련 링크">
-      <h2>Core Company</h2>
+    <div class="site-footer__info">
+      <h2>회사 정보</h2>
       <ul>
-        <li><a href={SITE.homeUrl}>공식 홈페이지</a></li>
-        <li><a href={`${SITE.basePath}/editorial-policy/`}>저자·편집 원칙</a></li>
-        <li><a href={`${SITE.basePath}/search/`}>블로그 검색</a></li>
-        <li><a href={SITE.privacyUrl}>개인정보처리방침</a></li>
-        <li>
-          <a href={SITE.naverBlogUrl} target="_blank" rel="noopener noreferrer">
-            네이버 블로그 <span class="visually-hidden">(새 창)</span>
-          </a>
-        </li>
-        <li>
-          <a
-            href={buildContactUrl({ cta: 'footer' })}
-            data-analytics-event="contact_cta_click"
-            data-analytics-cta="footer"
-            data-testid="contact-cta"
-            data-cta-position="footer"
-          >
-            도입 진단 문의
-          </a>
-        </li>
+        <li>코어컴퍼니(Core Company) · 대표 김지용</li>
+        <li>사업자등록번호 302-13-00056</li>
+        <li>서울특별시 성북구 보국문로30길 15</li>
+        <li><a href="mailto:kadones@naver.com">kadones@naver.com</a></li>
       </ul>
-    </nav>
+    </div>
   </div>
   <div class="container site-footer__legal">
     <p>© {year} Core Company. All rights reserved.</p>
-    <p>CORE COMPANY EDITORIAL / PRACTICAL &amp; SOURCED</p>
   </div>
 </footer>

@@ -38,18 +38,18 @@ const {
 <style>
   .post-rows { border-top: 1px solid var(--color-ink); }
   .post-rows article { display: grid; grid-template-columns: 12rem minmax(145px, .55fr) minmax(0, 2fr) auto; gap: 36px; padding: 32px 0; border-bottom: 1px solid var(--color-border); }
-  .post-rows__thumb { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius-card); background: var(--color-border); }
+  .post-rows__thumb { width: 100%; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius-card); background: #EAE6DF; }
   .post-rows__thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .post-rows__category { display: grid; align-content: start; gap: 8px; font: 700 .75rem var(--font-mono); color: var(--color-orange-accessible); }
+  .post-rows__category { display: grid; align-content: start; gap: 6px; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
   .post-rows__category span:last-child { color: var(--color-muted); font-weight: 500; }
-  .post-rows h2 { margin: 0 0 10px; font-size: 1.45rem; line-height: 1.42; }
-  .post-rows h2 a { color: inherit; text-decoration-color: var(--color-orange); text-decoration-thickness: 1px; text-underline-offset: 5px; }
-  .post-rows__body > p { margin: 0; color: var(--color-muted); line-height: 1.65; }
-  .post-rows ul { display: flex; flex-wrap: wrap; gap: 8px 12px; margin: 14px 0 0; padding: 0; list-style: none; color: var(--color-blue); font-size:0.875rem; }
-  .post-rows__meta { display: flex; gap: 16px; font: .75rem var(--font-mono); color: var(--color-muted); white-space: nowrap; }
-  .post-empty { padding: 52px; border: 1px solid var(--color-border); background: var(--color-surface); }
+  .post-rows h2 { margin: 0 0 10px; font-size: 1.375rem; line-height: 1.38; }
+  .post-rows h2 a { display: inline-block; padding-block: 4px; color: inherit; text-decoration-color: var(--color-orange); text-decoration-thickness: 1px; text-underline-offset: 5px; }
+  .post-rows__body > p { margin: 0; color: var(--color-muted); font-size: 1rem; line-height: 1.65; }
+  .post-rows ul { display: flex; flex-wrap: wrap; gap: 8px 12px; margin: 14px 0 0; padding: 0; list-style: none; color: var(--color-blue); font-size: 0.875rem; }
+  .post-rows__meta { display: flex; gap: 14px; font: 500 0.875rem/1.5 var(--font-sans); color: var(--color-muted); white-space: nowrap; }
+  .post-empty { padding: 52px; border: 1px solid var(--color-card-border); border-radius: var(--radius-card); background: var(--color-surface); }
   .post-empty > span { font: 2rem var(--font-mono); color: var(--color-orange); }
-  .post-empty h2 { margin: 16px 0 8px; font-size: 1.55rem; }
+  .post-empty h2 { margin: 16px 0 8px; font-size: 1.5rem; }
   .post-empty p { margin: 0; color: var(--color-muted); }
   /* 네 칸이면 제목 칸이 너무 좁아지는 폭: 그림 옆에 분류, 제목, 날짜를 차례로 쌓는다 */
   @media (min-width: 761px) and (max-width: 1000px) {
