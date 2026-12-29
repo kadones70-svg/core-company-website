@@ -40,7 +40,7 @@
 <a href="#spaces"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h2M13 10h2M9 14h2M13 14h2M9 18h2M13 18h2"/></svg>적용 공간</a>
 <div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="/catalog-local-ai">로컬 AI</a><a href="catalog-manufacturing.html">제조 현장</a><a href="catalog-office.html">스마트 오피스</a><a href="catalog-hospitality.html">숙박·민박</a><a href="catalog-home.html">주거</a><a href="catalog-farm.html">스마트팜</a></div></div>
 <a href="#method"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h5l0 4M14 12h3l0 4"/></svg>진행 방식</a>
-<a href="#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>아키텍처</a>
+<a href="#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>구성 방식</a>
 <a href="#faq"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
 <a href="https://corecompany.net/blog/"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>블로그</a>
 <a class="btn" href="#contact">도입 진단 문의</a>
@@ -261,39 +261,41 @@
 <article class="step">
 <span class="no">1단계 진단</span>
 <h3>공간 진단</h3>
-<p>운영 목적, 설비·기기, 데이터, 사용자와 책임 주체의 현재 상태를 확인합니다.</p>
+<p class="step-body-gap">운영 목적, 설비·기기, 데이터, 사용자와 책임 주체의 현재 상태를 확인합니다.</p>
 <div class="deliver">받는 것: 현황 요약과 우선 과제</div>
 </article>
 <article class="step">
 <span class="no">2단계 작은 검증</span>
 <h3>범위 제한 PoC</h3>
-<p>한 공정 또는 한 업무에 한정해 PoC(작은 범위로 먼저 해 보기) 기간·데이터·기준·책임을 합의합니다.</p>
+<p class="step-body-gap">한 공정 또는 한 업무에 한정해 PoC(작은 범위로 먼저 해 보기) 기간·데이터·기준·책임을 합의합니다.</p>
 <div class="deliver">받는 것: PoC 범위와 성공 기준</div>
-<details class="poc-fold" id="poc">
-<summary>작은 검증(PoC) 기준 보기</summary>
-<div class="poc-fold-body">
-<dl class="poc-kpi">
+<button type="button" class="poc-toggle" id="pocToggle" aria-expanded="false" aria-controls="poc">작은 검증(PoC) 기준 보기 <span class="poc-toggle-icon" aria-hidden="true">+</span></button>
+</article>
+<article class="step">
+<span class="no">3단계 설계</span>
+<h3>통합 설계</h3>
+<p class="step-body-gap">AI, 센서, 자동화, 연동과 안전 기준을 공간 조건에 맞춰 설계합니다.</p>
+<div class="deliver">받는 것: 구성·역할·비용 검토안</div>
+</article>
+<article class="step">
+<span class="no">4단계 운영 검토</span>
+<h3>운영·확장 검토</h3>
+<p class="step-body-gap">검증 결과와 운영 부담을 비교하고 다음 범위와 교육 계획을 검토합니다.</p>
+<div class="deliver">받는 것: 결과 검토와 다음 의사결정</div>
+</article>
+</div>
+<div class="poc-panel" id="poc" hidden>
+<div class="poc-panel-head">
+<h3>2단계 작은 검증(PoC) 기준</h3>
+<button type="button" class="poc-close" id="pocClose" aria-label="작은 검증 기준 접기">접기</button>
+</div>
+<dl class="poc-kpi-wide">
 <div><dt>범위</dt><dd>대상 공간, 공정 또는 업무, 연결 데이터와 제외 범위를 문서화합니다.</dd></div>
 <div><dt>책임</dt><dd>고객과 수행 주체의 역할, 승인과 안전 책임을 사전에 검토합니다.</dd></div>
 <div><dt>성공 기준</dt><dd>생산성, 품질, 안전, 에너지, 서비스 운영 가운데 고객이 고른 기준을 비교합니다.</dd></div>
 <div><dt>결과</dt><dd>성과와 확장 여부는 PoC 종료 후 고객별 결과로 판단합니다.</dd></div>
 </dl>
 <p class="poc-callout">PoC 기간, 비용, 데이터 접근, 결과의 활용 범위는 공간 진단과 계약 협의 후 개별 확정합니다.</p>
-</div>
-</details>
-</article>
-<article class="step">
-<span class="no">3단계 설계</span>
-<h3>통합 설계</h3>
-<p>AI, 센서, 자동화, 연동과 안전 기준을 공간 조건에 맞춰 설계합니다.</p>
-<div class="deliver">받는 것: 구성·역할·비용 검토안</div>
-</article>
-<article class="step">
-<span class="no">4단계 운영 검토</span>
-<h3>운영·확장 검토</h3>
-<p>검증 결과와 운영 부담을 비교하고 다음 범위와 교육 계획을 검토합니다.</p>
-<div class="deliver">받는 것: 결과 검토와 다음 의사결정</div>
-</article>
 </div>
 </div>
 </section>
@@ -320,7 +322,7 @@
 <div class="arch-step-media"><img src="assets/images/local-ai-catalog-hero-v5.webp" alt="상판 위에 놓인 흰 AI 기기에서 빛 선이 뻗는 모습" loading="lazy"></div>
 <div class="arch-step-body">
 <span class="arch-step-label">2 · 회사 안 처리</span>
-<h3>회사 안 흰 AI 기기</h3>
+<h3>회사 안 AI 기기</h3>
 <p>외부로 내보내기 어려운 자료를 회사 안 장비에서 분석하고 정리합니다.</p>
 </div>
 </article>
@@ -581,6 +583,34 @@
   document.addEventListener('menutoggle', syncBar);
   document.addEventListener('admodal', syncBar);
   syncBar();
+})();
+</script>
+<script>
+/* 2단계 작은 검증(PoC) 펼침 패널 */
+(function(){
+  var toggle = document.getElementById('pocToggle');
+  var panel = document.getElementById('poc');
+  var closeBtn = document.getElementById('pocClose');
+  if (!toggle || !panel) return;
+  var icon = toggle.querySelector('.poc-toggle-icon');
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (icon) icon.textContent = open ? '–' : '+';
+  }
+  toggle.addEventListener('click', function(){
+    var next = panel.hidden;
+    setOpen(next);
+    if (next) panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  });
+  if (closeBtn) {
+    closeBtn.addEventListener('click', function(){
+      setOpen(false);
+      toggle.focus();
+    });
+  }
+  if (window.location.hash === '#poc') setOpen(true);
+  window.addEventListener('hashchange', function(){ if (window.location.hash === '#poc') setOpen(true); });
 })();
 </script>
 <script>document.getElementById('inquiryForm').addEventListener('submit',function(){document.getElementById('formStatus').textContent='문의가 전송 중입니다.'});</script>
