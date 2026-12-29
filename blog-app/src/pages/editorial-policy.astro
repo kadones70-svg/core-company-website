@@ -9,10 +9,10 @@ import { withBase } from '@/lib/paths';
   <main id="main-content" data-pagefind-ignore>
     <header class="policy-header section-shell">
       <Breadcrumbs items={[{ label: '블로그', href: withBase('/') }, { label: '저자·편집 원칙' }]} />
-      <p>EDITORIAL POLICY / VERSION 1.1</p><h1>쉽게 읽히되,<br />근거는 가볍게 다루지 않습니다.</h1><span>마지막 수정: <time datetime="2026-12-28">2026. 12. 28.</time></span>
+      <p>편집 원칙</p><h1>쉽게 읽히되,<br />근거는 가볍게 다루지 않습니다.</h1><span>마지막 수정: <time datetime="2026-12-28">2026. 12. 28.</time></span>
     </header>
     <div class="policy-layout section-shell">
-      <aside aria-label="이 페이지 목차"><p>ON THIS PAGE</p><nav><a href="#purpose">목적</a><a href="#roles">작성과 검수</a><a href="#sources">출처 원칙</a><a href="#changes">수정 원칙</a><a href="#ai">AI 활용 공개</a><a href="#contact">오류 제보</a></nav></aside>
+      <aside aria-label="이 페이지 목차"><p>이 글의 차례</p><nav><a href="#purpose">목적</a><a href="#roles">작성과 검수</a><a href="#sources">출처 원칙</a><a href="#changes">수정 원칙</a><a href="#ai">AI 활용 공개</a><a href="#contact">오류 제보</a></nav></aside>
       <article class="policy-content">
         <section id="purpose"><span>01</span><h2>목적</h2><p>Core Company 블로그는 숙박·오피스·중소기업 운영자가 AI, IoT, 자동화를 검토할 때 필요한 판단 기준을 제공합니다. 특정 기술을 먼저 권하기보다 현재 업무 흐름, 관리 책임, 비용과 보안을 함께 살핍니다.</p></section>
         <section id="roles"><span>02</span><h2>작성과 검수</h2><p>각 글에는 작성자와 검수 상태를 표시합니다. 담당자가 아직 확인하지 않은 글에는 ‘검토 대기’라고 적습니다. 기술 설명은 적용 조건과 한계를 함께 적고, 법률·정책처럼 전문 판단이 필요한 내용은 일반 정보와 개별 자문을 구분합니다.</p><dl><div><dt>작성</dt><dd>문제 구조, 선택 기준, 실행 순서를 독자가 이해할 수 있는 언어로 정리합니다.</dd></div><div><dt>기술 검토</dt><dd>사실 관계, 기술 용어, 적용 조건, 과도한 일반화 여부를 확인합니다.</dd></div></dl></section>
@@ -27,24 +27,24 @@ import { withBase } from '@/lib/paths';
 </BaseLayout>
 
 <style>
-  .policy-header { padding-top: 32px; padding-bottom: 78px; border-bottom: 4px solid var(--color-orange); }
-  .policy-header > p { margin: 62px 0 14px; font: 700 .78rem var(--font-mono); letter-spacing: .08em; color: var(--color-orange-accessible); }
-  .policy-header h1 { max-width: 980px; margin: 0 0 26px; font-size: clamp(3.4rem, 6vw, 5rem); line-height: 1.08; letter-spacing: -.055em; }
-  .policy-header > span { font: .8rem var(--font-mono); color: var(--color-muted); }
-  .policy-layout { display: grid; grid-template-columns: 220px minmax(0, 720px); justify-content: center; gap: 100px; padding-top: 80px; padding-bottom: 110px; }
+  .policy-header { padding-top: 28px; padding-bottom: 64px; border-bottom: 4px solid var(--color-orange); }
+  .policy-header > p { margin: 40px 0 12px; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
+  .policy-header h1 { max-width: 920px; margin: 0 0 22px; font-size: 3rem; line-height: 1.18; letter-spacing: -0.02em; }
+  .policy-header > span { font: 500 0.875rem var(--font-sans); color: var(--color-muted); }
+  .policy-layout { display: grid; grid-template-columns: 220px minmax(0, 720px); justify-content: center; gap: 100px; padding-top: 68px; padding-bottom: 96px; }
   .policy-layout > aside { position: sticky; top: 110px; align-self: start; padding-left: 20px; border-left: 1px solid var(--color-border); }
-  .policy-layout aside > p { margin: 0 0 18px; font: 700 .72rem var(--font-mono); color: var(--color-muted); }
+  .policy-layout aside > p { margin: 0 0 16px; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
   .policy-layout nav { display: grid; }
-  .policy-layout nav a { display: flex; min-height: 44px; align-items: center; color: var(--color-muted); font-size:0.875rem; }
-  .policy-content section { scroll-margin-top: 120px; padding: 0 0 70px; }
-  .policy-content section + section { padding-top: 64px; border-top: 1px solid var(--color-border); }
-  .policy-content section > span { font: 700 .75rem var(--font-mono); color: var(--color-orange-accessible); }
-  .policy-content h2 { margin: 12px 0 22px; font-size: clamp(2rem, 3vw, 2.7rem); }
+  .policy-layout nav a { display: flex; min-height: 44px; align-items: center; color: var(--color-muted); font-size: 0.875rem; }
+  .policy-content section { scroll-margin-top: 120px; padding: 0 0 60px; }
+  .policy-content section + section { padding-top: 56px; border-top: 1px solid var(--color-border); }
+  .policy-content section > span { font: 700 0.8125rem var(--font-sans); color: var(--color-orange-accessible); }
+  .policy-content h2 { margin: 12px 0 22px; font-size: 2.25rem; line-height: 1.25; }
   .policy-content p { font-size: 1.0625rem; line-height: 1.82; }
   .policy-content dl { margin: 28px 0 0; border-top: 1px solid var(--color-ink); }
   .policy-content dl div { display: grid; grid-template-columns: 120px 1fr; gap: 24px; padding: 20px 0; border-bottom: 1px solid var(--color-border); }
-  .policy-content dt { font: 700 .78rem var(--font-mono); }
+  .policy-content dt { font: 700 0.875rem var(--font-sans); }
   .policy-content dd { margin: 0; line-height: 1.7; color: var(--color-muted); }
   @media (max-width: 850px) { .policy-layout { grid-template-columns: 1fr; gap: 40px; } .policy-layout > aside { position: static; } }
-  @media (max-width: 700px) { .policy-header > p { margin-top: 42px; } .policy-header h1 { font-size: 2.65rem; } .policy-header h1 br { display: none; } .policy-content p { font-size: 1rem; } .policy-content dl div { grid-template-columns: 1fr; gap: 8px; } }
+  @media (max-width: 700px) { .policy-header > p { margin-top: 24px; } .policy-header h1 { font-size: 1.875rem; } .policy-header h1 br { display: none; } .policy-content h2 { font-size: 1.75rem; } .policy-content p { font-size: 1rem; } .policy-content dl div { grid-template-columns: 1fr; gap: 8px; } }
 </style>
