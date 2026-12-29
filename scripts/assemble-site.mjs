@@ -21,10 +21,11 @@ if (!existsSync(blogDist)) {
 rmSync(out, { recursive: true, force: true });
 mkdirSync(out, { recursive: true });
 
-// 안쪽 링크에서 .html을 뗀다. 원본 파일은 .html이 있어야 이 PC에서 바로 열어도 넘어가고,
+// 안쪽 링크에서 .html을 뗀다(?area=... 쿼리와 #해시 모두 유지).
+// 원본 파일은 .html이 있어야 이 PC에서 바로 열어도 넘어가고,
 // Cloudflare Pages는 .html 주소를 한 번 더 넘기므로 올릴 때는 없는 쪽이 맞다.
 const cleanLinks = (html) =>
-  html.replace(/href="(?:\.?\/)?([\w-]+)\.html(#[\w-]*)?"/g, (all, page, hash = '') => `href="/${page === 'index' ? '' : page}${hash}"`);
+  html.replace(/href="(?:\.?\/)?([\w-]+)\.html(\?[^"#]*)?(#[\w-]*)?"/g, (all, page, query = '', hash = '') => `href="/${page === 'index' ? '' : page}${query}${hash}"`);
 
 // 2) 홈페이지 정적자산: 루트의 *.html 전부 + assets/ 디렉터리
 let copied = [];
@@ -33,6 +34,23 @@ for (const name of readdirSync(root)) {
   if (name.endsWith('.html') && statSync(src).isFile()) {
     writeFileSync(join(out, name), cleanLinks(withPrices(name, readFileSync(src, 'utf8'))));
     copied.push(name);
+  }
+}
+// 필수 HTML 페이지 확인 (404.html과 새 로컬 AI 카탈로그 포함)
+for (const requiredHtml of [
+  'index.html',
+  'catalog-local-ai.html',
+  'catalog-manufacturing.html',
+  'catalog-office.html',
+  'catalog-hospitality.html',
+  'catalog-home.html',
+  'catalog-farm.html',
+  'privacy.html',
+  '404.html',
+]) {
+  if (!copied.includes(requiredHtml)) {
+    console.error(`[assemble] ${requiredHtml} 없음 — 저장소 루트에 있어야 합니다.`);
+    process.exit(1);
   }
 }
 // 검색 안내 파일과 캐시 규칙(_headers). 404.html이 없으면 Cloudflare Pages가 없는 주소에도 첫 페이지를 200으로 보낸다.
@@ -44,10 +62,6 @@ for (const name of ['robots.txt', 'sitemap.xml', '_headers']) {
   }
   cpSync(src, join(out, name));
   copied.push(name);
-}
-if (!copied.includes('404.html')) {
-  console.error('[assemble] 404.html 없음 — 저장소 루트에 있어야 합니다.');
-  process.exit(1);
 }
 const assets = join(root, 'assets');
 if (existsSync(assets)) {

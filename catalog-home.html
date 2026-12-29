@@ -26,24 +26,23 @@
 <link rel="stylesheet" href="assets/site-header.css">
 <link rel="stylesheet" href="assets/common.css">
 </head>
-<body class="catalog-page">
+<body class="catalog-page has-mobile-cta" data-space="home">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="header" id="siteHeader">
 <div class="wrap headin">
 <a href="index.html" class="brand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
-<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small>
-</span>
+<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small></span>
 </a>
-<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰ 메뉴</button>
 <nav class="navlinks" aria-label="주요 메뉴">
 <a href="index.html#spaces"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h2M13 10h2M9 14h2M13 14h2M9 18h2M13 18h2"/></svg>적용 공간</a>
-<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="index.html#catalog">로컬 AI</a><a href="catalog-manufacturing.html">제조 현장</a><a href="catalog-office.html">스마트 오피스</a><a href="catalog-hospitality.html">숙박·민박</a><a href="catalog-home.html">주거</a><a href="catalog-farm.html">스마트팜</a></div></div>
+<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="catalog-local-ai.html">로컬 AI</a><a href="catalog-manufacturing.html">제조 현장</a><a href="catalog-office.html">스마트 오피스</a><a href="catalog-hospitality.html">숙박·민박</a><a href="catalog-home.html" aria-current="page">주거</a><a href="catalog-farm.html">스마트팜</a></div></div>
 <a href="index.html#method"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h5l0 4M14 12h3l0 4"/></svg>진행 방식</a>
 <a href="index.html#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>아키텍처</a>
 <a href="index.html#faq"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
-<a href="https://corecompany.net/blog/"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>블로그</a>
-<a class="btn" href="index.html#contact">도입 진단 문의</a>
+<a href="/blog/"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>블로그</a>
+<a class="btn" href="index.html?area=home#contact">도입 진단 문의</a>
 </nav>
 </div>
 </header>
@@ -51,9 +50,9 @@
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
-<p class="tag"><b>SPACE 04 /</b> Residential</p>
-<h1>주거<br>카탈로그</h1>
-<p>생활 공간의 기기 연동은 집 안에서의 제어, 권한, 개인정보 보호를 먼저 살펴 검토합니다. 임대 여부, 공사 범위, 보일러와 전기 조건에 따라 설치 범위가 달라집니다.</p>
+<p class="tag"><span class="tag-dot" aria-hidden="true"></span>카탈로그 · 공간 04</p>
+<h1>주거</h1>
+<p class="lead">생활 공간의 기기 연동은 집 안에서의 제어, 권한, 개인정보 보호를 먼저 살펴 검토합니다. 임대 여부, 공사 범위, 보일러와 전기 조건에 따라 설치 범위가 달라집니다.</p>
 </div>
 <img class="catalog-hero-visual" src="assets/images/catalog-home-v5.webp" alt="거실 낮은 장에 놓인 흰 AI 기기와 벽의 센서, 제어판이 보이는 집 연출 그림" width="1400" height="768">
 </div>
@@ -63,25 +62,36 @@
 <h2>기준 구성과 견적 기준</h2>
 <div class="grid">
 <article class="card">
-<img class="catalog-card-visual" src="assets/images/catalog-home-card-1-v5.webp" alt="선반 앞에 놓인 스마트홈 허브와 센서, 뒤쪽의 AI 기기와 공유기" width="760" height="428" loading="lazy">
-<span class="state">PACKAGE 01</span>
+<div class="card-media"><img class="catalog-card-visual" src="assets/images/catalog-home-card-1-v5.webp" alt="선반 앞에 놓인 스마트홈 허브와 센서, 뒤쪽의 AI 기기와 공유기" width="760" height="428" loading="lazy"></div>
+<span class="state">구성 01</span>
 <h3>로컬 허브 기준</h3>
-<p>조명과 센서 같은 스마트홈 기기를 잇는 대표 허브 예시입니다(Matter·Zigbee 규격).</p>
-<div class="price" data-price="st"><strong>공급 견적</strong><small>기기 수량과 규격 확인 후 확정</small></div>
+<dl class="card-specs">
+<div><dt>하는 일</dt><dd>집 안의 조명과 센서 같은 스마트홈 기기를 하나로 잇습니다.</dd></div>
+<div><dt>들어가는 것</dt><dd>대표 스마트홈 허브 예시(Matter·Zigbee 규격)</dd></div>
+<div><dt>먼저 확인할 것</dt><dd>기기 수량과 규격</dd></div>
+</dl>
+<div class="price" data-price="st"><span class="price-label">견적 방식</span><strong>공급 견적</strong><small>기기 수량과 규격 확인 후 확정</small></div>
 </article>
 <article class="card">
-<img class="catalog-card-visual" src="assets/images/catalog-home-card-2.webp" alt="조명과 센서, 공기청정기가 있는 거실" width="760" height="428" loading="lazy">
-<span class="state">PACKAGE 02</span>
+<div class="card-media"><img class="catalog-card-visual" src="assets/images/catalog-home-card-2.webp" alt="조명과 센서, 공기청정기가 있는 거실" width="760" height="428" loading="lazy"></div>
+<span class="state">구성 02</span>
 <h3>생활 자동화</h3>
-<p>조명, 온도, 문 열림 등은 생활 습관을 먼저 확인한 뒤 정합니다.</p>
-<div class="price"><strong>현장 견적</strong><small>기기 수량·호환 규격 확인 후 확정</small></div>
+<dl class="card-specs">
+<div><dt>하는 일</dt><dd>조명, 온도, 문 열림 등을 생활 습관에 맞춰 자동화합니다.</dd></div>
+<div><dt>먼저 확인할 것</dt><dd>생활 습관, 기기 수량, 호환 규격</dd></div>
+</dl>
+<div class="price"><span class="price-label">견적 방식</span><strong>현장 견적</strong><small>기기 수량·호환 규격 확인 후 확정</small></div>
 </article>
 <article class="card">
-<img class="catalog-card-visual" src="assets/images/catalog-home-card-3-v5.webp" alt="거실 수납장에 놓인 흰 AI 기기와 옆 벽의 센서, 제어판" width="760" height="428" loading="lazy">
-<span class="state">PACKAGE 03</span>
+<div class="card-media"><img class="catalog-card-visual" src="assets/images/catalog-home-card-3-v5.webp" alt="거실 수납장에 놓인 흰 AI 기기와 옆 벽의 센서, 제어판" width="760" height="428" loading="lazy"></div>
+<span class="state">구성 03</span>
 <h3>프라이버시 확장</h3>
-<p>로컬 AI와 접근 권한, 기록 보관 기준을 따로 설계합니다.</p>
-<div class="price"><strong>현장 견적</strong><small>개인정보 처리 범위 검토 후 확정</small></div>
+<dl class="card-specs">
+<div><dt>하는 일</dt><dd>집 안에서 처리하는 로컬 AI와 접근 권한, 기록 보관 기준을 따로 설계합니다.</dd></div>
+<div><dt>들어가는 것</dt><dd>로컬 AI, 접근 권한·기록 보관 기준 설계</dd></div>
+<div><dt>먼저 확인할 것</dt><dd>개인정보 처리 범위</dd></div>
+</dl>
+<div class="price"><span class="price-label">견적 방식</span><strong>현장 견적</strong><small>개인정보 처리 범위 검토 후 확정</small></div>
 </article>
 </div>
 <p class="note">비용은 제품 공급가, 현장 배선·설비 연동, 설치·보증·운영 범위에 따라 달라지며 현장 진단과 공급 견적 후 확정합니다.</p>
@@ -91,13 +101,48 @@
 <ul>
 <li><a href="https://www.samsungsvc.co.kr/shop/product/0000092705" target="_blank" rel="noopener">Samsung SmartThings Station 제품 정보</a></li>
 </ul>
+</div><!-- /source -->
+
+<div class="related-posts">
+<p class="tag">함께 읽을 글</p>
+<h2>주거 공간과 이어지는 블로그 글</h2>
+<div class="blog-grid">
+<article class="blog-card">
+<span class="blog-cat">자동화·IoT</span>
+<h3><a href="/blog/articles/iot-device-naming-inventory/">IoT 기기 이름을 '거실1'로 두면 장애 대응이 늦어집니다</a></h3>
+<p>위치_용도_번호와 ID·담당자·펌웨어·수명 원장</p>
+<span class="blog-more" aria-hidden="true">글 읽기 →</span>
+</article>
+<article class="blog-card">
+<span class="blog-cat">자동화·IoT</span>
+<h3><a href="/blog/articles/offline-first-iot-operation/">인터넷이 끊겨도 현장이 멈추지 않게 — 로컬 우선 설계</a></h3>
+<p>핵심 제어는 로컬, 클라우드는 조회·분석, 수동 스위치 보존</p>
+<span class="blog-more" aria-hidden="true">글 읽기 →</span>
+</article>
 </div>
-<div class="cta"><strong>공간과 운영 조건에 맞는 구성부터 검토합니다.</strong><a class="btn" href="index.html#contact">도입 진단 문의</a></div>
+</div>
+
+<nav class="space-pager" aria-label="다른 공간 카탈로그">
+<a class="pager-link prev" href="catalog-hospitality.html">
+<span class="pager-dir">← 이전 공간</span>
+<span class="pager-name">숙박·민박</span>
+</a>
+<a class="pager-link next" href="catalog-farm.html">
+<span class="pager-dir">다음 공간 →</span>
+<span class="pager-name">스마트팜</span>
+</a>
+</nav>
+
+<div class="cta">
+<div class="cta-copy"><strong>주거 공간에 맞는 구성을 문의해 보세요.</strong></div>
+<a class="btn" href="index.html?area=home#contact">도입 진단 문의</a>
+</div>
 </div>
 </section>
 </main>
-<footer class="footer">
-<div class="wrap footin">
+<footer class="footer site-footer">
+<div class="wrap">
+<div class="footer-grid">
 <div class="footbrand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
 <div>
@@ -105,14 +150,37 @@
 <small>On-Premise AI, Rooted in Space.</small>
 </div>
 </div>
-<div class="footlinks">
-<a href="privacy.html">개인정보처리방침</a>
-<a href="https://corecompany.net/blog/">블로그</a>
-<a href="index.html#contact">도입 진단 문의</a>
+<div class="footer-col">
+<h2 class="footer-col-title">바로가기</h2>
+<ul class="foot-nav-list">
+<li><a href="index.html#spaces">적용 공간</a></li>
+<li><a href="catalog-local-ai.html">로컬 AI</a></li>
+<li><a href="catalog-manufacturing.html">제조 현장</a></li>
+<li><a href="catalog-office.html">스마트 오피스</a></li>
+<li><a href="catalog-hospitality.html">숙박·민박</a></li>
+<li><a href="catalog-home.html">주거</a></li>
+<li><a href="catalog-farm.html">스마트팜</a></li>
+<li><a href="/blog/">블로그</a></li>
+<li><a href="index.html#contact">도입 진단 문의</a></li>
+<li><a href="privacy.html">개인정보처리방침</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2 class="footer-col-title">회사 정보</h2>
+<ul class="foot-info-list">
+<li>코어컴퍼니(Core Company) · 대표 김지용</li>
+<li>사업자등록번호 302-13-00056</li>
+<li>서울특별시 성북구 보국문로30길 15</li>
+<li><a href="mailto:kadones@naver.com">kadones@naver.com</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
 <p>© 2026 Core Company. All rights reserved.</p>
 </div>
 </div>
 </footer>
+<div class="mobile-cta-bar"><a class="btn" href="index.html?area=home#contact">도입 진단 문의</a></div>
 <script src="assets/menu.js"></script>
 </body>
 </html>
