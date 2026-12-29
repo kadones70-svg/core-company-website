@@ -1534,3 +1534,6 @@ section[id], details[id] { scroll-margin-top: 84px; }
     transform: none;
   }
 }
+
+/* 문의 양식 칸 안의 글은 보통 굵기로 */
+#inquiryForm input, #inquiryForm select, #inquiryForm textarea { font-weight: 400; }
