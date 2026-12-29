@@ -12,13 +12,13 @@ const quickLinks = [
   { label: '스마트팜', href: '/catalog-farm' },
   { label: '로컬 AI', href: '/catalog-local-ai' },
   { label: '블로그', href: `${SITE.basePath}/` },
-  { label: '저자·편집 원칙', href: `${SITE.basePath}/editorial-policy/` },
   {
     label: '도입 진단 문의',
     href: buildContactUrl({ cta: 'footer' }),
     isContact: true
   },
-  { label: '개인정보처리방침', href: '/privacy' }
+  { label: '개인정보처리방침', href: '/privacy' },
+  { label: '저자·편집 원칙', href: `${SITE.basePath}/editorial-policy/` }
 ];
 ---
 
@@ -26,13 +26,12 @@ const quickLinks = [
   <div class="container site-footer__grid">
     <div class="site-footer__brand">
       <a href="/" class="site-footer__brand-link">
-        <img src={SITE.logoPath} width="48" height="48" alt="" loading="lazy" decoding="async" />
+        <img src={SITE.logoPath} width="43" height="43" alt="Core Company" loading="lazy" decoding="async" />
         <span>
           <strong>CORE COMPANY</strong>
-          <small>On-Premise AI, Rooted in Space</small>
+          <small>On-Premise AI, Rooted in Space.</small>
         </span>
       </a>
-      <p>현장의 문제를 먼저 살피고, 필요한 기술의 범위와 운영 기준을 함께 정리합니다.</p>
     </div>
 
     <nav class="site-footer__nav" aria-label="바로가기">

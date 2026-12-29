@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import ContactCta from '@/components/ContactCta.astro';
+import MdotText from '@/components/MdotText.astro';
 import PostRows from '@/components/PostRows.astro';
 import { assertUniqueTagRoutes, tagToSlug } from '@/config/content';
 import { withBase } from '@/lib/paths';
@@ -24,10 +25,10 @@ const canonicalPath = withBase(`/tag/${tagToSlug(tag)}/`);
   <main id="main-content" data-pagefind-ignore>
     <header class="tag-header section-shell">
       <Breadcrumbs items={[{ label: '블로그', href: withBase('/') }, { label: `#${tag}` }]} />
-      <p>주제별 모아보기</p><h1>#{tag}</h1><span>{posts.length}개의 공개 글</span>
+      <p>주제별 모아보기</p><h1>#<MdotText text={tag} /></h1><span>{posts.length}개의 공개 글</span>
     </header>
     <section class="tag-body section-shell" aria-labelledby="tag-list-title">
-      <h2 id="tag-list-title">{tag} 관련 글</h2>
+      <h2 id="tag-list-title"><MdotText text={tag} /> 관련 글</h2>
       <PostRows posts={posts} emptyTitle={`#${tag} 글을 준비하고 있습니다.`} />
     </section>
     <ContactCta position="tag-bottom" />
