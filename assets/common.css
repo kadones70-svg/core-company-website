@@ -18,9 +18,10 @@ body{word-break:keep-all;overflow-wrap:break-word}
 @media(max-width:560px){
   .headin{gap:10px}
   .brand{min-width:0;flex:1;gap:8px;overflow:hidden}
-  .brand img{width:40px;height:40px;flex:none}
-  .brand span{min-width:0}
-  .brand small{font-family:var(--sans);font-size:12px;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis}
+  .brand img{width:42px;height:42px;flex:none}
+  .brand span{min-width:0;font-size:15px;line-height:1.2}
+  .brand small{font:500 12px/1.25 var(--sans);letter-spacing:-.01em;white-space:normal}
+  .menu{min-width:76px;padding:0 12px;flex:none}
 }
 /* 휴대폰 메뉴 단추: ☰ 메뉴 */
 .menu{
@@ -68,7 +69,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     align-items:center;
     min-height:48px;
     padding:11px 4px;
-    font-size:15px;
+    font-size:16px;
   }
   .header.open .navlinks .btn{display:inline-flex;width:100%;margin-top:12px}
   .header.open .catalog-nav{display:block}
@@ -101,7 +102,7 @@ body{word-break:keep-all;overflow-wrap:break-word}
     min-height:44px;
     padding:10px 12px;
     border-radius:10px;
-    font-size:14px;
+    font-size:15px;
   }
 }
 @media(max-width:560px){
