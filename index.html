@@ -706,10 +706,10 @@ h1{font-size:clamp(48px,5vw,68px)}
   trigger.addEventListener('click',function(){
     video.poster=set.poster;body.style.backgroundImage='url("'+set.poster+'")';
     document.body.classList.add('modal-open');
-    modal.showModal();begin();
+    modal.showModal();document.dispatchEvent(new Event('admodal'));begin();
   });
   function leave(){document.body.classList.remove('modal-open');modal.close()}
-  modal.addEventListener('close',function(){document.body.classList.remove('modal-open');unload();show('')});
+  modal.addEventListener('close',function(){document.body.classList.remove('modal-open');unload();show('');document.dispatchEvent(new Event('admodal'))});
   modal.addEventListener('click',function(e){
     if(e.target===modal||e.target.closest('[data-video-close],[data-video-leave]'))leave();
     else if(e.target.closest('[data-video-again]')){begin();video.focus()}
@@ -729,17 +729,17 @@ h1{font-size:clamp(48px,5vw,68px)}
 })();
 </script>
 <script>
-/* 공간 영상: 처음에는 정지 그림. 카드가 화면에 가까워지면 받기 시작하고, 화면에 보일 때만 돈다. 코어 4개 이하나 메모리 4GB 이하 기기는 메인 영상까지 합쳐 한 번에 2개만 돌린다. 움직임 줄이기, 데이터 절약에는 받지 않는다 */
+/* 공간 영상: 처음에는 정지 그림. 카드가 화면에 가까워지면 받기 시작하고, 화면에 보일 때만 돈다. 광고 창이 열려 있으면 멈춘다. 코어 4개 이하나 메모리 4GB 이하 기기는 메인 영상까지 합쳐 한 번에 2개만 돌린다. 움직임 줄이기, 데이터 절약에는 받지 않는다 */
 (function(){
   var vids=[].slice.call(document.querySelectorAll('video.sector-vid'));
   if(!vids.length||!window.IntersectionObserver)return;
   var calm=matchMedia('(prefers-reduced-motion: reduce)'),thin=matchMedia('(prefers-reduced-data: reduce)'),net=navigator.connection;
-  var slow=navigator.hardwareConcurrency<=4||navigator.deviceMemory<=4,hero=document.querySelector('.hero-film video');
+  var slow=navigator.hardwareConcurrency<=4||navigator.deviceMemory<=4,hero=document.querySelector('.hero-film video'),ad=document.getElementById('introVideoModal');
   var near=[],seen=[];
   function ask(i){var v=vids[i];if(v.preload==='none'){v.preload='auto';v.load()}}
   function sync(){
     var still=calm.matches||thin.matches||(net&&net.saveData),room=slow?2-(hero&&!hero.paused?1:0):vids.length;
-    var play=vids.map(function(v,i){return i}).filter(function(i){return !still&&!document.hidden&&seen[i]>0}).sort(function(a,b){return seen[b]-seen[a]||a-b}).slice(0,room);
+    var play=vids.map(function(v,i){return i}).filter(function(i){return !still&&!document.hidden&&!(ad&&ad.open)&&seen[i]>0}).sort(function(a,b){return seen[b]-seen[a]||a-b}).slice(0,room);
     vids.forEach(function(v,i){
       if(near[i]&&!still)ask(i);
       if(play.indexOf(i)<0){v.pause();return}
@@ -751,14 +751,15 @@ h1{font-size:clamp(48px,5vw,68px)}
   vids.forEach(function(v){v.muted=true;load.observe(v);show.observe(v)});
   if(hero){hero.addEventListener('playing',sync);hero.addEventListener('pause',sync)}
   document.addEventListener('visibilitychange',sync);
+  document.addEventListener('admodal',sync);
   [calm,thin].forEach(function(q){if(q.addEventListener)q.addEventListener('change',sync)});
 })();
 </script>
 <script>
-/* 메인 영상: 첫 장면 그림이 뜬 뒤, 자리가 화면에 보일 때 받기 시작하고 보일 때만 돈다. 560폭 이하는 720폭 판을 받는다. 움직임 줄이기, 데이터 절약, 재생이 막힌 기기에는 그림만 남는다 */
+/* 메인 영상: 첫 장면 그림이 뜬 뒤, 자리가 화면에 보일 때 받기 시작하고 보일 때만 돈다. 광고 창이 열려 있으면 멈춘다. 560폭 이하는 720폭 판을 받는다. 움직임 줄이기, 데이터 절약, 재생이 막힌 기기에는 그림만 남는다 */
 (function(){
   var film=document.querySelector('.hero-film');if(!film||!window.IntersectionObserver)return;
-  var img=film.querySelector('img'),v=film.querySelector('video'),net=navigator.connection;
+  var img=film.querySelector('img'),v=film.querySelector('video'),net=navigator.connection,ad=document.getElementById('introVideoModal');
   var calm=matchMedia('(prefers-reduced-motion: reduce)'),thin=matchMedia('(prefers-reduced-data: reduce)');
   var seen=false,blocked=false,loaded=false,plain=false,small=matchMedia('(max-width:560px)').matches;
   var av1=small?v.dataset.av1Small:v.dataset.av1,mp4=small?v.dataset.mp4Small:v.dataset.mp4;
@@ -766,7 +767,7 @@ h1{font-size:clamp(48px,5vw,68px)}
   function source(url,type){var s=document.createElement('source');s.src=url;s.type=type;v.appendChild(s);return s}
   function sync(){
     if(calm.matches||thin.matches||(net&&net.saveData)){v.pause();v.classList.remove('on');return}
-    if(blocked||!seen||document.hidden){v.pause();return}
+    if(blocked||!seen||document.hidden||(ad&&ad.open)){v.pause();return}
     if(!loaded){
       loaded=true;v.muted=true;
       source(av1,small?'video/mp4; codecs="av01.0.04M.08"':'video/mp4; codecs="av01.0.08M.08"');
@@ -782,6 +783,7 @@ h1{font-size:clamp(48px,5vw,68px)}
   /* AV1을 틀다 멈추면 H.264로 한 번 더 */
   v.addEventListener('error',function(){v.classList.remove('on');if(plain)return off();plain=true;v.src=mp4;sync()});
   document.addEventListener('visibilitychange',sync);
+  document.addEventListener('admodal',sync);
   [calm,thin].forEach(function(q){if(q.addEventListener)q.addEventListener('change',sync)});
   var ready=img.decode?img.decode().catch(function(){}):Promise.resolve();
   ready.then(function(){new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting;sync()},{threshold:.05}).observe(film)});
