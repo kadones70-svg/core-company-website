@@ -9,6 +9,7 @@ export interface Props {
 const { activePath = Astro.url.pathname } = Astro.props;
 
 const navigation = [
+  { label: '회사 홈', href: '/' },
   { label: '블로그 홈', href: `${SITE.basePath}/` },
   ...CATEGORY_DEFINITIONS.map((category) => ({
     label: category.shortLabel,
@@ -22,14 +23,14 @@ const normalizePath = (path: string) => (path.endsWith('/') ? path : `${path}/`)
 const currentPath = normalizePath(activePath);
 const isCurrent = (href: string) => {
   const path = normalizePath(new URL(href, SITE.siteUrl).pathname);
-  if (path === `${SITE.basePath}/`) return currentPath === path;
+  if (path === '/' || path === `${SITE.basePath}/`) return currentPath === path;
   return currentPath.startsWith(path);
 };
 ---
 
 <header class="site-header" data-site-header data-pagefind-ignore="all">
   <div class="container site-header__inner">
-    <a class="site-brand" href={SITE.homeUrl} aria-label="Core Company 공식 홈페이지로 이동">
+    <a class="site-brand" href="/" aria-label="Core Company 공식 홈페이지로 이동">
       <img
         class="site-brand__logo"
         src={SITE.logoPath}
@@ -41,7 +42,7 @@ const isCurrent = (href: string) => {
       />
       <span class="site-brand__wordmark">
         <strong>CORE COMPANY</strong>
-        <span>BLOG / EDITORIAL</span>
+        <span>블로그</span>
       </span>
     </a>
 
@@ -88,7 +89,7 @@ const isCurrent = (href: string) => {
         <span>검색</span>
       </a>
       <a
-        class="button button--small site-nav__contact"
+        class="button site-nav__contact"
         href={buildContactUrl({ cta: 'header' })}
         data-analytics-event="contact_cta_click"
         data-analytics-cta="header"
@@ -111,7 +112,7 @@ const isCurrent = (href: string) => {
     if (!(button instanceof HTMLButtonElement) || !(panel instanceof HTMLElement)) return;
 
     header.dataset.menuReady = 'true';
-    const mobileQuery = window.matchMedia('(max-width: 70rem)');
+    const mobileQuery = window.matchMedia('(max-width: 72rem)');
     const focusSelector = 'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])';
 
     const isOpen = () => button.getAttribute('aria-expanded') === 'true';
@@ -169,36 +170,40 @@ const isCurrent = (href: string) => {
 <style>
   .site-nav__search {
     display: inline-flex;
+    min-height: 44px;
     align-items: center;
-    gap: 8px;
-    padding: 10px 20px;
+    gap: 6px;
+    padding: 0 16px;
     border-radius: 999px;
-    border: 2px solid var(--color-accent, #e8620a);
-    background: var(--color-paper, #fbf5ec);
-    color: var(--color-accent, #e8620a);
-    font-weight: 800;
-    font-size: 1rem;
+    border: 1.5px solid var(--color-ink);
+    background: var(--color-surface);
+    color: var(--color-ink);
+    font-weight: 700;
+    font-size: 0.9375rem;
     line-height: 1;
     text-decoration: none;
     white-space: nowrap;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
   }
   .site-nav__search:hover,
   .site-nav__search:focus-visible {
-    background: var(--color-accent, #e8620a);
-    color: #fff;
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-surface);
   }
   .site-nav__search-icon {
-    width: 20px;
-    height: 20px;
+    width: 18px;
+    height: 18px;
     flex: none;
   }
-  @media (max-width: 70rem) {
+  @media (max-width: 72rem) {
     .site-nav__search {
       width: 100%;
+      min-height: 48px;
       justify-content: center;
-      padding: 14px 20px;
-      font-size: 1.05rem;
+      margin-top: 0.5rem;
+      padding: 12px 20px;
+      font-size: 1rem;
     }
   }
 </style>

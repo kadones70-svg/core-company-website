@@ -46,14 +46,14 @@ export function withPrices(name, html) {
   if (name === 'index.html') return swap(html, FAQ[0], FAQ[1], 2, name);
   if (!(name in SOURCES)) return html;
   for (const [off, on] of WORDS) html = swap(html, off, on, 1, name);
-  html = html.replace(/(<div class="price") data-price="(\w+)"><strong>[^<]*<\/strong><small>[^<]*<\/small>/g, (all, head, key) => {
+  html = html.replace(/(<div class="price") data-price="(\w+)">(<span class="price-label">[^<]*<\/span>)?<strong>[^<]*<\/strong><small>[^<]*<\/small>/g, (all, head, key, label = '') => {
     if (!PRICES[key]) throw new Error(`[catalog-prices] ${name}: 금액 이름 ${key} 없음`);
-    return `${head}><strong>${PRICES[key][0]}</strong><small>${PRICES[key][1]}</small>`;
+    return `${head}>${label}<strong>${PRICES[key][0]}</strong><small>${PRICES[key][1]}</small>`;
   });
   const link = SOURCES[name];
   const extra = link ? `<li><a href="${link[0]}" target="_blank" rel="noopener">${link[1]}</a></li>\n` : '';
-  const end = html.includes('</ul>\r\n</div>\r\n<div class="cta">') ? '</ul>\r\n</div>\r\n<div class="cta">' : '</ul>\n</div>\n<div class="cta">';
-  return swap(html, end, `${extra}</ul>\n<p class="checked">비용 기준 확인일: ${CHECKED}</p>\n</div>\n<div class="cta">`, 1, name);
+  const end = html.includes('</ul>\r\n</div><!-- /source -->') ? '</ul>\r\n</div><!-- /source -->' : '</ul>\n</div><!-- /source -->';
+  return swap(html, end, `${extra}</ul>\n<p class="checked">비용 기준 확인일: ${CHECKED}</p>\n</div><!-- /source -->`, 1, name);
 }
 
 // 숨긴 상태에서 올릴 글 안에 금액이 남았으면 그 금액을 돌려준다.

@@ -4,7 +4,7 @@ export const CATEGORIES = [
     slug: 'hospitality',
     short: '숙박',
     description: '예약부터 입실, 안내와 비상 대응까지 숙박 운영 흐름을 살펴봅니다.',
-    accent: '#8B3AC8',
+    accent: '#B86A00',
     image: '/blog/images/categories/hospitality.webp',
   },
   {
@@ -20,7 +20,7 @@ export const CATEGORIES = [
     slug: 'document-data-ai',
     short: '문서 AI',
     description: 'RAG, 문서 검색과 데이터 활용을 실제 업무에 연결하는 방법입니다.',
-    accent: '#3A6D11',
+    accent: '#4A443D',
     image: '/blog/images/categories/document-data-ai.webp',
   },
   {
@@ -28,7 +28,7 @@ export const CATEGORIES = [
     slug: 'ai-adoption-cost',
     short: 'AI 도입·비용',
     description: '도입 범위, 비용과 검증 기준을 과장 없이 비교하도록 정리합니다.',
-    accent: '#B86A00',
+    accent: '#4A443D',
     image: '/blog/images/categories/ai-adoption-cost.webp',
   },
   {
@@ -36,7 +36,7 @@ export const CATEGORIES = [
     slug: 'ai-infrastructure-security',
     short: 'AI 인프라·보안',
     description: '클라우드와 온프레미스, 개인정보와 접근 통제를 함께 검토합니다.',
-    accent: '#C43A1A',
+    accent: '#4A443D',
     image: '/blog/images/categories/ai-infrastructure-security.webp',
   },
   {
@@ -44,7 +44,7 @@ export const CATEGORIES = [
     slug: 'automation-iot',
     short: '자동화·IoT',
     description: '센서, 도어락과 기기 연동을 운영 절차와 함께 설계하는 기준입니다.',
-    accent: '#E8620A',
+    accent: '#4A443D',
     image: '/blog/images/categories/automation-iot.webp',
   },
 ] as const;

@@ -14,39 +14,42 @@
 <link rel="stylesheet" href="assets/site-header.css">
 <link rel="stylesheet" href="assets/common.css">
 <style>
-.doc{width:min(760px,calc(100% - 40px));margin:auto;padding:54px 0 72px;font-size:15px;line-height:1.8;overflow-wrap:anywhere}
-.doc a{color:#8B3AC8}
-.doc h1{font-size:clamp(32px,4vw,42px);line-height:1.2}
-.doc h2{margin:42px 0 12px;font-size:21px;line-height:1.35}
-.doc h3{margin:0 0 10px;font-size:17px}
+.doc{width:min(760px,calc(100% - 40px));margin:auto;padding:56px 0 80px;font-size:16px;line-height:1.8;overflow-wrap:anywhere}
+.doc a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.doc a:hover{color:var(--orange-text)}
+.doc h1{font-size:44px;line-height:1.22;letter-spacing:-.035em}
+.doc h2{margin:44px 0 14px;font-size:22px;line-height:1.28;letter-spacing:-.02em}
+.doc h3{margin:0 0 12px;font-size:18px;line-height:1.35;letter-spacing:-.02em}
 .doc p{margin:0 0 14px}
 .box p{margin:0}
-.doc p,.doc li,.doc dd{color:#3D3832}
-.doc .date{margin:14px 0 20px;font-size:14px;color:#4A443D}
-.box{padding:18px 20px;background:#fff;border:1px solid #E6E2DA;border-radius:6px}
-.service{margin-top:14px}
-dl{display:grid;grid-template-columns:7.5em 1fr;gap:6px 16px;margin:0}
-dt{font-weight:700}
+.doc p,.doc li,.doc dd{color:#3D3832;font-size:16px}
+.doc .date{margin:14px 0 24px;font-size:14px;color:#4A443D}
+.box{padding:24px 28px;background:#fff;border:1px solid var(--card-border);border-radius:20px}
+.service{margin-top:16px}
+.doc ul{margin:0 0 16px;padding-left:20px}
+.doc li{margin:4px 0}
+dl{display:grid;grid-template-columns:8em 1fr;gap:8px 16px;margin:0}
+dt{font-weight:700;color:var(--ink)}
 dd{margin:0}
 .tel{white-space:nowrap}
-@media(max-width:560px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}}
+@media(max-width:900px){.doc h1{font-size:34px;letter-spacing:-.02em}}
+@media(max-width:560px){.doc{width:calc(100% - 30px);padding:40px 0 64px}.doc h1{font-size:28px;letter-spacing:-.02em}.box{padding:20px 22px}dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:12px}}
 </style>
 </head>
-<body>
+<body class="has-mobile-cta">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="header" id="siteHeader">
 <div class="wrap headin">
 <a href="/" class="brand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
-<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small>
-</span>
+<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small></span>
 </a>
-<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰ 메뉴</button>
 <nav class="navlinks" aria-label="주요 메뉴">
 <a href="/#spaces"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h2M13 10h2M9 14h2M13 14h2M9 18h2M13 18h2"/></svg>적용 공간</a>
-<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="/#catalog">로컬 AI</a><a href="/catalog-manufacturing">제조 현장</a><a href="/catalog-office">스마트 오피스</a><a href="/catalog-hospitality">숙박·민박</a><a href="/catalog-home">주거</a><a href="/catalog-farm">스마트팜</a></div></div>
+<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="/catalog-local-ai">로컬 AI</a><a href="/catalog-manufacturing">제조 현장</a><a href="/catalog-office">스마트 오피스</a><a href="/catalog-hospitality">숙박·민박</a><a href="/catalog-home">주거</a><a href="/catalog-farm">스마트팜</a></div></div>
 <a href="/#method"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h5l0 4M14 12h3l0 4"/></svg>진행 방식</a>
-<a href="/#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>아키텍처</a>
+<a href="/#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>구성 방식</a>
 <a href="/#faq"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
 <a href="/blog/"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/></svg>블로그</a>
 <a class="btn" href="/#contact">도입 진단 문의</a>
@@ -59,7 +62,7 @@ dd{margin:0}
 <div class="box"><p>Core Company(이하 “회사”)는 공간 AI 도입 진단 문의에 답하고 홈페이지를 운영하는 데 필요한 범위에서만 개인정보를 처리합니다.</p></div>
 
 <h2>1. 수집 항목과 방법</h2>
-<p>문의 양식에서 회사명, 이름·직책, 이메일, 우선 검토할 공간, 문의 내용과 동의 여부를 받습니다. 모두 문의 접수에 필요한 항목입니다. “도입 진단 문의” 단추를 누르면 입력한 내용이 외부 서비스 FormSubmit으로 전송되고, FormSubmit이 회사에 이메일로 전달합니다.</p>
+<p>문의 양식에서 회사명, 이름, 이메일, 우선 검토할 공간, 문의 내용과 동의 여부를 받습니다. 회사명, 이름, 이메일과 동의는 꼭 필요하고, 우선 검토할 공간과 문의 내용은 적지 않으셔도 됩니다. “도입 진단 문의” 단추를 누르면 입력한 내용이 외부 서비스 FormSubmit으로 전송되고, FormSubmit이 회사에 이메일로 전달합니다.</p>
 <p>이메일로 직접 문의하면 보낸 분의 이메일 주소와 메일에 적은 내용을 네이버 메일로 받습니다.</p>
 <p>홈페이지에 접속하면 IP 주소, 브라우저와 운영체제 정보 같은 접속 정보가 Cloudflare에 자동으로 전달됩니다. FormSubmit에는 문의 양식을 제출할 때, Mux에는 회사소개 영상을 재생할 때만 전달됩니다.</p>
 
@@ -123,10 +126,12 @@ dd{margin:0}
 </ul>
 
 <h2>8. 문의 및 변경</h2>
+<p>개인정보 보호책임자: 김지용(대표)</p>
 <p>개인정보 관련 요청은 <a href="mailto:kadones@naver.com">kadones@naver.com</a>으로 보내주세요. 회사의 실제 운영 방식이나 이용하는 외부 서비스가 바뀌면 본 방침도 그에 맞춰 갱신합니다.</p>
 </main>
-<footer class="footer">
-<div class="wrap footin">
+<footer class="footer site-footer">
+<div class="wrap">
+<div class="footer-grid">
 <div class="footbrand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
 <div>
@@ -134,14 +139,37 @@ dd{margin:0}
 <small>On-Premise AI, Rooted in Space.</small>
 </div>
 </div>
-<div class="footlinks">
-<a href="/privacy">개인정보처리방침</a>
-<a href="/blog/">블로그</a>
-<a href="/#contact">도입 진단 문의</a>
+<div class="footer-col">
+<h2 class="footer-col-title">바로가기</h2>
+<ul class="foot-nav-list">
+<li><a href="/#spaces">적용 공간</a></li>
+<li><a href="/catalog-local-ai">로컬 AI</a></li>
+<li><a href="/catalog-manufacturing">제조 현장</a></li>
+<li><a href="/catalog-office">스마트 오피스</a></li>
+<li><a href="/catalog-hospitality">숙박·민박</a></li>
+<li><a href="/catalog-home">주거</a></li>
+<li><a href="/catalog-farm">스마트팜</a></li>
+<li><a href="/blog/">블로그</a></li>
+<li><a href="/#contact">도입 진단 문의</a></li>
+<li><a href="/privacy">개인정보처리방침</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h2 class="footer-col-title">회사 정보</h2>
+<ul class="foot-info-list">
+<li>코어컴퍼니(Core Company) · 대표 김지용</li>
+<li>사업자등록번호 302-13-00056</li>
+<li>서울특별시 성북구 보국문로30길 15</li>
+<li><a href="mailto:kadones@naver.com">kadones@naver.com</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
 <p>© 2026 Core Company. All rights reserved.</p>
 </div>
 </div>
 </footer>
+<div class="mobile-cta-bar"><a class="btn" href="/#contact">도입 진단 문의</a></div>
 <script src="assets/menu.js"></script>
 </body>
 </html>
