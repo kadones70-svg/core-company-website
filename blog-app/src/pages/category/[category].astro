@@ -2,6 +2,7 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import ContactCta from '@/components/ContactCta.astro';
+import MdotText from '@/components/MdotText.astro';
 import PostRows from '@/components/PostRows.astro';
 import { CATEGORIES, tagToSlug } from '@/config/content';
 import { withBase } from '@/lib/paths';
@@ -22,12 +23,12 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags))].slice(0, 12);
       <Breadcrumbs items={[{ label: '블로그', href: withBase('/') }, { label: category.name }]} />
       <div class="archive-banner"><img src={category.image} alt={category.name} loading="lazy" decoding="async" /></div>
       <p class="archive-index">분야별로 보기</p>
-      <h1>{category.name}</h1>
+      <h1><MdotText text={category.name} /></h1>
       <p>{category.description}</p>
       <dl><div><dt>공개 글</dt><dd>{posts.length}</dd></div><div><dt>주요 형식</dt><dd>{[...new Set(posts.map((post) => post.data.contentType))].join(' · ') || '준비 중'}</dd></div></dl>
     </header>
     <section class="archive-body section-shell" aria-labelledby="article-list-title">
-      <div class="archive-heading"><div><p>글 목록</p><h2 id="article-list-title">{category.name} 글</h2></div>{tags.length > 0 && <nav aria-label="관련 태그">{tags.map((tag) => <a href={withBase(`/tag/${tagToSlug(tag)}/`)}>#{tag}</a>)}</nav>}</div>
+      <div class="archive-heading"><div><p>글 목록</p><h2 id="article-list-title"><MdotText text={category.name} /> 글</h2></div>{tags.length > 0 && <nav aria-label="관련 태그">{tags.map((tag) => <a href={withBase(`/tag/${tagToSlug(tag)}/`)}>#{tag}</a>)}</nav>}</div>
       <PostRows posts={posts} />
     </section>
     <ContactCta position="category-bottom" category={category.slug} />

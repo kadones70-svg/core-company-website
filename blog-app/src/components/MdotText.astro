@@ -1,0 +1,9 @@
+---
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+const parts = text.split('·');
+---
+{parts.map((part, i) => <Fragment>{i > 0 ? <span class="mdot">·</span> : null}{part}</Fragment>)}

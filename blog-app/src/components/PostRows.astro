@@ -1,5 +1,6 @@
 ---
 import type { PostEntry } from '@/lib/posts';
+import MdotText from '@/components/MdotText.astro';
 import { articlePath } from '@/lib/paths';
 import { formatDate, getPostSlug, isoDate, readingMinutes } from '@/lib/posts';
 
@@ -26,7 +27,7 @@ const {
           <div class="post-rows__thumb" aria-hidden="true"></div>
         )}
         <div class="post-rows__category"><span>{post.data.category}</span><span>{post.data.contentType}</span></div>
-        <div class="post-rows__body"><h2><a href={articlePath(getPostSlug(post))}>{post.data.title}</a></h2><p>{post.data.summary}</p><ul aria-label="태그">{post.data.tags.slice(0, 3).map((tag) => <li>#{tag}</li>)}</ul></div>
+        <div class="post-rows__body"><h2><a href={articlePath(getPostSlug(post))}><MdotText text={post.data.title} /></a></h2><p>{post.data.summary}</p><ul aria-label="태그">{post.data.tags.slice(0, 3).map((tag) => <li>#{tag}</li>)}</ul></div>
         <div class="post-rows__meta"><time datetime={isoDate(post.data.updatedAt)}>{formatDate(post.data.updatedAt)}</time><span>{readingMinutes(post)}분</span></div>
       </article>
     ))}

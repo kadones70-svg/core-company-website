@@ -2,6 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../config/site';
+import { buildContactUrl } from '../lib/tracking';
 import '../styles/global.css';
 
 export interface Props {
@@ -102,9 +103,96 @@ const isReviewBuild = process.env.REVIEW_BUILD === 'true';
     )}
     <slot />
     <Footer />
+    <div class="mobile-cta-bar is-hidden" data-mobile-cta-bar data-pagefind-ignore="all">
+      <a
+        class="button"
+        href={buildContactUrl({ article: analyticsArticle, category: analyticsCategory, cta: 'footer' })}
+        data-analytics-event="contact_cta_click"
+        data-analytics-cta="footer"
+        data-analytics-article={analyticsArticle}
+        data-analytics-category={analyticsCategory}
+        data-testid="mobile-cta-bar"
+      >
+        도입 진단 문의
+      </a>
+    </div>
     <script>
       import { installAnalyticsBridge } from '../lib/tracking';
       installAnalyticsBridge();
+    </script>
+    <script is:inline>
+      (function () {
+        var bar = document.querySelector('[data-mobile-cta-bar]');
+        if (bar) {
+          var header = document.querySelector('[data-site-header]');
+          var hideTargets = [].slice.call(
+            document.querySelectorAll('.site-footer, .contact-cta, .toc-mobile, .hero-search, [data-search-form]')
+          );
+          var visibleSet = new Set();
+          var inputFocused = false;
+
+          var isRectVisible = function (el) {
+            var r = el.getBoundingClientRect();
+            return r.width > 0 && r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
+          };
+
+          var syncBar = function () {
+            var menuOpen = Boolean(header && header.dataset.menuOpen === 'true');
+            var tocOpen = Boolean(document.querySelector('.toc-mobile[open]'));
+            var hidden = visibleSet.size > 0 || menuOpen || tocOpen || inputFocused;
+            bar.classList.toggle('is-hidden', hidden);
+            bar.setAttribute('aria-hidden', String(hidden));
+          };
+
+          hideTargets.forEach(function (el) {
+            if (isRectVisible(el)) visibleSet.add(el);
+          });
+
+          if (hideTargets.length && 'IntersectionObserver' in window) {
+            var barIo = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) visibleSet.add(entry.target);
+                  else visibleSet.delete(entry.target);
+                });
+                syncBar();
+              },
+              { threshold: 0 }
+            );
+            hideTargets.forEach(function (el) {
+              barIo.observe(el);
+            });
+          }
+
+          if (header && 'MutationObserver' in window) {
+            new MutationObserver(syncBar).observe(header, {
+              attributes: true,
+              attributeFilter: ['data-menu-open']
+            });
+          }
+
+          document.querySelectorAll('.toc-mobile').forEach(function (toc) {
+            toc.addEventListener('toggle', syncBar);
+          });
+
+          document.addEventListener('focusin', function (e) {
+            if (e.target && e.target.matches && e.target.matches('input, textarea, select')) {
+              inputFocused = true;
+              syncBar();
+            }
+          });
+          document.addEventListener('focusout', function () {
+            inputFocused = Boolean(
+              document.activeElement &&
+                document.activeElement.matches &&
+                document.activeElement.matches('input, textarea, select')
+            );
+            syncBar();
+          });
+
+          syncBar();
+        }
+      })();
     </script>
     <script is:inline>
       (function () {

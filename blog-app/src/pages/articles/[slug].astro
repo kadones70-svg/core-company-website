@@ -5,6 +5,7 @@ import ArticleToc from '@/components/ArticleToc.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import ContactCta from '@/components/ContactCta.astro';
 import EditorialDiagram from '@/components/EditorialDiagram.astro';
+import MdotText from '@/components/MdotText.astro';
 import { categoryToSlug, TITLE_FONT_STACKS, tagToSlug } from '@/config/content';
 import { SITE } from '@/config/site';
 import { articlePath, withBase } from '@/lib/paths';
@@ -59,7 +60,7 @@ const articleJsonLd = {
       <Breadcrumbs items={[{ label: '블로그', href: withBase('/') }, { label: post.data.category, href: withBase(`/category/${categoryToSlug(post.data.category)}/`) }, { label: post.data.title }]} />
       {post.data.sample && <p class="sample-notice"><strong>검수용 샘플</strong> 실제 고객 사례가 아니며 운영 배포에서 제외됩니다.</p>}
       <p class="article-category" data-pagefind-filter="category" data-pagefind-meta="category">{post.data.category} · {post.data.contentType}</p>
-      <h1 data-pagefind-meta="title" style={titleFontStack ? `--title-font: ${titleFontStack}` : undefined}>{post.data.title}</h1>
+      <h1 data-pagefind-meta="title" style={titleFontStack ? `--title-font: ${titleFontStack}` : undefined}><MdotText text={post.data.title} /></h1>
       <p class="article-summary" data-pagefind-meta="summary">{post.data.summary}</p>
       <div class="article-meta" aria-label="글 정보">
         <span><time datetime={isoDate(post.data.updatedAt)} data-pagefind-meta="updated">{formatDate(post.data.updatedAt)}</time>{isUpdated ? ' 수정' : ''}</span>
@@ -118,7 +119,7 @@ const articleJsonLd = {
 
     <section class="related section-shell" aria-labelledby="related-title" data-pagefind-ignore>
       <p class="eyebrow section-index">함께 읽을 글</p><h2 id="related-title">이어서 읽어 보세요</h2>
-      {related.length ? <div>{related.map((item) => <article><p>{item.data.category}</p><h3><a href={articlePath(getPostSlug(item))} data-related-article data-analytics-event="related_article_click" data-analytics-article={getPostSlug(item)} data-analytics-category={categoryToSlug(item.data.category)}>{item.data.title}</a></h3><span>{readingMinutes(item)}분</span></article>)}</div> : <p class="related__empty">관련 글은 검수 후 연결합니다.</p>}
+      {related.length ? <div>{related.map((item) => <article><p>{item.data.category}</p><h3><a href={articlePath(getPostSlug(item))} data-related-article data-analytics-event="related_article_click" data-analytics-article={getPostSlug(item)} data-analytics-category={categoryToSlug(item.data.category)}><MdotText text={item.data.title} /></a></h3><span>{readingMinutes(item)}분</span></article>)}</div> : <p class="related__empty">관련 글은 검수 후 연결합니다.</p>}
     </section>
     <ContactCta position="article-bottom" article={slug} category={categoryToSlug(post.data.category)} />
   </main>
