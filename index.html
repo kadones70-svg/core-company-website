@@ -6,7 +6,7 @@
 <link rel="icon" type="image/png" sizes="256x256" href="assets/favicon-256.png">
 <link rel="apple-touch-icon" href="assets/favicon-256.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 위한 AI·센서·자동화 통합 설계 및 PM. 공간의 조건부터 진단하고, 범위 제한 PoC와 운영 검토까지 함께 설계합니다.">
+<meta name="description" content="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 위한 AI·센서·자동화 통합 설계. 공간의 조건부터 진단하고, 회사 자료를 밖으로 보내지 않는 구성부터 살펴봅니다.">
 <meta name="theme-color" content="#F8F7F4">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ko_KR">
@@ -21,181 +21,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://corecompany.net/">
 <title>AI·센서·자동화 통합 설계 | Core Company</title>
-<style>
-:root{--paper:#F8F7F4;--ink:#1A1917;--line:#D9D4CB;--muted:#69635B;--orange:#E8620A;--purple:#7340C8;--blue:#1E56C8;--teal:#0F7A5A;--amber:#B86A00;--coral:#C43A1A;--green:#3A6D11;--max:1200px;--sans:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;--mono:"DM Mono","SFMono-Regular",Consolas,monospace}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.75 var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit}button,input,select,textarea{font:inherit}.skip{position:absolute;left:-9999px}.skip:focus{left:12px;top:12px;z-index:100;background:#fff;padding:10px}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.tag{margin:0;color:#2F2B26;font:700 15px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase}.tag b{color:var(--orange);font-weight:800}h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.05em;text-wrap:balance}h1{font-size:clamp(43px,6.1vw,78px);line-height:1.1}h2{font-size:clamp(30px,3.8vw,52px);line-height:1.2}h3{font-size:20px;line-height:1.35}.copy{max-width:650px;margin-top:22px;color:var(--muted);font-size:18px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 22px;border:1px solid var(--ink);background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:.2s;cursor:pointer}.btn:hover{background:var(--orange);border-color:var(--orange)}.btn.light{background:#fff;color:var(--ink);border-color:#fff}.btn.light:hover{background:var(--orange);color:#fff;border-color:var(--orange)}.header{position:sticky;top:0;z-index:20;background:rgba(248,247,244,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(13px)}.headin{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:170px}.brand img{width:38px;height:38px;object-fit:contain}.brand span{font-weight:700;letter-spacing:-.04em}.brand small{display:block;color:var(--muted);font:10px/1.2 var(--mono);letter-spacing:.04em}.navlinks{display:flex;align-items:center;gap:23px}.navlinks>a:not(.btn){text-decoration:none;color:#5c564f;font-size:13px}.menu{display:none;border:0;background:transparent;font-size:24px}.hero{padding:46px 0 0;border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:60px;align-items:end}.hero-copy{padding:82px 0 86px}.hero-copy .btn{margin-top:34px}.hero-note{margin-top:16px;color:var(--muted);font-size:12px}.space-map{position:relative;min-height:575px;overflow:hidden;background:var(--ink);color:#fff;border-top:1px solid #3d3935}.space-map:before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(232,98,10,.22),transparent 36%),radial-gradient(circle at 76% 18%,rgba(30,86,200,.34),transparent 37%)}.map-head{position:relative;z-index:2;display:flex;justify-content:space-between;padding:22px 24px;border-bottom:1px solid rgba(255,255,255,.18);font:11px var(--mono);color:#d7d1c8;letter-spacing:.08em}.map-head strong{color:#fff}.map-grid{position:absolute;inset:68px 0 0;background-image:linear-gradient(rgba(255,255,255,.075) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.075) 1px,transparent 1px);background-size:44px 44px}.core{position:absolute;z-index:4;top:42%;left:50%;width:144px;height:144px;transform:translate(-50%,-50%);display:grid;place-items:center;border:1px solid rgba(255,255,255,.5);background:#292522;text-align:center;font:11px/1.55 var(--mono);letter-spacing:.08em}.core:before{content:"";position:absolute;inset:8px;border:2px solid transparent;border-image:linear-gradient(135deg,var(--orange),var(--purple),var(--blue)) 1}.link{position:absolute;z-index:2;left:50%;top:42%;height:1px;background:linear-gradient(90deg,var(--orange),var(--purple),var(--blue));transform-origin:left center}.link.l1{width:210px;transform:rotate(-143deg)}.link.l2{width:185px;transform:rotate(-35deg)}.link.l3{width:205px;transform:rotate(37deg)}.link.l4{width:170px;transform:rotate(145deg)}.link.l5{width:170px;transform:rotate(90deg)}.node{position:absolute;z-index:5;padding:10px 12px;border:1px solid rgba(255,255,255,.28);background:#302c28;font-size:12px}.node small{display:block;color:#d7d1c8;font:9px var(--mono);letter-spacing:.1em}.node.n1{top:17%;left:8%}.node.n2{top:16%;right:7%}.node.n3{right:4%;bottom:25%}.node.n4{left:9%;bottom:15%}.node.n5{left:42%;bottom:6%}.map-foot{position:absolute;z-index:5;bottom:20px;left:24px;right:24px;display:flex;justify-content:space-between;font:10px var(--mono);letter-spacing:.08em;color:#d7d1c8}.section{padding:122px 0;border-bottom:1px solid var(--line)}.leadhead{display:grid;grid-template-columns:190px 1fr;gap:45px;margin-bottom:54px}.leadhead .copy{margin-top:14px}.sectors{display:grid;grid-template-columns:repeat(5,1fr);border-top:1px solid var(--ink)}.sector{min-height:276px;padding:23px 20px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--paper)}.sector:last-child{border-right:0}.sector:nth-child(1){border-top:4px solid var(--teal)}.sector:nth-child(2){border-top:4px solid var(--blue)}.sector:nth-child(3){border-top:4px solid var(--amber)}.sector:nth-child(4){border-top:4px solid var(--purple)}.sector:nth-child(5){border-top:4px solid var(--green)}.sector .num{font:11px var(--mono);color:var(--muted);letter-spacing:.08em}.sector h3{margin-top:40px}.sector p{margin-top:12px;color:var(--muted);font-size:13px}.sector span{display:block;margin-top:20px;color:#4f4942;font:11px var(--mono);letter-spacing:.05em}.method{background:#fff}.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}.step{min-height:295px;padding:25px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}.step:last-child{border-right:0}.step:nth-child(1) .no{color:var(--teal)}.step:nth-child(2) .no{color:var(--amber)}.step:nth-child(3) .no{color:var(--purple)}.step:nth-child(4) .no{color:var(--blue)}.no{font:500 13px var(--mono);letter-spacing:.1em}.step h3{margin-top:54px}.step p{margin-top:12px;color:var(--muted);font-size:14px}.deliver{margin-top:21px;padding-top:12px;border-top:1px solid var(--line);color:#4f4942;font-size:12px}.dark{background:var(--ink);color:#fff}.dark .tag,.dark .copy{color:#d7d1c8}.arch{display:grid;grid-template-columns:1fr 1.18fr;gap:70px;align-items:center}.arch-diagram{position:relative;min-height:410px;border:1px solid #5c5650;background:linear-gradient(135deg,#282421,#1a1917);padding:28px;overflow:hidden}.arch-diagram:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 76% 20%,rgba(30,86,200,.23),transparent 32%)}.arch-row{position:relative;z-index:1;display:grid;grid-template-columns:1fr auto 1fr;gap:14px;align-items:center;margin:28px 0}.arch-card{padding:17px;border:1px solid #635d56;background:rgba(255,255,255,.045)}.arch-card small{display:block;color:#cfc7bd;font:10px var(--mono);letter-spacing:.1em}.arch-card strong{display:block;margin-top:6px;font-size:15px}.arch-arrow{color:#ff9c55;font-size:22px}.arch-rule{position:relative;z-index:1;height:1px;background:linear-gradient(90deg,var(--orange),var(--purple),var(--blue));margin:32px 0}.arch-note{position:relative;z-index:1;color:#d7d1c8;font-size:13px}.poc-grid{display:grid;grid-template-columns:.83fr 1.17fr;gap:70px}.kpi{border-top:1px solid var(--ink)}.kpi div{display:grid;grid-template-columns:152px 1fr;gap:22px;padding:18px 0;border-bottom:1px solid var(--line)}.kpi strong{font-size:14px}.kpi p{color:var(--muted)}.callout{margin-top:28px;padding:22px;border-left:3px solid var(--amber);background:#fffaf4;color:#57422c}.guardrails{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line)}.guard{padding:34px;background:var(--paper)}.guard:nth-child(1){border-top:4px solid var(--amber)}.guard:nth-child(2){border-top:4px solid var(--coral)}.guard p{margin-top:14px;color:var(--muted)}.faq{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;border-top:1px solid var(--ink)}details{border-bottom:1px solid var(--line)}summary{padding:20px 28px 20px 0;font-weight:700;cursor:pointer;list-style:none}summary:after{content:"+";float:right;font:22px/1 var(--mono);font-weight:400}details[open] summary:after{content:"–"}details p{padding:0 0 21px;color:var(--muted)}.contact{background:#fff;padding-bottom:0}.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;padding-bottom:110px}.prepare{margin-top:32px;padding:23px;background:var(--paper);border-top:3px solid var(--teal)}.prepare ul{margin:12px 0 0;padding-left:18px;color:var(--muted)}form{padding:0}label{display:block;margin-bottom:16px;font-size:13px;font-weight:700}input,select,textarea{display:block;width:100%;margin-top:7px;padding:13px;border:1px solid #bbb4ab;border-radius:0;background:#fff;color:var(--ink)}textarea{resize:vertical}.formrow{display:grid;grid-template-columns:1fr 1fr;gap:16px}.consent{display:flex;gap:9px;margin:20px 0 10px;align-items:flex-start;font-weight:400}.consent input{width:auto;margin:5px 0 0}.formnote{margin:0 0 19px;color:var(--muted);font-size:12px}.status{min-height:20px;margin-top:12px;color:var(--teal);font-size:13px}.contact-band{padding:20px 0;background:var(--ink);color:#fff}.contact-band .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}.contact-band p{font:500 11px var(--mono);letter-spacing:.07em;color:#d7d1c8}.footer{padding:40px 0;background:var(--ink);color:#fff;border-top:1px solid #4b4540}.footin{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}.footbrand{display:flex;gap:12px;align-items:flex-start}.footbrand img{width:43px;height:43px;object-fit:contain}.footbrand strong{display:block;letter-spacing:-.04em}.footbrand small{display:block;margin-top:4px;color:#d7d1c8;font:10px var(--mono)}.footlinks{font-size:13px;color:#d7d1c8}.footlinks a{margin-left:18px}@media(max-width:1000px){.sectors{grid-template-columns:repeat(3,1fr)}.sector:nth-child(3){border-right:0}.sector:nth-child(4){border-top:4px solid var(--purple)}.sector:nth-child(5){border-top:4px solid var(--green)}}@media(max-width:900px){.navlinks>a:not(.btn){display:none}.hero-grid,.arch,.poc-grid,.contact-grid{grid-template-columns:1fr}.hero-copy{padding:66px 0}.space-map{min-height:460px}.leadhead{grid-template-columns:1fr;gap:18px}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(3){border-right:1px solid var(--line)}.faq{grid-template-columns:1fr}.contact-band .wrap{align-items:flex-start;flex-direction:column}.arch{gap:38px}}@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 30px))}.header .btn{display:none}.menu{display:block}.header.open .navlinks{position:absolute;top:76px;left:0;right:0;display:flex;align-items:stretch;flex-direction:column;padding:16px;background:var(--paper);border-bottom:1px solid var(--line)}.header.open .navlinks>a:not(.btn){display:block}.header.open .navlinks .btn{display:inline-flex}.space-map{min-height:420px;margin-inline:-15px}.hero-copy{padding:55px 0}.section{padding:82px 0}.sectors,.steps,.formrow{grid-template-columns:1fr}.sector,.sector:nth-child(3),.step,.step:nth-child(3){min-height:auto;border-right:0}.arch-row{grid-template-columns:1fr}.arch-arrow{transform:rotate(90deg);text-align:center}.node.n5{left:36%}.footin{flex-direction:column}.footlinks a{margin:0 14px 0 0}}
-.hero-art{isolation:isolate;background:#161513}.hero-art:before{z-index:2;background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.26))}.hero-art>*{display:none}.hero-art>.hero-image{position:absolute;inset:0;z-index:1;display:block;width:100%;height:100%;object-fit:cover;object-position:center}.hero-art>.hero-image-caption{position:absolute;z-index:3;right:22px;bottom:22px;display:block;margin:0;padding:10px 12px;border:1px solid rgba(255,255,255,.28);background:rgba(26,25,23,.72);color:#fff;font:10px/1.45 var(--mono);letter-spacing:.08em;text-align:right}.hero-art>.hero-image-caption b{color:#ff9c55;font-weight:500}@media(max-width:560px){.hero-art>.hero-image{object-position:center}.hero-art>.hero-image-caption{right:15px;bottom:15px;font-size:9px}}
-.sector{display:flex;min-height:0;padding:0;overflow:hidden;flex-direction:column}.sector-media{position:relative;display:block;height:156px;overflow:hidden;background:#211f1d}.sector-media:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.03),rgba(26,25,23,.26))}.sector-media img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s ease}.sector:hover .sector-media img{transform:scale(1.035)}.sector-body{display:flex;min-height:236px;padding:20px;flex:1;flex-direction:column}.sector h3{margin-top:30px}.sector span{margin-top:auto;padding-top:20px}@media(max-width:1000px){.sector-media{height:174px}}@media(max-width:560px){.sector-media{height:205px}.sector-body{min-height:0;padding:21px 20px 23px}.sector h3{margin-top:25px}}
-.catalog{background:#f2f0eb}.catalog-intro{display:grid;grid-template-columns:1fr .92fr;gap:58px;align-items:end;margin-bottom:44px}.catalog-intro .copy{max-width:620px}.catalog-visual{overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff}.catalog-visual img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}.catalog-badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:25px}.catalog-badges span{padding:7px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.65);font:500 10px var(--mono);letter-spacing:.035em}.catalog-note{margin:20px 0 28px;color:var(--muted);font-size:12px}.catalog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.catalog-card{display:flex;min-height:500px;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;flex-direction:column}.catalog-card:nth-child(1){border-top:4px solid var(--teal)}.catalog-card:nth-child(2){border-top:4px solid var(--amber)}.catalog-card:nth-child(3){border-top:4px solid var(--coral)}.catalog-card:nth-child(4){border-top:4px solid var(--blue)}.catalog-card:nth-child(5){border-top:4px solid var(--purple)}.catalog-card:nth-child(6){border-top:4px solid var(--green)}.catalog-media{height:168px;overflow:hidden;background:#ede9e2}.catalog-media img{display:block;width:100%;height:100%;object-fit:cover}.catalog-icon{position:relative;display:grid;height:168px;place-items:center;overflow:hidden;background:linear-gradient(135deg,#f7f4ef,#eeeae1)}.catalog-icon:before,.catalog-icon:after{content:"";position:absolute;border:1px solid #b7afa4;border-radius:8px;background:#fff}.catalog-icon:before{width:72px;height:91px;transform:translate(-20px,-6px)}.catalog-icon:after{width:72px;height:91px;transform:translate(20px,8px);background:linear-gradient(135deg,#fff,#eee9df)}.catalog-icon i{position:relative;z-index:2;width:84px;height:2px;background:linear-gradient(90deg,var(--orange),var(--purple),var(--blue));box-shadow:0 -20px 0 #c9c2b7,0 20px 0 #c9c2b7}.catalog-body{display:flex;padding:20px 21px 22px;flex:1;flex-direction:column}.catalog-top{display:flex;align-items:center;justify-content:space-between;gap:12px}.catalog-top .num{color:var(--muted);font:10px var(--mono);letter-spacing:.08em}.state{padding:5px 8px;border-radius:999px;font:500 10px var(--mono);letter-spacing:.04em}.state.base{background:#e0f0e8;color:#125d45}.state.option{background:#ebe3f7;color:#63399d}.catalog-card h3{margin-top:20px;font-size:20px}.stack{margin-top:8px;color:#4f4942;font:10px/1.55 var(--mono);letter-spacing:.025em}.catalog-card p{margin-top:14px;color:var(--muted);font-size:13px}.catalog-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:17px}.catalog-tags span{padding:5px 7px;border:1px solid var(--line);border-radius:999px;color:#4f4942;font:10px var(--mono)}.catalog-emphasis,.catalog-caution{margin-top:auto;padding-top:16px;font-size:12px;line-height:1.6}.catalog-emphasis{color:var(--teal);font-weight:700}.catalog-caution{color:#725531}.catalog-foundation{margin-top:50px;padding:28px;border:1px solid var(--line);border-radius:18px;background:#1a1917;color:#fff}.catalog-foundation h3{font-size:24px}.foundation-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:25px;border-top:1px solid rgba(255,255,255,.22)}.foundation-item{padding:18px 19px;border-right:1px solid rgba(255,255,255,.22)}.foundation-item:last-child{border-right:0}.foundation-item b{display:block;color:#ffad6d;font:11px var(--mono);letter-spacing:.08em}.foundation-item strong{display:block;margin-top:12px;font-size:15px}.foundation-item p{margin-top:7px;color:#d7d1c8;font-size:12px}.catalog-flow{display:grid;grid-template-columns:repeat(3,1fr);margin-top:16px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff}.flow-item{position:relative;padding:23px 25px;border-right:1px solid var(--line)}.flow-item:last-child{border-right:0}.flow-item small{color:var(--muted);font:10px var(--mono);letter-spacing:.08em}.flow-item strong{display:block;margin-top:10px;font-size:17px}.flow-item p{margin-top:6px;color:var(--muted);font-size:12px}.catalog-cta{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:36px;padding:28px;border-top:3px solid var(--orange);border-radius:18px;background:#fff}.catalog-cta p{margin-top:8px;color:var(--muted)}.catalog-cta-actions{display:flex;gap:10px;flex-wrap:wrap}.btn.secondary{background:#fff;color:var(--ink);border-color:var(--ink)}.btn.secondary:hover{background:var(--orange);border-color:var(--orange);color:#fff}@media(max-width:1000px){.catalog-grid{grid-template-columns:repeat(2,1fr)}.catalog-intro{grid-template-columns:1fr;gap:28px}.foundation-grid{grid-template-columns:1fr 1fr}.foundation-item:nth-child(2){border-right:0}.foundation-item:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.22)}}@media(max-width:560px){.catalog-grid,.catalog-flow,.foundation-grid{grid-template-columns:1fr}.catalog-card{min-height:0}.catalog-media,.catalog-icon{height:190px}.foundation-item,.foundation-item:nth-child(2){border-right:0;border-bottom:1px solid rgba(255,255,255,.22)}.foundation-item:last-child{border-bottom:0}.flow-item{border-right:0;border-bottom:1px solid var(--line)}.flow-item:last-child{border-bottom:0}.catalog-cta{align-items:flex-start;flex-direction:column}.catalog-cta-actions{width:100%}.catalog-cta-actions .btn{width:100%}}
-.catalog-nav{position:relative}.catalog-nav>button{padding:0;border:0;background:transparent;color:#5c564f;font:inherit;font-size:13px;cursor:pointer}.catalog-submenu{position:absolute;top:24px;left:-14px;display:none;width:190px;padding:8px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 24px rgba(26,25,23,.14)}.catalog-nav:hover .catalog-submenu,.catalog-nav:focus-within .catalog-submenu{display:block}.catalog-submenu a{display:block;padding:7px 9px;text-decoration:none;font-size:13px}.catalog-submenu a:hover{background:#f2f0eb}@media(max-width:560px){.catalog-nav>button{display:none}.header.open .catalog-nav{display:block}.header.open .catalog-nav>button{display:none}.header.open .catalog-submenu{position:static;display:block;width:auto;margin-top:8px;padding:6px;border:0;box-shadow:none;background:#f2f0eb}}
-/* 첫 페이지 광고 자리 */
-.film{padding:96px 0;border-bottom:1px solid var(--line)}
-.film h2{margin:14px 0 34px}
-.film-box{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:28px;background:#111112;box-shadow:0 24px 60px rgba(26,25,23,.22)}
-.film-box img,.film-box video{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover}
-.film-box video{object-fit:contain;background:#111112}
-.film-box video[hidden],.film-play[hidden]{display:none}
-.film-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;border-radius:28px;background:rgba(17,17,18,.1);color:#fff;cursor:pointer}
-.film-play-circle{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;border:2px solid rgba(255,255,255,.85);border-radius:999px;background:rgba(26,25,23,.78);box-shadow:0 8px 28px rgba(0,0,0,.35);transition:background .15s,transform .15s}
-.film-play-circle:after{content:"";position:absolute;left:50%;top:50%;border-style:solid;border-width:15px 0 15px 25px;border-color:transparent transparent transparent #fff;transform:translate(-36%,-50%)}
-.film-play:hover .film-play-circle{background:var(--orange);transform:scale(1.06)}
-.film-play:focus-visible{outline:3px solid var(--orange);outline-offset:-6px}
-.film-play-text{position:absolute;left:50%;top:calc(50% + 56px);transform:translateX(-50%);padding:6px 14px;border-radius:999px;background:rgba(26,25,23,.82);font-size:14px;font-weight:700;line-height:1.4;white-space:nowrap}
-.film-note,.film-status{margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.6;word-break:keep-all}
-.film-status{color:#A83214}.film-status:empty{display:none}
-@media(max-width:900px){.film{padding:64px 0}}
-@media(max-width:560px){.film h2{margin-bottom:22px;font-size:min(7.4vw,30px)}.film-box,.film-play{border-radius:18px}.film-play-circle{width:64px;height:64px;margin:-32px 0 0 -32px}.film-play-circle:after{border-width:11px 0 11px 19px}.film-play-text{top:calc(50% + 40px);padding:3px 11px;font-size:12px}}
-/* 회사소개 영상 창 */
-.video-modal{width:min(960px,calc(100vw - 48px),calc((100vh - 170px)*16/9));width:min(960px,calc(100vw - 48px),calc((100dvh - 170px)*16/9));max-width:none;max-height:none;padding:0;overflow:hidden auto;border:0;border-radius:20px;background:#161513;color:#fff;box-shadow:0 24px 64px rgba(0,0,0,.45)}
-.video-modal::backdrop{background:rgba(26,25,23,.82);backdrop-filter:blur(4px)}
-.video-modal-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 20px}
-.video-modal-head h3{margin:0;color:rgba(255,255,255,.86);font-size:15px;font-weight:500;letter-spacing:-.02em}
-.video-modal-close{flex:none;width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:rgba(255,255,255,.86);font:26px/1 var(--mono);cursor:pointer;transition:.15s}
-.video-modal-close:hover{background:var(--orange);color:#fff}
-.video-modal-body{position:relative;aspect-ratio:16/9;background:#161513 center/cover no-repeat}
-.video-modal-body video{position:absolute;inset:0;display:block;width:100%;height:100%;background:#161513}
-.video-modal-panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;padding:20px 20px 34px;background:linear-gradient(180deg,rgba(16,15,14,0) 42%,rgba(16,15,14,.82) 84%);color:#fff;text-align:center;outline:0}
-.video-modal-panel[data-panel="failed"]{justify-content:center;padding-block:16px;background:rgba(16,15,14,.84)}
-.video-modal-body video[hidden],.video-modal-panel[hidden]{display:none}
-.video-modal-panel h4{margin:0;font-size:22px;line-height:1.4;letter-spacing:-.04em}
-.video-modal-panel p{max-width:34em;color:#e4dfd7;font-size:15px;line-height:1.6;word-break:keep-all}
-.video-modal-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:10px}
-.video-modal .btn{min-height:46px;border:0;background:#fff;color:var(--ink)}
-.video-modal button.btn{background:rgba(255,255,255,.18);color:#fff}
-.video-modal .btn:hover{background:var(--orange);color:#fff}
-.video-modal :is(button,a,video):focus-visible{outline:2px solid #fff;outline-offset:2px}
-.video-modal-body video:focus-visible{outline-offset:-4px}
-.video-modal-note{padding:12px 20px 14px;color:#A8A198;font-size:13px;line-height:1.6;word-break:keep-all}
-.video-modal-sr{position:absolute;top:0;left:0;margin:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-@media(max-width:560px){.video-modal{width:100vw;border-radius:0}.video-modal-panel{gap:4px;padding:12px 14px 16px}.video-modal-panel h4{font-size:17px}.video-modal-panel p{font-size:13px;line-height:1.5}.video-modal-actions{gap:8px;margin-top:6px}.video-modal .btn{min-height:44px;padding:0 18px;font-size:14px}}
-@media(max-height:480px){.video-modal{width:min(calc(100vw - 24px),680px)}.video-modal-head{padding:0 4px 0 14px}.video-modal-body{height:calc(100vh - 84px);height:calc(100dvh - 84px);aspect-ratio:auto}.video-modal-note{padding:3px 14px 5px;font-size:11px;line-height:16px}}
-.hero-copy .btn + .btn{margin-left:10px}
-body.modal-open{overflow:hidden}
-</style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"어떤 공간에 적용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 등 공간별 조건과 운영 목적을 진단한 뒤 적합성을 검토합니다."}},{"@type":"Question","name":"온프레미스와 클라우드는 어떻게 선택하나요?","acceptedAnswer":{"@type":"Answer","text":"데이터 등급, 인터넷 연결, 사용량, 필요한 응답 시간, 운영 인력과 예산을 함께 검토해 적합한 구성을 제안합니다."}},{"@type":"Question","name":"비용은 어떻게 산정하나요?","acceptedAnswer":{"@type":"Answer","text":"진단 범위, 연동 대상, 장비, 운영 방식, 유지보수와 계약 구조를 바탕으로 고객별로 검토합니다. 일률 가격이나 개선 효과를 사전에 제시하지 않습니다."}},{"@type":"Question","name":"데이터·개인정보·현장 안전은 어떻게 다루나요?","acceptedAnswer":{"@type":"Answer","text":"데이터 흐름과 접근 권한, 개인정보 처리 필요성, 현장 안전 책임을 PoC 범위와 계약 협의 단계에서 확인합니다."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"문의하면 언제 답을 받나요?","acceptedAnswer":{"@type":"Answer","text":"3일 안에 이메일로 답합니다. 상담은 무료입니다."}},{"@type":"Question","name":"전체 기간은 얼마나 걸리나요?","acceptedAnswer":{"@type":"Answer","text":"공간과 범위에 따라 다릅니다. 진단을 마치면 단계마다 일정을 적어 드립니다."}},{"@type":"Question","name":"먼 지역도 되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 문의하실 수 있습니다. 이메일로 먼저 상담하고, 방문이 필요한지는 함께 정합니다."}},{"@type":"Question","name":"작은 곳도 되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 됩니다. 작은 사업장이나 방 하나부터 시작할 수 있습니다."}},{"@type":"Question","name":"인터넷 없이도 되나요?","acceptedAnswer":{"@type":"Answer","text":"외부 API 전송 없이 회사 안 장비에 로컬 AI를 설치·운영할 수 있습니다. 인터넷 연결, 데이터 등급, 사용량, 예산을 함께 검토해 온프레미스(회사 안에 설치)·클라우드·하이브리드 가운데 맞는 구성을 제안합니다."}},{"@type":"Question","name":"어떤 공간에 적용할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 등 공간별 조건과 운영 목적을 진단한 뒤 적합성을 검토합니다."}},{"@type":"Question","name":"비용은 어떻게 산정하나요?","acceptedAnswer":{"@type":"Answer","text":"진단 범위, 연동 대상, 장비, 운영 방식, 유지보수와 계약 구조를 바탕으로 고객별로 검토합니다. 일률 가격이나 개선 효과를 사전에 제시하지 않습니다."}},{"@type":"Question","name":"데이터·개인정보·현장 안전은 어떻게 다루나요?","acceptedAnswer":{"@type":"Answer","text":"데이터 흐름과 접근 권한, 개인정보 처리 필요성, 현장 안전 책임을 PoC 범위와 계약 협의 단계에서 확인합니다."}},{"@type":"Question","name":"지원사업으로 할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"지원사업은 도입의 전제가 아닌 보조 수단입니다. 공고마다 자격, 일정, 자부담, 공급기업 등록 여부, 인정되는 비용을 확인해 고객 사업에 맞는지 검토하며, 선정이나 지원 조건은 사전에 약속하지 않습니다."}},{"@type":"Question","name":"공사가 필요하면 계약은 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"정보통신공사·건설공사 등이 필요한 범위는 적격 파트너와 고객 간 별도 계약이 필요할 수 있습니다. 역할과 법률·면허·계약 책임은 시작 전에 분명히 검토합니다."}}]}</script>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-<style>
-/* 블로그와 통일: 글씨체 + 둥근 모서리 + 모션 (2026-10) */
-@font-face{font-family:'Cafe24 Ssurround';src:url('/blog/fonts/Cafe24Ssurround.woff2') format('woff2'),url('/blog/fonts/Cafe24Ssurround.woff') format('woff');font-weight:400 900;font-display:swap}
-body{font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
-h1,h2,h3,.hero-copy h1,.sector-body h3,.catalog-body h3,.arch-card h3{font-family:'Cafe24 Ssurround','Noto Sans KR',sans-serif;letter-spacing:-.01em}
-.brand img{width:54px;height:54px;border-radius:0;background:none;padding:0;box-shadow:none;transition:transform .25s ease}
-.brand:hover img{transform:scale(1.06) rotate(-2deg)}
-.brand span{font-weight:800}
-.sector,.catalog-card,.arch-card,.node,.step{border-radius:22px;overflow:hidden}
-.sector-media,.catalog-media{overflow:hidden}
-.sector-media img,.catalog-media img,.hero-art img,.hero-image img,.hero-image,figure.hero-image,main figure img{border-radius:18px}
-form input,form select,form textarea,select,input[type=text],input[type=email],input[type=tel],textarea{border-radius:12px !important}
-.btn,button.menu{border-radius:999px}
-.sector,.catalog-card,.arch-card{transition:transform .32s cubic-bezier(.2,.7,.2,1),box-shadow .32s ease}
-.sector:hover,.catalog-card:hover,.arch-card:hover{transform:translateY(-10px);box-shadow:0 22px 48px rgba(40,32,24,.18)}
-.sector-media img,.catalog-media img{transition:transform .5s ease}
-.sector:hover .sector-media img,.catalog-card:hover .catalog-media img{transform:scale(1.08)}
-.sector-vid{display:block;width:100%;height:auto;transition:transform .5s ease}
-.sector:hover .sector-vid{transform:scale(1.06)}
-.rv{opacity:0;transform:translateY(32px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){
-  .rv{opacity:1 !important;transform:none !important}
-  .sector,.catalog-card,.arch-card,.sector-media img,.catalog-media img,.brand img{transition:none !important}
-  .sector:hover,.catalog-card:hover,.arch-card:hover{transform:none}
-}
-</style>
-<style id="v26-readability">
-/* V26 가독성 개선: 3+2 배치, 설명 16px, 라벨·태그 글꼴 확대 */
-.sectors{grid-template-columns:repeat(6,1fr);gap:20px;border-top:0}
-.sector{border:1px solid var(--line);background:#fff;box-shadow:0 1px 2px rgba(26,25,23,.05)}
-.sector:last-child{border-right:1px solid var(--line)}
-.sector:nth-child(-n+3){grid-column:span 2}
-.sector:nth-child(n+4){grid-column:span 3}
-.sector-media{height:220px}
-.sector-vid{height:100%;object-fit:cover}
-.sector-body{min-height:0;padding:26px 28px 30px;flex:1}
-.sector .num{font:600 15px 'Cafe24 Ssurround','Noto Sans KR',sans-serif;color:#4A443D;letter-spacing:.04em}
-.sector h3{margin-top:14px;font-size:24px;line-height:1.25;color:var(--ink)}
-.sector p{margin-top:14px;color:#2F2B26;font-size:16px;line-height:1.7}
-.sector span{margin-top:auto;padding-top:18px;color:#3D3832;font:500 14px var(--sans)}
-.hero-note,.catalog-note,.formnote,.deliver,.catalog-emphasis,.catalog-caution{font-size:14px}
-.catalog-emphasis,.catalog-caution{line-height:1.65}
-.catalog-card p{font-size:15px;color:#2F2B26;line-height:1.7}
-.catalog-top .num{font:600 14px 'Cafe24 Ssurround','Noto Sans KR',sans-serif;color:#4A443D}
-.stack{font:500 12px/1.55 var(--mono);color:#3D3832}
-.catalog-tags span{font:500 13px var(--sans);color:#3D3832;padding:6px 10px}
-.flow-item small{font:500 12px var(--mono);color:#4A443D}
-.flow-item p{font-size:15px;color:#2F2B26;line-height:1.65}
-.foundation-item b{font:500 12px var(--mono)}
-.foundation-item p{font-size:15px;color:#ECE8E1;line-height:1.65}
-.arch-note{font-size:15px;color:#ECE8E1}
-.arch-card small{font:500 12px var(--mono);color:#e4ded5}
-.footlinks{font-size:14px;color:#ECE8E1}
-.footbrand small{font:500 12px var(--mono);color:#d7d1c8}
-.brand small{font:500 11px var(--mono)}
-.navlinks>a:not(.btn){font-size:14px}
-.status{font-size:14px}
-label{font-size:14px}
-.node{font-size:13px}
-.node small{font:500 11px var(--mono);color:#ECE8E1}
-.map-head{font:500 12px var(--mono);color:#ECE8E1}
-.map-foot{font:500 11px var(--mono);color:#ECE8E1}
-.core{font:500 12px/1.55 var(--mono)}
-@media(max-width:1000px){.sectors{grid-template-columns:repeat(2,1fr)}.sector:nth-child(n){grid-column:auto;border-right:1px solid var(--line)}.sector:nth-child(5){grid-column:1 / -1}.sector-media{height:200px}.sector-body{padding:24px 24px 28px}}
-@media(max-width:560px){.sectors{grid-template-columns:1fr;gap:16px}.sector:nth-child(5){grid-column:auto}.sector-media{height:210px}.sector-body{padding:22px 22px 26px}.sector p{font-size:15px}}
-.navlinks>a:not(.btn),.catalog-nav>button{font-size:15px;color:#3D3832;font-weight:500}
-.nav-ico{width:16px;height:16px;vertical-align:-3px;margin-right:6px;color:#4A443D;flex:none}
-/* V26 히어로 이미지: 둥근 모서리, 루프 영상, 캡션 빛 효과 */
-.space-map.hero-art{border-radius:28px;overflow:hidden;box-shadow:0 24px 60px rgba(26,25,23,.22)}
-.hero-art>.hero-image{border-radius:28px;object-fit:cover}
-.hero-art>.hero-image-caption{border-radius:14px;animation:captionGlow 4s ease-in-out infinite}
-@keyframes captionGlow{0%,100%{box-shadow:0 0 0 rgba(232,98,10,0)}50%{box-shadow:0 0 18px rgba(232,98,10,.45)}}
-/* 메인 쇼케이스. 첫 장면 그림 위에 같은 크기의 영상을 얹는다. 영상은 5:6 */
-.space-map.hero-art{--cap:20px;height:575px;min-height:0;container-type:size;background:#111112}
-.hero-art>.hero-film{position:absolute;inset:0;z-index:1;display:block}
-.hero-film img,.hero-film>video{position:absolute;inset:0;display:block;width:100%;height:100%;border-radius:0;object-fit:cover}
-.hero-film>video{opacity:0;transition:opacity .6s ease}
-.hero-film>video.on{opacity:1}
-/* 자리가 5:6이 아닌 폭: 방이 잘리지 않게 전체를 위쪽에 맞추고(온실이 캡션에서 떨어진다) 가장자리를 바탕에 녹인다 */
-@media(max-width:1279px){.hero-art>.hero-film{inset:0 auto auto 50%;width:min(100cqw,83.333cqh);aspect-ratio:5/6;transform:translateX(-50%);-webkit-mask:linear-gradient(0deg,transparent,#000 7%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(0deg,transparent,#000 7%),linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-composite:intersect}}
-@media(min-width:561px) and (max-width:900px){.space-map.hero-art{background:radial-gradient(56% 78% at 50% 56%,#2b2828 30%,#1b1a1b 68%,#111112)}}
-@media(min-width:901px) and (max-width:1279px){.space-map.hero-art{--cap:36px;height:auto;aspect-ratio:.79;align-self:center}}
-@media(max-width:900px){.space-map.hero-art{height:460px}}
-@media(max-width:560px){.space-map.hero-art{--cap:34px;height:452px}}
-.hero-art>.hero-image-caption{right:28px;bottom:24px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;animation:none;font-family:var(--sans);letter-spacing:0;text-align:right;text-shadow:0 1px 12px rgba(0,0,0,.55)}
-.hero-art>.hero-image-caption br{display:none}
-.hero-art>.hero-image-caption b{display:block;color:rgba(255,255,255,.62);font-size:12px;line-height:18px;font-weight:400}
-.hero-art .hero-space{display:block;color:rgba(255,255,255,.9);font-size:13px;line-height:24px;font-weight:400;transition:opacity .3s ease}
-.hero-art .hero-space.ko{color:#fff;font-size:16px;font-weight:500}
-@media(max-width:560px),(min-width:901px) and (max-width:1279px){.hero-art>.hero-image-caption{right:20px;bottom:16px}.hero-art .hero-space{font-size:12px;line-height:22px}.hero-art .hero-space.ko{font-size:15px}}
-</style>
+<link rel="stylesheet" href="assets/site-header.css">
 <link rel="stylesheet" href="assets/common.css">
-<style id="v28-fix">
-/* 2026-12-28 점검 고침: 제목 크기, 공간 카드 링크, 작은 글씨, 휴대폰 한 칸 */
-h1{font-size:clamp(48px,5vw,68px)}
-.catalog-intro h2,.arch h2,.poc-grid h2,.contact-grid h2{font-size:clamp(30px,3vw,40px)}
-.poc-grid h2{font-size:clamp(27px,2.9vw,40px)}
-.leadhead h2{font-size:clamp(36px,3.8vw,52px)}
-@media(min-width:901px){.leadhead{grid-template-columns:220px 1fr;gap:30px}}
-@media(max-width:900px){.catalog-intro h2,.arch h2,.poc-grid h2,.contact-grid h2{font-size:36px}}
-@media(max-width:560px){h1{font-size:min(10vw,40px)}.catalog-intro h2,.leadhead h2,.arch h2,.poc-grid h2,.contact-grid h2{font-size:min(7.4vw,30px)}}
-.catalog-badges span{font:500 13px var(--sans);letter-spacing:0}
-.state{font:700 12px var(--sans);letter-spacing:0}
-.stack{font:500 13px/1.6 var(--sans);letter-spacing:0}
-.contact-band p{font-size:12px}
-.section.contact{padding-bottom:0}
-@media(max-width:900px){.space-map.hero-art{margin-inline:0}}
-@media(max-width:900px){.hero-grid{gap:0}.hero-copy{padding-bottom:0}.space-map.hero-art{margin-block:48px}}
-.nobr{white-space:nowrap}
-/* 넓은 화면에서 위가 잘리는 두 그림을 조금 내린다 */
-.catalog-media img[src*="local-ai-rag"]{object-position:50% 30%}
-.catalog-media img[src*="local-ai-vision"]{object-position:50% 15%}
-.catalog-visual{margin:0}
-.sector{position:relative}
-.sector h3 a{text-decoration:none}
-.sector h3 a:after{content:"";position:absolute;inset:0;z-index:2;border-radius:inherit}
-.sector h3 a:focus-visible{outline:0}
-.sector:focus-within{outline:3px solid var(--blue);outline-offset:3px}
-.sector .more{margin-top:14px;font-size:15px;font-weight:700;color:var(--ink)}
-.sector:hover .more{color:var(--orange)}
-@media(max-width:700px){.guardrails{grid-template-columns:1fr}.guard{padding:28px 24px}}
-</style>
+<link rel="stylesheet" href="assets/home.css">
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -203,13 +33,12 @@ h1{font-size:clamp(48px,5vw,68px)}
 <div class="wrap headin">
 <a href="#top" class="brand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
-<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small>
-</span>
+<span>CORE COMPANY<small>On-Premise AI, Rooted in Space.</small></span>
 </a>
-<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰</button>
+<button class="menu" type="button" aria-label="메뉴 열기" aria-expanded="false">☰ 메뉴</button>
 <nav class="navlinks" aria-label="주요 메뉴">
 <a href="#spaces"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14"/><path d="M9 10h2M13 10h2M9 14h2M13 14h2M9 18h2M13 18h2"/></svg>적용 공간</a>
-<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="#catalog">로컬 AI</a><a href="catalog-manufacturing.html">제조 현장</a><a href="catalog-office.html">스마트 오피스</a><a href="catalog-hospitality.html">숙박·민박</a><a href="catalog-home.html">주거</a><a href="catalog-farm.html">스마트팜</a></div></div>
+<div class="catalog-nav"><button type="button" aria-haspopup="true"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>카탈로그<span class="caret"> ▾</span></button><div class="catalog-submenu"><a href="/catalog-local-ai">로컬 AI</a><a href="catalog-manufacturing.html">제조 현장</a><a href="catalog-office.html">스마트 오피스</a><a href="catalog-hospitality.html">숙박·민박</a><a href="catalog-home.html">주거</a><a href="catalog-farm.html">스마트팜</a></div></div>
 <a href="#method"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="18" r="2"/><path d="M7 6h5l0 4M14 12h3l0 4"/></svg>진행 방식</a>
 <a href="#architecture"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg>아키텍처</a>
 <a href="#faq"><svg class="nav-ico" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6M12 17h.01"/></svg>FAQ</a>
@@ -218,64 +47,33 @@ h1{font-size:clamp(48px,5vw,68px)}
 </nav>
 </div>
 </header>
+
 <main id="main">
 <section class="hero" id="top">
 <div class="wrap hero-grid">
 <div class="hero-copy">
-<p class="tag">
-<b>01 /</b> Physical AI Integration</p>
+<p class="tag">공간 AI 통합 설계</p>
 <h1>AI·센서·자동화를<br>공간에 연결합니다.</h1>
-<p class="copy">제조 현장부터 스마트 오피스, 숙박·민박, 주거, 스마트팜까지. 공간의 조건과 운영 목적을 먼저 진단하고, AI·센서·자동화를 운영 가능한 방식으로 통합 설계합니다.</p>
-<a class="btn" href="#contact">도입 진단 문의</a>
+<p class="copy">공장, 사무실, 숙소, 집, 온실에 AI와 센서를 들일 때 무엇을 어디까지 이을지 먼저 진단하고 설계합니다. 회사 자료를 밖으로 보내지 않는 구성부터 살펴봅니다.</p>
+<div class="hero-actions">
+<a class="btn" id="heroCta" href="#contact">도입 진단 문의</a>
 <button type="button" class="btn secondary" id="introVideoTrigger" aria-haspopup="dialog" aria-controls="introVideoModal">회사소개 영상 보기</button>
-<p class="hero-note">적용 범위, 기술 구성, 비용과 계약은 각 공간의 조건을 바탕으로 개별 검토합니다.</p>
+</div>
+<p class="hero-note">상담은 무료입니다. 이메일로 먼저 상담하고, 방문은 필요할 때 정합니다.</p>
 </div>
 <figure class="space-map hero-art" aria-label="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜을 하나의 공간 통합 체계로 연결하는 건축적 비주얼">
 <div class="hero-film">
 <picture><source media="(max-width:560px)" srcset="assets/video/main/showcase-first-m.webp" width="720" height="864"><img src="assets/video/main/showcase-first.webp" width="1080" height="1296" fetchpriority="high" alt="제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 다섯 공간이 가운데 코어에 빛 선으로 이어진 건축 모형"></picture>
 <video muted loop playsinline preload="none" tabindex="-1" aria-hidden="true" data-av1="assets/video/main/showcase-av1.mp4" data-mp4="assets/video/main/showcase.mp4" data-av1-small="assets/video/main/showcase-m-av1.mp4" data-mp4-small="assets/video/main/showcase-m.mp4"></video>
 </div>
-<figcaption class="hero-image-caption">
-<b>Physical AI</b>
-<br><span class="hero-space" data-space="Space · Data · Operation">Space · Data · Operation</span>
-</figcaption>
-<div class="map-head">
-<span>SPACE INTEGRATION / 01</span>
-<strong>CORE COMPANY</strong>
-</div>
-<div class="map-grid">
-</div>
-<div class="link l1">
-</div>
-<div class="link l2">
-</div>
-<div class="link l3">
-</div>
-<div class="link l4">
-</div>
-<div class="link l5">
-</div>
-<div class="core">AI · SENSOR<br>· AUTOMATION</div>
-<div class="node n1">
-<small>SPACE 01</small>제조 현장</div>
-<div class="node n2">
-<small>SPACE 02</small>스마트 오피스</div>
-<div class="node n3">
-<small>SPACE 03</small>숙박·민박</div>
-<div class="node n4">
-<small>SPACE 04</small>주거</div>
-<div class="node n5">
-<small>SPACE 05</small>스마트팜</div>
-<div class="map-foot">
-<span>ON-PREMISE AI, ROOTED IN SPACE</span>
-<span>FIELD · DATA · OPERATION</span>
-</div>
+<figcaption class="hero-image-caption"><span class="hero-space">공간 · 데이터 · 운영</span></figcaption>
 </figure>
 </div>
 </section>
+
 <section class="film" id="film" aria-labelledby="filmTitle">
 <div class="wrap">
-<p class="tag"><b>FILM</b></p>
+<p class="tag">회사 소개 영상</p>
 <h2 id="filmTitle">1분 26초로 보는 Core Company</h2>
 <div class="film-box">
 <picture><source media="(max-width:560px)" srcset="assets/images/film-still-m.webp"><img src="assets/images/film-still.webp" width="1920" height="1080" loading="lazy" alt="딸기 온실에서 로봇팔이 딸기를 따고 화면에 온실 온도와 작업 상태가 표시되는 연출 장면"></picture>
@@ -286,245 +84,304 @@ h1{font-size:clamp(48px,5vw,68px)}
 <p class="film-status" role="status"></p>
 </div>
 </section>
+
+<section class="needs" id="needs" aria-labelledby="needsTitle">
+<div class="wrap">
+<div class="section-head">
+<p class="tag">도입이 필요할 때</p>
+<h2 id="needsTitle">이럴 때 찾습니다</h2>
+</div>
+<div class="needs-grid">
+<article class="needs-card">
+<h3>기기는 들였는데 서로 이어지지 않을 때</h3>
+<p>설비, 센서, 업무 프로그램이 따로 움직여 사람이 일일이 옮겨 적는 흐름을 한곳으로 잇습니다.</p>
+</article>
+<article class="needs-card">
+<h3>회사 자료를 바깥 AI에 올리기 어려울 때</h3>
+<p>도면, 매뉴얼, 고객 기록이 외부로 나가지 않도록 회사 안 장비에서 처리하는 구성을 세웁니다.</p>
+</article>
+<article class="needs-card">
+<h3>무엇부터 해야 할지 정하지 못했을 때</h3>
+<p>한꺼번에 크게 시작하지 않고, 공간 조건을 먼저 진단해 작은 범위부터 검증할 순서를 잡습니다.</p>
+</article>
+</div>
+</div>
+</section>
+
 <section class="section" id="spaces">
 <div class="wrap">
-<div class="leadhead">
-<p class="tag">
-<b>02 /</b> Application spaces</p>
-<div>
+<div class="section-head">
+<p class="tag">적용 공간</p>
 <h2>공간마다 다른 조건을,<br>하나의 설계 언어로 봅니다.</h2>
-<p class="copy">같은 기술이라도 설비, 데이터, 사람, 안전과 운영 기준이 다르면 설계도 달라져야 합니다. 적용 분야별 카탈로그는 이 구조를 바탕으로 확장합니다.</p>
-</div>
+<p class="copy">가까운 공간을 골라 구성 예시를 보세요.</p>
 </div>
 <div class="sectors">
 <article class="sector">
 <div class="sector-media"><video class="sector-vid" loop muted playsinline preload="none" poster="assets/images/space-manufacturing-v6.webp"><source src="assets/video/space/manufacturing-v6-av1.mp4" type='video/mp4; codecs="av01.0.04M.10"'><source src="assets/video/space/manufacturing-v6.mp4" type="video/mp4"><img src="assets/images/space-manufacturing-v6.webp" alt="공장에서 주황색 로봇팔이 가공기 앞에서 접혔다가 다시 뻗는 연출 영상" loading="lazy"></video></div>
-<div class="sector-body"><p class="num">SPACE 01</p>
+<div class="sector-body">
+<p class="num">공간 01</p>
 <h3><a href="catalog-manufacturing.html">제조 현장</a></h3>
-<p>공정, 설비, 센서와 작업 데이터를 연결할 수 있는 범위를 검토합니다.</p>
-<span>공정 · 품질 · 안전</span><b class="more" aria-hidden="true">카탈로그 보기 →</b></div>
+<p>설비, 센서, 작업 기록이 따로 놀 때. 무엇을 이어 볼 수 있는지 공정과 안전 조건부터 확인합니다.</p>
+<span class="sector-meta">공정 · 품질 · 안전</span>
+<b class="more" aria-hidden="true">카탈로그 보기 →</b>
+</div>
 </article>
 <article class="sector">
 <div class="sector-media"><video class="sector-vid" loop muted playsinline preload="none" poster="assets/images/space-office-v6.webp"><source src="assets/video/space/office-v6-av1.mp4" type='video/mp4; codecs="av01.0.04M.10"'><source src="assets/video/space/office-v6.mp4" type="video/mp4"><img src="assets/images/space-office-v6.webp" alt="창 블라인드가 내려왔다가 다시 올라가는 오피스 연출 영상" loading="lazy"></video></div>
-<div class="sector-body"><p class="num">SPACE 02</p>
+<div class="sector-body">
+<p class="num">공간 02</p>
 <h3><a href="catalog-office.html">스마트 오피스</a></h3>
-<p>업무 공간의 문서, 출입, 환경과 운영 흐름을 함께 살펴봅니다.</p>
-<span>업무 · 접근 · 공간 운영</span><b class="more" aria-hidden="true">카탈로그 보기 →</b></div>
+<p>문서 찾기와 출입·냉난방 관리에 손이 많이 갈 때. 사무실 안에서 처리하는 구성을 봅니다.</p>
+<span class="sector-meta">업무 · 접근 · 공간 운영</span>
+<b class="more" aria-hidden="true">카탈로그 보기 →</b>
+</div>
 </article>
 <article class="sector">
 <div class="sector-media"><video class="sector-vid" loop muted playsinline preload="none" poster="assets/images/space-hospitality-v6.webp"><source src="assets/video/space/hospitality-v6-av1.mp4" type='video/mp4; codecs="av01.0.04M.10"'><source src="assets/video/space/hospitality-v6.mp4" type="video/mp4"><img src="assets/images/space-hospitality-v6.webp" alt="커튼이 닫혔다가 다시 걷히는 숙박 객실 연출 영상" loading="lazy"></video></div>
-<div class="sector-body"><p class="num">SPACE 03</p>
+<div class="sector-body">
+<p class="num">공간 03</p>
 <h3><a href="catalog-hospitality.html">숙박·민박</a></h3>
-<p>고객 경험과 시설 운영의 접점을 공간 조건에 맞춰 검토합니다.</p>
-<span>시설 · 안내 · 운영</span><b class="more" aria-hidden="true">카탈로그 보기 →</b></div>
+<p>입실 안내와 객실 관리를 적은 인원으로 해야 할 때. 객실 수와 지금 설비에 맞춰 봅니다.</p>
+<span class="sector-meta">시설 · 안내 · 운영</span>
+<b class="more" aria-hidden="true">카탈로그 보기 →</b>
+</div>
 </article>
 <article class="sector">
 <div class="sector-media"><video class="sector-vid" loop muted playsinline preload="none" poster="assets/images/space-residential-v6.webp"><source src="assets/video/space/residential-v6-av1.mp4" type='video/mp4; codecs="av01.0.04M.10"'><source src="assets/video/space/residential-v6.mp4" type="video/mp4"><img src="assets/images/space-residential-v6.webp" alt="창 가리개가 오르내리고 주방과 거실의 조명이 바뀌는 집 연출 영상" loading="lazy"></video></div>
-<div class="sector-body"><p class="num">SPACE 04</p>
+<div class="sector-body">
+<p class="num">공간 04</p>
 <h3><a href="catalog-home.html">주거</a></h3>
-<p>생활 환경과 기기 연동을 사용자와 공간의 조건에서 검토합니다.</p>
-<span>생활 · 환경 · 접근</span><b class="more" aria-hidden="true">카탈로그 보기 →</b></div>
+<p>조명, 온도, 문 열림을 한곳에서 다루고 싶을 때. 집 밖으로 나가는 정보부터 줄입니다.</p>
+<span class="sector-meta">생활 · 환경 · 접근</span>
+<b class="more" aria-hidden="true">카탈로그 보기 →</b>
+</div>
 </article>
 <article class="sector">
 <div class="sector-media"><video class="sector-vid" loop muted playsinline preload="none" poster="assets/images/space-smartfarm-v6.webp"><source src="assets/video/space/smartfarm-v6-av1.mp4" type='video/mp4; codecs="av01.0.04M.10"'><source src="assets/video/space/smartfarm-v6.mp4" type="video/mp4"><img src="assets/images/space-smartfarm-v6.webp" alt="환기창이 여닫히고 재배등 밝기가 바뀌는 유리 온실 연출 영상" loading="lazy"></video></div>
-<div class="sector-body"><p class="num">SPACE 05</p>
+<div class="sector-body">
+<p class="num">공간 05</p>
 <h3><a href="catalog-farm.html">스마트팜</a></h3>
-<p>생육 환경과 설비 데이터를 관찰하고 운영 기준을 확인합니다.</p>
-<span>환경 · 설비 · 원격 운영</span><b class="more" aria-hidden="true">카탈로그 보기 →</b></div>
+<p>온습도, 관수, 환기를 자리에 없을 때도 알고 싶을 때. 살피는 일과 움직이는 일을 나누어 봅니다.</p>
+<span class="sector-meta">환경 · 설비 · 원격 운영</span>
+<b class="more" aria-hidden="true">카탈로그 보기 →</b>
+</div>
 </article>
+</div>
+<div class="spaces-cta">
+<p>우리 공간이 어디에 가까운지 모르겠다면</p>
+<a class="btn secondary" href="#contact">공간 이야기부터 보내기</a>
 </div>
 </div>
 </section>
+
 <section class="section catalog" id="catalog">
 <div class="wrap">
 <div class="catalog-intro">
-<div>
-<p class="tag"><b>CATALOG /</b> LOCAL AI INSTALL</p>
+<div class="section-head">
+<p class="tag">로컬 AI</p>
 <h2>업무에 맞는 AI만,<br>고객 환경 안에 설치합니다.</h2>
-<p class="copy">Core Company는 하나의 거대 모델을 모든 업무에 적용하지 않습니다. 문서, 이미지, 음성, 자동화 업무에 맞는 로컬 AI 모듈을 고객의 인트라넷과 온프레미스 환경에 맞춰 구성합니다.</p>
-<div class="catalog-badges"><span>외부 API 전송 없이 구성</span><span>고객 환경 내 설치·운영</span><span>업무별 선택형 모듈</span></div>
+<p class="copy">문서 찾기, 그림 읽기, 회의 기록처럼 일마다 맞는 AI를 골라 회사 안 장비에 설치합니다.</p>
+<div class="catalog-badges"><span>외부 API 전송 없이 구성</span><span>회사 안 장비에 설치·운영</span><span>업무별 선택형 모듈</span></div>
 </div>
 <figure class="catalog-visual"><img src="assets/images/local-ai-catalog-hero-v5.webp" alt="상판 위에 놓인 흰 AI 기기에서 빛 선이 뻗고, 뒤로 제조 현장과 오피스가 보이는 연출 이미지" loading="lazy"></figure>
 </div>
-<p class="catalog-note">표기된 모델·도구는 설치 예시 또는 후보입니다. 최종 모델, 라이선스, 자원 구성은 고객 환경과 검증 범위를 확인한 뒤 확정합니다.<small class="pic-note">그림은 이해를 돕기 위한 연출이며 실제 기기와 다를 수 있습니다.</small></p>
+<p class="catalog-note">그림은 이해를 돕기 위한 연출이며 실제 기기와 다를 수 있습니다.</p>
 <div class="catalog-grid">
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-rag-v5.webp" alt="서류철에서 한 권이 뽑혀 있고, 근거 줄을 짚은 문서 옆에 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 01</span><span class="state base">기본 패키지</span></div><h3>사내 문서 지식 AI</h3><p class="stack">예시 구성 · Qwen2.5-7B + BGE-M3 + BGE reranker</p><p>작업표준서, 품질문서, 설비 매뉴얼, 사내 규정을 근거 문서와 함께 검색하고 답변합니다.</p><div class="catalog-tags"><span>문서 RAG</span><span>권한 기반 검색</span><span>근거 인용</span></div><div class="catalog-emphasis">가장 먼저 구축하는 사내 지식 검색 기반</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 01</span><span class="state base">기본 패키지</span></div>
+<h3>사내 문서 지식 AI</h3>
+<p>작업표준서, 품질문서, 설비 매뉴얼, 사내 규정을 RAG(회사 문서에서 근거를 찾아 답하기) 방식으로 검색하고 답변합니다.</p>
+</div>
 </article>
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-preprocess-v5.webp" alt="흐트러진 문서와 표, 도면, 문서 스캐너, 제목·표·문단으로 정리된 문서와 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 02</span><span class="state base">기본 패키지</span></div><h3>문서 전처리·지식화 AI</h3><p class="stack">예시 구성 · Docling + Marker</p><p>들여온 문서를 알맞은 크기로 나누고 원문과 이어, 바로 찾아 쓸 수 있는 사내 지식으로 정리합니다.</p><div class="catalog-tags"><span>PDF·DOCX 처리</span><span>변환 이력</span><span>원문 연결</span></div><div class="catalog-caution">HWP, 스캔 PDF, 표, 도면은 고객 문서 샘플 검증 후 적용 범위를 정합니다.</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 02</span><span class="state base">기본 패키지</span></div>
+<h3>문서 전처리·지식화 AI</h3>
+<p>들여온 문서를 알맞은 크기로 나누고 원문과 이어, 바로 찾아 쓸 수 있는 사내 지식으로 정리합니다.</p>
+</div>
 </article>
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-imagegen-v5.webp" alt="의자 시안이 선 그림, 모형, 완성 그림으로 나란히 서 있고 옆에 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 03</span><span class="state option">선택 확장</span></div><h3>온프레미스 이미지 생성 AI</h3><p class="stack">설치 후보 · FLUX.1 schnell</p><p>제안서 시안, 제품 콘셉트, 교육·홍보용 이미지를 고객 내부 환경에서 생성합니다.</p><div class="catalog-tags"><span>제안서 시각화</span><span>제품 콘셉트</span><span>교육·홍보 이미지</span></div><div class="catalog-caution">GPU 환경과 생성물 활용 정책을 확인한 뒤 구성합니다.</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 03</span><span class="state option">선택 확장</span></div>
+<h3>온프레미스 이미지 생성 AI</h3>
+<p>제안서 시안, 제품 콘셉트, 교육·홍보용 이미지를 온프레미스(회사 안에 설치) 환경에서 생성합니다.</p>
+</div>
 </article>
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-vision-v5.webp" alt="카메라 아래 놓인 부품과 같은 부품의 도면, 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 04</span><span class="state option">선택 확장</span></div><h3>이미지·문서 시각 이해 AI</h3><p class="stack">설치 후보 · Qwen2.5-VL 7B</p><p>현장 사진과 스캔 문서를 업무 문서와 연결해, 이미지 기반 검색과 설명 초안을 지원합니다.</p><div class="catalog-tags"><span>문서 이미지</span><span>현장 사진</span><span>사진으로 문서 찾기</span></div><div class="catalog-caution">품질검사나 안전판정을 자동으로 대체하지 않으며 담당자 검토를 보조합니다.</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 04</span><span class="state option">선택 확장</span></div>
+<h3>이미지·문서 시각 이해 AI</h3>
+<p>현장 사진과 스캔 문서를 업무 문서와 연결해, 이미지 기반 검색과 설명 초안을 지원합니다.</p>
+</div>
 </article>
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-voice-v5.webp" alt="회의용 마이크와 정리된 회의록, 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 05</span><span class="state option">선택 확장</span></div><h3>현장 음성 기록·회의록 AI</h3><p class="stack">예시 구성 · Whisper</p><p>회의와 현장 음성 기록을 텍스트로 정리해 문서 검색 체계와 연결합니다.</p><div class="catalog-tags"><span>음성 전사</span><span>회의록 초안</span><span>현장 기록</span></div><div class="catalog-caution">현장 용어와 소음 환경은 실제 샘플로 확인합니다.</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 05</span><span class="state option">선택 확장</span></div>
+<h3>현장 음성 기록·회의록 AI</h3>
+<p>회의와 현장 음성 기록을 텍스트로 정리해 문서 검색 체계와 연결합니다.</p>
+</div>
 </article>
 <article class="catalog-card">
 <div class="catalog-media"><img src="assets/images/local-ai-automation-v5.webp" alt="스크립트가 적힌 종이와 키보드, 색 서류함 세 칸, 흰 AI 기기가 놓인 연출 이미지" loading="lazy"></div>
-<div class="catalog-body"><div class="catalog-top"><span class="num">MODULE 06</span><span class="state option">선택 확장</span></div><h3>사내 개발·업무 자동화 AI</h3><p class="stack">설치 후보 · Qwen2.5-Coder-7B</p><p>내부 자동화 스크립트, 데이터 처리 로직, 코드 리뷰 초안을 개발팀 환경 안에서 지원합니다.</p><div class="catalog-tags"><span>코드 보조</span><span>스크립트 초안</span><span>업무 자동화</span></div><div class="catalog-caution">생성된 코드는 담당자 검토와 승인 후 적용합니다.</div></div>
+<div class="catalog-body">
+<div class="catalog-top"><span class="num">모듈 06</span><span class="state option">선택 확장</span></div>
+<h3>사내 개발·업무 자동화 AI</h3>
+<p>내부 자동화 스크립트, 데이터 처리 로직, 코드 리뷰 초안을 개발팀 환경 안에서 지원합니다.</p>
+</div>
 </article>
 </div>
-<div class="catalog-foundation"><h3>모든 AI 모듈은 고객 보안 기준 안에서 설치합니다.</h3><div class="foundation-grid"><div class="foundation-item"><b>01</b><strong>사전 반입</strong><p>설치 패키지와 모델 파일을 사전 검증 후 반입합니다.</p></div><div class="foundation-item"><b>02</b><strong>무결성 검증</strong><p>파일이 바뀌지 않았는지 보는 확인값(<span class="nobr">SHA-256</span>), 버전 목록, 포함된 소프트웨어 목록(SBOM)의 관리 범위를 정합니다.</p></div><div class="foundation-item"><b>03</b><strong>접근 통제</strong><p>관리자 권한 분리와 내부 API 접근 제어를 검토합니다.</p></div><div class="foundation-item"><b>04</b><strong>감사 로그</strong><p>운영 이력과 로그 보존 정책을 고객 기준에 맞춰 설정합니다.</p></div></div></div>
-<div class="catalog-flow"><div class="flow-item"><small>STEP 01</small><strong>문서 전처리</strong><p>고객 문서를 안전하게 정리합니다.</p></div><div class="flow-item"><small>STEP 02</small><strong>사내 문서 RAG</strong><p>검색·근거 답변 기반을 구축합니다.</p></div><div class="flow-item"><small>STEP 03</small><strong>선택 모듈 확장</strong><p>이미지·음성·자동화 기능을 추가 검토합니다.</p></div></div>
-<div class="catalog-cta"><div><h3>우리 업무에 필요한 AI부터 시작하세요.</h3><p>문서 유형, 사용자 수, 보안 환경, 이미지·음성 처리 필요 여부를 기준으로 설치 구성을 제안합니다.</p></div><div class="catalog-cta-actions"><a class="btn" href="#contact">로컬 AI 도입 상담</a><a class="btn secondary" href="#poc">문서 RAG PoC 보기</a></div></div>
+<div class="catalog-cta">
+<div>
+<h3>우리 업무에 필요한 AI부터 시작하세요.</h3>
+<p>모델 구성, 보안 기준, 도입 순서는 로컬 AI 상세 페이지에서 자세히 보실 수 있습니다.</p>
+</div>
+<div class="catalog-cta-actions">
+<a class="btn secondary" href="/catalog-local-ai">로컬 AI 구성 자세히 보기</a>
+<a class="btn" href="#contact">도입 진단 문의</a>
+<a class="btn secondary" href="#method">진행 방식 보기</a>
+</div>
+</div>
 </div>
 </section>
+
 <section class="section method" id="method">
 <div class="wrap">
-<div class="leadhead">
-<p class="tag">
-<b>03 /</b> Working method</p>
-<div>
+<div class="section-head">
+<p class="tag">진행 방식</p>
 <h2>공간을 이해하고,<br>작게 검증한 뒤 확장합니다.</h2>
-<p class="copy">제조만의 절차가 아닌, 모든 적용 공간에서 사용할 수 있는 통합 설계와 PM의 기본 흐름입니다.</p>
-</div>
+<p class="copy">어느 공간이든 같은 네 단계로 진행합니다. 단계마다 받는 것이 있습니다.</p>
 </div>
 <div class="steps">
 <article class="step">
-<span class="no">01 / DIAGNOSE</span>
+<span class="no">1단계 진단</span>
 <h3>공간 진단</h3>
 <p>운영 목적, 설비·기기, 데이터, 사용자와 책임 주체의 현재 상태를 확인합니다.</p>
-<div class="deliver">산출물: 현황 요약과 우선 과제</div>
+<div class="deliver">받는 것: 현황 요약과 우선 과제</div>
 </article>
 <article class="step">
-<span class="no">02 / PROVE</span>
+<span class="no">2단계 작은 검증</span>
 <h3>범위 제한 PoC</h3>
-<p>한 공정 또는 한 업무에 한정해 기간·데이터·기준·책임을 합의합니다.</p>
-<div class="deliver">산출물: PoC 범위와 성공 기준</div>
+<p>한 공정 또는 한 업무에 한정해 PoC(작은 범위로 먼저 해 보기) 기간·데이터·기준·책임을 합의합니다.</p>
+<div class="deliver">받는 것: PoC 범위와 성공 기준</div>
+<details class="poc-fold" id="poc">
+<summary>작은 검증(PoC) 기준 보기</summary>
+<div class="poc-fold-body">
+<dl class="poc-kpi">
+<div><dt>범위</dt><dd>대상 공간, 공정 또는 업무, 연결 데이터와 제외 범위를 문서화합니다.</dd></div>
+<div><dt>책임</dt><dd>고객과 수행 주체의 역할, 승인과 안전 책임을 사전에 검토합니다.</dd></div>
+<div><dt>성공 기준</dt><dd>생산성, 품질, 안전, 에너지, 서비스 운영 가운데 고객이 고른 기준을 비교합니다.</dd></div>
+<div><dt>결과</dt><dd>성과와 확장 여부는 PoC 종료 후 고객별 결과로 판단합니다.</dd></div>
+</dl>
+<p class="poc-callout">PoC 기간, 비용, 데이터 접근, 결과의 활용 범위는 공간 진단과 계약 협의 후 개별 확정합니다.</p>
+</div>
+</details>
 </article>
 <article class="step">
-<span class="no">03 / DESIGN</span>
+<span class="no">3단계 설계</span>
 <h3>통합 설계</h3>
 <p>AI, 센서, 자동화, 연동과 안전 기준을 공간 조건에 맞춰 설계합니다.</p>
-<div class="deliver">산출물: 아키텍처·역할·비용 검토안</div>
+<div class="deliver">받는 것: 구성·역할·비용 검토안</div>
 </article>
 <article class="step">
-<span class="no">04 / REVIEW</span>
+<span class="no">4단계 운영 검토</span>
 <h3>운영·확장 검토</h3>
 <p>검증 결과와 운영 부담을 비교하고 다음 범위와 교육 계획을 검토합니다.</p>
-<div class="deliver">산출물: 결과 검토와 다음 의사결정</div>
+<div class="deliver">받는 것: 결과 검토와 다음 의사결정</div>
 </article>
 </div>
 </div>
 </section>
+
 <section class="section dark" id="architecture">
-<div class="wrap arch">
-<div>
-<p class="tag">
-<b>04 /</b> OnPress OS & architecture</p>
-<h2>구성은 하나로 정하지 않고,<br>환경에 맞춰 선택합니다.</h2>
-<p class="copy">OnPress OS는 회사 안에 설치해 쓰는 온프레미스 AI입니다. 데이터 등급, 인터넷 연결, 사용량, 필요한 응답 시간, 운영 인력과 예산을 함께 검토해 온프레미스, 클라우드, 하이브리드 가운데 맞는 구성을 설계합니다.</p>
-</div>
-<div class="arch-diagram">
-<div class="arch-row">
-<div class="arch-card">
-<small>SOURCE</small>
-<strong>공간의 데이터와 신호</strong>
-</div>
-<div class="arch-arrow">→</div>
-<div class="arch-card">
-<small>CONTEXT</small>
-<strong>문서·설비·센서·업무 기록</strong>
-</div>
-</div>
-<div class="arch-rule">
-</div>
-<div class="arch-row">
-<div class="arch-card">
-<small>REASON</small>
-<strong>RAG: 최신 문서에서 근거 찾기</strong>
-</div>
-<div class="arch-arrow">→</div>
-<div class="arch-card">
-<small>FORMAT</small>
-<strong>파인튜닝: 답변 형식 맞추기</strong>
-</div>
-</div>
-<p class="arch-note">장비·전력·운영·유지보수 비용과 현장 적합성은 PoC와 견적으로 검토합니다. 특정 모델의 성능이나 비용 구조를 단정하지 않습니다.</p>
-</div>
-</div>
-</section>
-<section class="section" id="poc">
-<div class="wrap poc-grid">
-<div>
-<p class="tag">
-<b>05 /</b> PoC & decision</p>
-<h2>성과를 약속하기보다,<br>판단 기준을 먼저 만듭니다.</h2>
-<p class="copy">PoC는 한 공정 또는 한 업무에 한정합니다. 공간별로 다른 운영 목적을 기준선과 비교할 수 있도록 시작 전에 합의합니다.</p>
-<a class="btn" style="margin-top:30px" href="#contact">도입 진단 문의</a>
-</div>
-<div>
-<div class="kpi">
-<div>
-<strong>범위</strong>
-<p>대상 공간, 공정 또는 업무, 연결 데이터와 제외 범위를 문서화합니다.</p>
-</div>
-<div>
-<strong>책임</strong>
-<p>고객과 수행 주체의 역할, 승인과 안전 책임을 사전에 검토합니다.</p>
-</div>
-<div>
-<strong>성공 기준</strong>
-<p>생산성, 품질, 안전, 에너지, 서비스 운영 가운데 고객이 고른 기준을 비교합니다.</p>
-</div>
-<div>
-<strong>결과</strong>
-<p>성과와 확장 여부는 PoC 종료 후 고객별 결과로 판단합니다.</p>
-</div>
-</div>
-<p class="callout">PoC 기간, 비용, 데이터 접근, 결과의 활용 범위는 공간 진단과 계약 협의 후 개별 확정합니다.</p>
-</div>
-</div>
-</section>
-<section class="section">
 <div class="wrap">
-<div class="leadhead">
-<p class="tag">
-<b>06 /</b> Support &amp; contract</p>
-<div>
-<h2>지원사업과 계약도<br>투명하게 검토합니다.</h2>
+<div class="section-head">
+<p class="tag">구성 방식</p>
+<h2>구성은 하나로 정하지 않고,<br>환경에 맞춰 선택합니다.</h2>
+<p class="arch-sub">OnPress OS · 회사 안에 설치해 쓰는 온프레미스 AI 운영 구성</p>
+<p class="copy">데이터 등급, 인터넷 연결, 사용량, 필요한 응답 시간, 운영 인력과 예산을 함께 검토해 온프레미스(회사 안에 설치), 클라우드, 하이브리드 가운데 맞는 구성을 설계합니다.</p>
 </div>
+<div class="arch-flow">
+<article class="arch-step">
+<div class="arch-step-media"><img src="assets/images/catalog-manufacturing-card-1.webp" alt="현장 제어반에 연결된 설비와 센서 배선" loading="lazy"></div>
+<div class="arch-step-body">
+<span class="arch-step-label">1 · 현장 입력</span>
+<h3>공간의 기기와 문서</h3>
+<p>설비·센서 신호와 작업 문서, 업무 기록을 한곳으로 모읍니다.</p>
 </div>
-<div class="guardrails">
-<article class="guard">
-<p class="tag">Support program</p>
-<h3>도입의 전제가 아닌 보조 수단입니다.</h3>
-<p>공고마다 자격, 일정, 자부담, 공급기업 등록 여부, 인정되는 비용을 확인하고 고객 사업에 맞는지 검토합니다. 선정이나 지원 조건은 사전에 약속하지 않습니다.</p>
 </article>
-<article class="guard">
-<p class="tag">Contract structure</p>
-<h3>역할과 계약 범위를 분명히 합니다.</h3>
-<p>정보통신공사·건설공사 등이 필요한 범위는 적격 파트너와 고객 간 별도 계약이 필요할 수 있습니다. 법률·면허·계약 책임은 사전 검토합니다.</p>
+<div class="arch-arrow" aria-hidden="true">→</div>
+<article class="arch-step">
+<div class="arch-step-media"><img src="assets/images/local-ai-catalog-hero-v5.webp" alt="상판 위에 놓인 흰 AI 기기에서 빛 선이 뻗는 모습" loading="lazy"></div>
+<div class="arch-step-body">
+<span class="arch-step-label">2 · 회사 안 처리</span>
+<h3>회사 안 흰 AI 기기</h3>
+<p>외부로 내보내기 어려운 자료를 회사 안 장비에서 분석하고 정리합니다.</p>
+</div>
 </article>
+<div class="arch-arrow" aria-hidden="true">→</div>
+<article class="arch-step">
+<div class="arch-step-media"><img src="assets/images/catalog-office-v5.webp" alt="사무실 책상 모니터에 업무 문서와 검색 화면이 열린 모습" loading="lazy"></div>
+<div class="arch-step-body">
+<span class="arch-step-label">3 · 현장 활용</span>
+<h3>일하는 화면</h3>
+<p>근거 문서 찾기, 상태 확인, 업무 흐름 연동을 담당자 화면으로 전달합니다.</p>
+</div>
+</article>
+</div>
+<p class="arch-note">장비·전력·운영·유지보수 비용과 현장 적합성은 PoC(작은 범위로 먼저 해 보기)와 견적으로 검토합니다. 특정 모델의 성능이나 비용 구조를 단정하지 않습니다. 그림은 이해를 돕기 위한 연출이며 실제 기기와 다를 수 있습니다.</p>
+</div>
+</section>
+
+<section class="who" id="who" aria-labelledby="whoTitle">
+<div class="wrap who-grid">
+<div class="section-head">
+<p class="tag">진단과 설계</p>
+<h2 id="whoTitle">누가 진단하고<br>설계하나요</h2>
+</div>
+<div class="who-body">
+<p class="who-name">대표 김지용</p>
+<p>2015년 5월 코어컴퍼니를 열고 컴퓨터 유지보수 일을 해 왔습니다.</p>
+<p>지금은 AI와 센서, 네트워크를 한 공간 안에서 잇는 일을 진단하고 설계하며, 회사에서 쓰는 업무 프로그램도 직접 만듭니다.</p>
 </div>
 </div>
 </section>
+
 <section class="section" id="faq">
 <div class="wrap">
-<div class="leadhead">
-<p class="tag">
-<b>07 /</b> FAQ</p>
-<div>
+<div class="section-head">
+<p class="tag">자주 묻는 질문</p>
 <h2>도입 전에 확인할 질문</h2>
-</div>
 </div>
 <div class="faq">
 <details>
-<summary>어떤 공간에 적용할 수 있나요?</summary>
-<p>제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 등 공간별 조건과 운영 목적을 진단한 뒤 적합성을 검토합니다.</p>
+<summary>문의하면 언제 답을 받나요?</summary>
+<p>3일 안에 이메일로 답합니다. 상담은 무료입니다.</p>
 </details>
 <details>
-<summary>온프레미스와 클라우드는 어떻게 선택하나요?</summary>
-<p>데이터 등급, 인터넷 연결, 사용량, 필요한 응답 시간, 운영 인력과 예산을 함께 검토해 적합한 구성을 제안합니다.</p>
+<summary>전체 기간은 얼마나 걸리나요?</summary>
+<p>공간과 범위에 따라 다릅니다. 진단을 마치면 단계마다 일정을 적어 드립니다.</p>
+</details>
+<details>
+<summary>먼 지역도 되나요?</summary>
+<p>네, 문의하실 수 있습니다. 이메일로 먼저 상담하고, 방문이 필요한지는 함께 정합니다.</p>
+</details>
+<details>
+<summary>작은 곳도 되나요?</summary>
+<p>네, 됩니다. 작은 사업장이나 방 하나부터 시작할 수 있습니다.</p>
+</details>
+<details>
+<summary>인터넷 없이도 되나요?</summary>
+<p>외부 API 전송 없이 회사 안 장비에 로컬 AI를 설치·운영할 수 있습니다. 인터넷 연결, 데이터 등급, 사용량, 예산을 함께 검토해 온프레미스(회사 안에 설치)·클라우드·하이브리드 가운데 맞는 구성을 제안합니다.</p>
+</details>
+<details>
+<summary>어떤 공간에 적용할 수 있나요?</summary>
+<p>제조 현장, 스마트 오피스, 숙박·민박, 주거, 스마트팜 등 공간별 조건과 운영 목적을 진단한 뒤 적합성을 검토합니다.</p>
 </details>
 <details>
 <summary>비용은 어떻게 산정하나요?</summary>
@@ -534,18 +391,30 @@ h1{font-size:clamp(48px,5vw,68px)}
 <summary>데이터·개인정보·현장 안전은 어떻게 다루나요?</summary>
 <p>데이터 흐름과 접근 권한, 개인정보 처리 필요성, 현장 안전 책임을 PoC 범위와 계약 협의 단계에서 확인합니다.</p>
 </details>
+<details>
+<summary>지원사업으로 할 수 있나요?</summary>
+<p>지원사업은 도입의 전제가 아닌 보조 수단입니다. 공고마다 자격, 일정, 자부담, 공급기업 등록 여부, 인정되는 비용을 확인해 고객 사업에 맞는지 검토하며, 선정이나 지원 조건은 사전에 약속하지 않습니다.</p>
+</details>
+<details>
+<summary>공사가 필요하면 계약은 어떻게 하나요?</summary>
+<p>정보통신공사·건설공사 등이 필요한 범위는 적격 파트너와 고객 간 별도 계약이 필요할 수 있습니다. 역할과 법률·면허·계약 책임은 시작 전에 분명히 검토합니다.</p>
+</details>
 </div>
 </div>
 </section>
+
 <section class="section contact" id="contact">
 <div class="wrap contact-grid">
-<div>
-<p class="tag">
-<b>08 /</b> Space integration readiness</p>
+<div class="contact-head">
+<div class="section-head">
+<p class="tag">도입 진단 문의</p>
 <h2>공간의 AI 도입 진단을<br>시작해 보세요.</h2>
 <p class="copy">아래 자료가 있으면 공간과 운영 목적을 더 빠르게 이해할 수 있습니다.</p>
+</div>
+</div>
+<div class="contact-side">
 <div class="prepare">
-<strong>문의 전 준비 자료</strong>
+<strong>있으면 더 빨리 답할 수 있는 것 (없어도 됩니다)</strong>
 <ul>
 <li>우선 검토할 공간, 공정 또는 업무</li>
 <li>현재 사용 중인 설비·센서·업무 시스템</li>
@@ -553,37 +422,38 @@ h1{font-size:clamp(48px,5vw,68px)}
 <li>데이터 위치와 외부 전송 관련 제약</li>
 </ul>
 </div>
+<div class="contact-direct">
+<p>상담은 무료이고 이메일로 먼저 진행합니다. 3일 안에 답합니다.</p>
+<a href="mailto:kadones@naver.com">kadones@naver.com</a>
 </div>
-<form id="inquiryForm" method="POST" action="https://formsubmit.co/4e552d0f23a67f50a19913a1f19264da" accept-charset="UTF-8">  <input type="hidden" name="_subject" value="[Core Company] 공간 AI 도입 진단 문의">  <input type="hidden" name="_template" value="table">  <p hidden aria-hidden="true"><label>웹사이트 <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
+</div>
+<form id="inquiryForm" method="POST" action="https://formsubmit.co/4e552d0f23a67f50a19913a1f19264da" accept-charset="UTF-8">
+<input type="hidden" name="_subject" value="[Core Company] 공간 AI 도입 진단 문의">
+<input type="hidden" name="_template" value="table">
+<p hidden aria-hidden="true"><label>웹사이트 <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <div class="formrow">
-<label>회사명<input name="company" autocomplete="organization" required>
-</label>
-<label>이름 / 직책<input name="name_role" autocomplete="name" required>
-</label>
+<label>회사명<input name="company" autocomplete="organization" required></label>
+<label>이름<input name="name_role" autocomplete="name" required></label>
 </div>
-<label>연락 가능한 이메일<input type="email" name="email" autocomplete="email" required>
-</label>
-<label>우선 검토할 공간<select name="area" required>
+<label>연락 가능한 이메일<input type="email" name="email" autocomplete="email" required></label>
+<label>우선 검토할 공간 <span class="opt">(선택)</span><select name="area">
 <option value="">선택해 주세요</option>
-<option>제조 현장</option>
-<option>스마트 오피스</option>
-<option>숙박·민박</option>
-<option>주거</option>
-<option>스마트팜</option>
-<option>기타 공간</option>
-</select>
-</label>
-<label>공간 상황 또는 문의 내용<textarea name="message" rows="5" required placeholder="우선 검토할 공간·업무, 현재 설비·데이터 상태, 확인하고 싶은 운영 기준을 적어주세요.">
-</textarea>
-</label>
+<option value="제조 현장">제조 현장</option>
+<option value="스마트 오피스">스마트 오피스</option>
+<option value="숙박·민박">숙박·민박</option>
+<option value="주거">주거</option>
+<option value="스마트팜">스마트팜</option>
+<option value="기타 공간">기타 공간</option>
+</select></label>
+<label>공간 상황 또는 문의 내용 <span class="opt">(선택)</span><textarea name="message" rows="5" placeholder="우선 검토할 공간·업무, 현재 설비·데이터 상태, 확인하고 싶은 운영 기준을 적어주세요."></textarea></label>
 <label class="consent">
 <input type="checkbox" name="consent" required>
 <span>[필수] 개인정보 수집·이용에 동의합니다. <a href="privacy.html" target="_blank">개인정보처리방침</a>을 확인했습니다.</span>
 </label>
-<p class="formnote">수집 항목: 회사명, 이름·직책, 이메일, 우선 검토할 공간, 문의 내용 / 목적: 공간 AI 도입 진단 문의 접수·회신·상담 / 보유 기간: 문의 처리 완료 후 3년. 입력한 내용은 국외 서비스 FormSubmit을 거쳐 이메일로 전달됩니다. 동의하지 않으면 이 양식으로 접수할 수 없습니다.</p>
-<button class="btn" type="submit">도입 진단 문의</button>
-<p class="status" id="formStatus" aria-live="polite">
-</p>
+<p class="formnote">수집 항목: 회사명, 이름, 이메일(필수), 우선 검토할 공간, 문의 내용(선택) / 목적: 공간 AI 도입 진단 문의 접수·회신·상담 / 보유 기간: 문의 처리 완료 후 3년. 입력한 내용은 국외 서비스 FormSubmit을 거쳐 이메일로 전달됩니다. 필수 항목과 동의가 없으면 이 양식으로 접수할 수 없습니다.</p>
+<button class="btn submit-btn" type="submit">진단 문의 보내기</button>
+<p class="reply-note">3일 안에 적어 주신 이메일로 답합니다.</p>
+<p class="status" id="formStatus" aria-live="polite"></p>
 </form>
 </div>
 <div class="contact-band">
@@ -594,8 +464,10 @@ h1{font-size:clamp(48px,5vw,68px)}
 </div>
 </section>
 </main>
+
 <footer class="footer">
-<div class="wrap footin">
+<div class="wrap foot-grid">
+<div class="foot-col-brand">
 <div class="footbrand">
 <img src="assets/logo/logo_color.webp" alt="Core Company">
 <div>
@@ -603,16 +475,116 @@ h1{font-size:clamp(48px,5vw,68px)}
 <small>On-Premise AI, Rooted in Space.</small>
 </div>
 </div>
-<div class="footlinks">
-<a href="privacy.html">개인정보처리방침</a>
+<p class="foot-copy">© 2026 Core Company. All rights reserved.</p>
+</div>
+<div class="foot-col-links">
+<h2 class="foot-title">바로가기</h2>
+<nav class="foot-nav" aria-label="바닥 바로가기">
+<a href="#spaces">적용 공간</a>
+<a href="catalog-manufacturing.html">제조 현장</a>
+<a href="catalog-office.html">스마트 오피스</a>
+<a href="catalog-hospitality.html">숙박·민박</a>
+<a href="catalog-home.html">주거</a>
+<a href="catalog-farm.html">스마트팜</a>
+<a href="/catalog-local-ai">로컬 AI</a>
 <a href="https://corecompany.net/blog/">블로그</a>
 <a href="#contact">도입 진단 문의</a>
-<p>© 2026 Core Company. All rights reserved.</p>
+<a href="privacy.html">개인정보처리방침</a>
+</nav>
+</div>
+<div class="foot-col-info foot-info">
+<h2 class="foot-title">회사 정보</h2>
+<ul class="foot-info-list">
+<li>코어컴퍼니(Core Company) · 대표 김지용</li>
+<li>사업자등록번호 302-13-00056</li>
+<li>서울특별시 성북구 보국문로30길 15</li>
+<li><a href="mailto:kadones@naver.com">kadones@naver.com</a></li>
+</ul>
 </div>
 </div>
 </footer>
+
+<div class="mobile-cta-bar is-hidden" id="mobileCtaBar" aria-hidden="true">
+<a class="btn" href="#contact">도입 진단 문의</a>
+</div>
+
 <script src="assets/menu.js"></script>
+<script>
+/* 휴대폰 메뉴 단추 글자("☰ 메뉴" / "× 닫기") 동기화 — assets/menu.js는 '나' 담당이므로 첫 페이지에서만 보정 */
+(function(){
+  var header = document.getElementById('siteHeader');
+  var button = header && header.querySelector('.menu');
+  if (!header || !button) return;
+  function syncMenuText() {
+    var open = header.classList.contains('open');
+    button.textContent = open ? '× 닫기' : '☰ 메뉴';
+    document.dispatchEvent(new Event('menutoggle'));
+  }
+  syncMenuText();
+  if (window.MutationObserver) {
+    new MutationObserver(syncMenuText).observe(header, { attributes: true, attributeFilter: ['class'] });
+  }
+})();
+</script>
+<script>
+/* 13번: 주소에 ?area=manufacturing|office|hospitality|home|farm이 있으면 "우선 검토할 공간"을 미리 고른다 */
+(function(){
+  var areaMap = {
+    manufacturing: '제조 현장',
+    office: '스마트 오피스',
+    hospitality: '숙박·민박',
+    home: '주거',
+    farm: '스마트팜'
+  };
+  var params = new URLSearchParams(window.location.search);
+  var area = params.get('area');
+  var select = document.querySelector('#inquiryForm select[name="area"]');
+  if (select && area && areaMap[area]) {
+    select.value = areaMap[area];
+  }
+})();
+</script>
+<script>
+/* 7번: 900px 이하 화면 아래 고정 띠 — 첫 화면 단추가 보일 때와 문의 절이 화면에 있을 때, 메뉴·영상창이 열렸을 때는 숨김 */
+(function(){
+  var bar = document.getElementById('mobileCtaBar');
+  var heroCta = document.getElementById('heroCta');
+  var contact = document.getElementById('contact');
+  var header = document.getElementById('siteHeader');
+  if (!bar || !heroCta || !contact || !window.IntersectionObserver) return;
+  var heroSeen = true;
+  var contactSeen = false;
+  var footerSeen = false;
+  var footer = document.querySelector('footer.footer');
+  function syncBar() {
+    var modal = document.getElementById('introVideoModal');
+    var menuOpen = Boolean(header && header.classList.contains('open'));
+    var modalOpen = Boolean(modal && modal.open);
+    var hide = Boolean(heroSeen || contactSeen || footerSeen || menuOpen || modalOpen);
+    bar.classList.toggle('is-hidden', hide);
+    bar.setAttribute('aria-hidden', String(hide));
+  }
+  new IntersectionObserver(function(es){
+    heroSeen = es[es.length - 1].isIntersecting;
+    syncBar();
+  }, { threshold: 0 }).observe(heroCta);
+  new IntersectionObserver(function(es){
+    contactSeen = es[es.length - 1].isIntersecting;
+    syncBar();
+  }, { threshold: 0 }).observe(contact);
+  if (footer) {
+    new IntersectionObserver(function(es){
+      footerSeen = es[es.length - 1].isIntersecting;
+      syncBar();
+    }, { threshold: 0 }).observe(footer);
+  }
+  document.addEventListener('menutoggle', syncBar);
+  document.addEventListener('admodal', syncBar);
+  syncBar();
+})();
+</script>
 <script>document.getElementById('inquiryForm').addEventListener('submit',function(){document.getElementById('formStatus').textContent='문의가 전송 중입니다.'});</script>
+
 <!-- 회사소개 영상 창
      data-mux-id    : Mux 재생 번호(Playback ID). 가입한 뒤 여기 하나만 채운다.
      data-backup    : 예비 파일을 쓰면 on, 안 쓰면 off. Mux가 막히면 이 파일로 넘어간다.
@@ -669,7 +641,6 @@ h1{font-size:clamp(48px,5vw,68px)}
     if(document.fullscreenElement)document.exitFullscreen();
     if(video.webkitDisplayingFullscreen)video.webkitExitFullscreen();
   }
-  /* 영상 하나를 Mux로 틀고, 안 되면 예비 파일로 넘어간다. show는 'loading'과 'failed', note는 짧은 안내 */
   function player(video,show,note){
     var queue=[],hls=null,timer=0,turn=0;
     function unload(){
@@ -677,7 +648,6 @@ h1{font-size:clamp(48px,5vw,68px)}
       if(hls){hls.destroy();hls=null}
       video.pause();video.removeAttribute('src');video.load();
     }
-    /* 15초 동안 화면이 나오지 않으면 다음 방법으로 넘어간다. */
     function watch(){clearTimeout(timer);timer=setTimeout(function(){next(video.currentTime)},WAIT)}
     function calm(){clearTimeout(timer)}
     function begin(){
@@ -705,7 +675,6 @@ h1{font-size:clamp(48px,5vw,68px)}
     function playBackup(at,mine){direct(set.backupSrc,at,mine)}
     function playMux(at,mine){
       var src='https://stream.mux.com/'+set.muxId+'.m3u8',native=video.canPlayType(HLS);
-      /* 사파리와 아이폰은 그대로 재생한다. 나머지는 hls.js를 이때 받는다. */
       if(native&&window.WebKitPlaybackTargetAvailabilityEvent){direct(src,at,mine);return}
       load().then(function(Hls){
         if(mine!==turn)return;
@@ -726,7 +695,6 @@ h1{font-size:clamp(48px,5vw,68px)}
     return {begin:begin,unload:unload};
   }
 
-  /* 첫 페이지 광고 자리: 누르면 그 자리에서 재생. 끝나면 정지 그림으로, 화면 밖이거나 창이 열리면 멈춘다. 도는 동안 다른 영상은 멈춘다 */
   (function(){
     var box=document.querySelector('.film-box');if(!box)return;
     var video=box.querySelector('video'),button=box.querySelector('.film-play'),status=document.querySelector('.film-status'),out=false;
@@ -751,7 +719,6 @@ h1{font-size:clamp(48px,5vw,68px)}
     },{rootMargin:'-76px 0px 0px 0px'}).observe(box);
   })();
 
-  /* 영상 창 */
   if(!trigger)return;
   if(!modal.showModal){trigger.hidden=true;return}
   var video=document.getElementById('introVideo'),body=modal.querySelector('.video-modal-body'),
@@ -782,12 +749,12 @@ h1{font-size:clamp(48px,5vw,68px)}
 <script>
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var cards = document.querySelectorAll('.sector, .catalog-card, .arch-card, .step, .node');
+  var cards = document.querySelectorAll('.needs-card, .sector, .catalog-card, .step, .arch-step');
   cards.forEach(function(c){ c.classList.add('rv'); });
   if (reduce || !('IntersectionObserver' in window)) { cards.forEach(function(c){ c.classList.add('in'); }); return; }
   var io = new IntersectionObserver(function(es){
     es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
+  }, { threshold: 0.1, rootMargin: '0px 0px -4% 0px' });
   cards.forEach(function(c){ io.observe(c); });
 })();
 </script>
@@ -843,7 +810,6 @@ h1{font-size:clamp(48px,5vw,68px)}
     var show=function(){if(!v.paused)v.classList.add('on')};
     if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(show);else show();
   });
-  /* AV1을 틀다 멈추면 H.264로 한 번 더 */
   v.addEventListener('error',function(){v.classList.remove('on');if(plain)return off();plain=true;v.src=mp4;sync()});
   document.addEventListener('visibilitychange',sync);
   document.addEventListener('admodal',sync);
@@ -854,4 +820,3 @@ h1{font-size:clamp(48px,5vw,68px)}
 </script>
 </body>
 </html>
-
