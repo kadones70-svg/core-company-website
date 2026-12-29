@@ -6,6 +6,10 @@
 }
 /* 낱말 중간에서 줄이 끊기지 않게 한다 */
 body{word-break:keep-all;overflow-wrap:break-word}
+/* 제목 안 가운뎃점(·) 균일 간격: 텍스트·낭독·복사는 그대로 두고 시각적 폭과 위치만 em으로 고정 */
+.mdot{display:inline-flex;align-items:center;justify-content:center;position:relative;width:.42em;margin-left:.02em;letter-spacing:0;color:inherit;-webkit-text-fill-color:transparent;vertical-align:baseline}
+.mdot::before{content:"";position:absolute;left:50%;top:50%;width:.13em;height:.13em;border-radius:50%;background:currentColor;transform:translate(-50%,-44%)}
+@media (forced-colors:active){.mdot{-webkit-text-fill-color:CanvasText}.mdot::before{display:none}}
 /* 키보드 초점 표시 */
 :is(a,button,summary):focus-visible{outline:3px solid var(--blue,#1E56C8);outline-offset:3px}
 /* 이름표와 바로 아래 제목 사이 */

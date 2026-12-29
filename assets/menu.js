@@ -25,10 +25,10 @@
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&header.classList.contains('open')){set(false);button.focus()}});
   }
 
-  // 900px 이하 화면 아래 고정 단추 띠: 첫 화면 단추·문의 절·하단 CTA가 보일 때는 숨긴다.
+  // 900px 이하 화면 아래 고정 단추 띠: 첫 화면 단추·문의 절·하단 CTA·바닥이 보일 때는 숨긴다.
   if(bar){
     document.body.classList.add('has-mobile-cta');
-    hideTargets=[].slice.call(document.querySelectorAll('.hero .btn, #contact, .cta, .notfound .actions'));
+    hideTargets=[].slice.call(document.querySelectorAll('.hero .btn, #contact, .cta, .notfound .actions, footer'));
     if(hideTargets.length&&'IntersectionObserver' in window){
       var visible=new Set();
       var io=new IntersectionObserver(function(entries){
@@ -38,7 +38,7 @@
         });
         hiddenByTarget=visible.size>0;
         syncBar();
-      },{threshold:0.05});
+      },{threshold:0});
       hideTargets.forEach(function(el){io.observe(el)});
     }
   }

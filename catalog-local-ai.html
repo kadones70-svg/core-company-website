@@ -83,7 +83,7 @@
 <article class="card">
 <div class="card-media"><img class="catalog-card-visual" src="assets/images/local-ai-preprocess-v5.webp" alt="흐트러진 문서와 표, 도면, 문서 스캐너, 제목·표·문단으로 정리된 문서와 흰 AI 기기가 놓인 연출 이미지" width="760" height="428" loading="lazy"></div>
 <div class="local-top"><span class="state">모듈 02</span><span class="local-badge base">기본 패키지</span></div>
-<h3>문서 전처리·지식화 AI</h3>
+<h3>문서 전처리<span class="mdot">·</span>지식화 AI</h3>
 <p class="local-stack">예시 구성 · Docling + Marker</p>
 <p>들여온 문서를 알맞은 크기로 나누고 원문과 이어, 바로 찾아 쓸 수 있는 사내 지식으로 정리합니다.</p>
 <div class="local-tags"><span>PDF·DOCX 처리</span><span>변환 이력</span><span>원문 연결</span></div>
@@ -94,14 +94,14 @@
 <div class="local-top"><span class="state">모듈 03</span><span class="local-badge option">선택 확장</span></div>
 <h3>온프레미스 이미지 생성 AI</h3>
 <p class="local-stack">설치 후보 · FLUX.1 schnell</p>
-<p>제안서 시안, 제품 콘셉트, 교육·홍보용 이미지를 고객 내부 환경(온프레미스)에서 생성합니다.</p>
+<p>제안서 시안, 제품 콘셉트, 교육·홍보용 이미지를 온프레미스 환경에서 생성합니다.</p>
 <div class="local-tags"><span>제안서 시각화</span><span>제품 콘셉트</span><span>교육·홍보 이미지</span></div>
 <div class="local-caution">GPU(그래픽 처리 장치) 환경과 생성물 활용 정책을 확인한 뒤 구성합니다.</div>
 </article>
 <article class="card">
 <div class="card-media"><img class="catalog-card-visual" src="assets/images/local-ai-vision-v5.webp" alt="카메라 아래 놓인 부품과 같은 부품의 도면, 흰 AI 기기가 놓인 연출 이미지" width="760" height="428" loading="lazy"></div>
 <div class="local-top"><span class="state">모듈 04</span><span class="local-badge option">선택 확장</span></div>
-<h3>이미지·문서 시각 이해 AI</h3>
+<h3>이미지<span class="mdot">·</span>문서 시각 이해 AI</h3>
 <p class="local-stack">설치 후보 · Qwen2.5-VL 7B</p>
 <p>현장 사진과 스캔 문서를 업무 문서와 연결해, 이미지 기반 검색과 설명 초안을 지원합니다.</p>
 <div class="local-tags"><span>문서 이미지</span><span>현장 사진</span><span>사진으로 문서 찾기</span></div>
@@ -110,7 +110,7 @@
 <article class="card">
 <div class="card-media"><img class="catalog-card-visual" src="assets/images/local-ai-voice-v5.webp" alt="회의용 마이크와 정리된 회의록, 흰 AI 기기가 놓인 연출 이미지" width="760" height="428" loading="lazy"></div>
 <div class="local-top"><span class="state">모듈 05</span><span class="local-badge option">선택 확장</span></div>
-<h3>현장 음성 기록·회의록 AI</h3>
+<h3>현장 음성 기록<span class="mdot">·</span>회의록 AI</h3>
 <p class="local-stack">예시 구성 · Whisper</p>
 <p>회의와 현장 음성 기록을 텍스트로 정리해 문서 검색 체계와 연결합니다.</p>
 <div class="local-tags"><span>음성 전사</span><span>회의록 초안</span><span>현장 기록</span></div>
@@ -119,7 +119,7 @@
 <article class="card">
 <div class="card-media"><img class="catalog-card-visual" src="assets/images/local-ai-automation-v5.webp" alt="스크립트가 적힌 종이와 키보드, 색 서류함 세 칸, 흰 AI 기기가 놓인 연출 이미지" width="760" height="428" loading="lazy"></div>
 <div class="local-top"><span class="state">모듈 06</span><span class="local-badge option">선택 확장</span></div>
-<h3>사내 개발·업무 자동화 AI</h3>
+<h3>사내 개발<span class="mdot">·</span>업무 자동화 AI</h3>
 <p class="local-stack">설치 후보 · Qwen2.5-Coder-7B</p>
 <p>내부 자동화 스크립트, 데이터 처리 로직, 코드 리뷰 초안을 개발팀 환경 안에서 지원합니다.</p>
 <div class="local-tags"><span>코드 보조</span><span>스크립트 초안</span><span>업무 자동화</span></div>
@@ -143,7 +143,7 @@
 <div class="foundation-item">
 <b>03</b>
 <strong>접근 통제</strong>
-<p>관리자 권한 분리와 내부 API(내부 프로그램 연결 통로) 접근 제어를 검토합니다.</p>
+<p>관리자 권한 분리와 내부 API 접근 제어를 검토합니다.</p>
 </div>
 <div class="foundation-item">
 <b>04</b>
@@ -182,15 +182,9 @@
 <h2>로컬 AI 도입 전 살펴볼 블로그 글</h2>
 <div class="blog-grid">
 <article class="blog-card">
-<span class="blog-cat">문서·데이터 AI</span>
-<h3><a href="/blog/articles/rag-document-cleanup/">RAG가 오답을 말하는 건 모델 때문이 아니라 문서부터입니다</a></h3>
-<p>정본 표시·적용일·담당자를 문서에 붙이는 정리 순서</p>
-<span class="blog-more" aria-hidden="true">글 읽기 →</span>
-</article>
-<article class="blog-card">
-<span class="blog-cat">AI 인프라·보안</span>
-<h3><a href="/blog/articles/model-file-supply-chain/">내려받은 모델 파일, 출처·해시·라이선스를 확인하셨나요</a></h3>
-<p>공식 출처·버전·해시·라이선스·파생파일 계보 검사</p>
+<span class="blog-cat">AI 도입·비용</span>
+<h3><a href="/blog/articles/company-docs-to-customer-chatbot-8-steps/">회사 문서를 고객 안내 챗봇으로 바꾸는 8단계</a></h3>
+<p>문서 정리, RAG 검색, 로컬 LLM, 서버 연동, 평가·튜닝으로 자동 안내 챗봇 구축 8단계</p>
 <span class="blog-more" aria-hidden="true">글 읽기 →</span>
 </article>
 </div>
@@ -234,12 +228,12 @@
 <h2 class="footer-col-title">바로가기</h2>
 <ul class="foot-nav-list">
 <li><a href="index.html#spaces">적용 공간</a></li>
-<li><a href="catalog-local-ai.html">로컬 AI</a></li>
 <li><a href="catalog-manufacturing.html">제조 현장</a></li>
 <li><a href="catalog-office.html">스마트 오피스</a></li>
 <li><a href="catalog-hospitality.html">숙박·민박</a></li>
 <li><a href="catalog-home.html">주거</a></li>
 <li><a href="catalog-farm.html">스마트팜</a></li>
+<li><a href="catalog-local-ai.html">로컬 AI</a></li>
 <li><a href="/blog/">블로그</a></li>
 <li><a href="index.html#contact">도입 진단 문의</a></li>
 <li><a href="privacy.html">개인정보처리방침</a></li>
