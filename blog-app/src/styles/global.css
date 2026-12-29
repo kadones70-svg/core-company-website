@@ -425,7 +425,7 @@
   --color-neutral-cat: #4A443D;
   --color-code-background: #23211F;
   --font-sans: "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", Arial, sans-serif;
-  --font-display: 'Cafe24 Ssurround', 'Noto Sans KR', 'Apple SD Gothic Neo', sans-serif;
+  --font-display: var(--font-sans);
   --font-mono: "DM Mono", "SFMono-Regular", Consolas, "Liberation Mono", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", monospace;
   --container: 75rem;
   --content: 45rem;
@@ -525,9 +525,9 @@ h2,
 h3,
 h4 {
   font-family: var(--title-font, var(--font-display));
-  font-weight: normal;
-  line-height: 1.2;
-  letter-spacing: -0.01em;
+  font-weight: 700;
+  line-height: 1.28;
+  letter-spacing: -0.02em;
   text-wrap: balance;
   word-break: keep-all;
   overflow-wrap: anywhere;
@@ -1010,7 +1010,8 @@ h4 {
 .contact-cta h2 {
   margin-bottom: 0.75rem;
   font-size: clamp(1.75rem, 3.4vw, 2.75rem);
-  line-height: 1.25;
+  line-height: 1.28;
+  letter-spacing: -0.035em;
 }
 
 .contact-cta p:last-child {
@@ -1378,6 +1379,10 @@ h4 {
   .contact-cta__inner {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .contact-cta h2 {
+    letter-spacing: -0.02em;
   }
 
   .contact-cta .button {
