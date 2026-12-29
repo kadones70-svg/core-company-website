@@ -5,6 +5,7 @@
 // Cloudflare 설정: Build output directory = dist
 import { cpSync, rmSync, mkdirSync, existsSync, readdirSync, statSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { SHOW_PRICES, withPrices, leakedPrice } from './catalog-prices.mjs';
 
@@ -27,12 +28,21 @@ mkdirSync(out, { recursive: true });
 const cleanLinks = (html) =>
   html.replace(/href="(?:\.?\/)?([\w-]+)\.html(\?[^"#]*)?(#[\w-]*)?"/g, (all, page, query = '', hash = '') => `href="/${page === 'index' ? '' : page}${query}${hash}"`);
 
+// css와 js 주소 뒤에 내용으로 만든 짧은 값(?v=...)을 붙인다.
+// 전에 다녀간 브라우저가 옛 파일을 최대 4시간 들고 있어, 새 판을 올리면 모양과 기능이 섞여 보이는 것을 막는다.
+const versioned = (html) =>
+  html.replace(/((?:href|src)=")(\/?assets\/[^"?#]+\.(?:css|js))"/g, (all, head, path) => {
+    const file = join(root, path);
+    if (!existsSync(file)) return all;
+    return `${head}${path}?v=${createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 10)}"`;
+  });
+
 // 2) 홈페이지 정적자산: 루트의 *.html 전부 + assets/ 디렉터리
 let copied = [];
 for (const name of readdirSync(root)) {
   const src = join(root, name);
   if (name.endsWith('.html') && statSync(src).isFile()) {
-    writeFileSync(join(out, name), cleanLinks(withPrices(name, readFileSync(src, 'utf8'))));
+    writeFileSync(join(out, name), versioned(cleanLinks(withPrices(name, readFileSync(src, 'utf8')))));
     copied.push(name);
   }
 }
