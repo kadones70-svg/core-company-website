@@ -39,7 +39,7 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags))].slice(0, 12);
   .archive-banner { margin: 20px 0 0; aspect-ratio: 16 / 7; border-radius: var(--radius-card); overflow: hidden; background: #EAE6DF; }
   .archive-banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .archive-index { margin: 36px 0 12px; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
-  .archive-header h1 { margin: 0; font-size: 3rem; line-height: 1.18; letter-spacing: -0.02em; }
+  .archive-header h1 { margin: 0; font-size: 3rem; line-height: 1.22; letter-spacing: -0.035em; }
   .archive-header > p:not(.archive-index) { max-width: 720px; margin: 20px 0 30px; font-size: 1.125rem; line-height: 1.75; color: var(--color-muted); }
   .archive-header dl { display: flex; flex-wrap: wrap; gap: 16px 36px; margin: 0; font-size: 0.875rem; }
   .archive-header dl div { display: flex; gap: 8px; }
@@ -48,19 +48,19 @@ const tags = [...new Set(posts.flatMap((post) => post.data.tags))].slice(0, 12);
   .archive-body { padding-top: 68px; padding-bottom: 96px; }
   .archive-heading { display: flex; justify-content: space-between; align-items: end; gap: 30px; margin-bottom: 32px; }
   .archive-heading p { margin: 0; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
-  .archive-heading h2 { margin: 10px 0 0; font-size: 2.75rem; line-height: 1.25; }
+  .archive-heading h2 { margin: 10px 0 0; font-size: 2.75rem; line-height: 1.28; letter-spacing: -0.035em; }
   .archive-heading nav { display: flex; flex-wrap: wrap; justify-content: end; gap: 8px; }
   .archive-heading nav a { display: inline-flex; min-height: 44px; align-items: center; padding: 0 14px; border: 1px solid var(--color-border); border-radius: 999px; background: var(--color-surface); color: var(--color-blue); font-size: 0.875rem; text-decoration: none; }
   @media (max-width: 1000px) {
     .archive-heading { align-items: start; flex-direction: column; }
     .archive-heading nav { justify-content: start; }
-    .archive-heading h2 { font-size: 2.125rem; }
+    .archive-heading h2 { font-size: 2.125rem; letter-spacing: -0.02em; }
   }
   @media (max-width: 700px) {
     .archive-header { padding-top: 12px; padding-bottom: 44px; }
     .archive-index { margin-top: 24px; }
     .archive-banner { aspect-ratio: 16 / 9; }
-    .archive-header h1 { font-size: 1.875rem; }
+    .archive-header h1 { font-size: 1.875rem; letter-spacing: -0.02em; }
     .archive-heading h2 { font-size: 1.75rem; }
   }
 </style>

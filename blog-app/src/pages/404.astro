@@ -16,7 +16,7 @@ import { withBase } from '@/lib/paths';
   .not-found { display: grid; grid-template-columns: .7fr 1.3fr; gap: 50px 90px; padding-top: clamp(70px, 10vw, 140px); padding-bottom: 110px; }
   .not-found__code { font: 700 clamp(7rem, 15vw, 13rem)/.8 var(--font-mono); letter-spacing: -.08em; color: transparent; -webkit-text-stroke: 2px var(--color-border); }
   .not-found__copy > p { margin: 0 0 14px; font: 700 0.8125rem/1.4 var(--font-sans); letter-spacing: 0.02em; color: var(--color-orange-accessible); }
-  .not-found h1 { margin: 0 0 20px; font-size: 3rem; line-height: 1.18; letter-spacing: -0.02em; }
+  .not-found h1 { margin: 0 0 20px; font-size: 3rem; line-height: 1.22; letter-spacing: -0.035em; }
   .not-found__copy > span { display: block; color: var(--color-muted); }
   .not-found__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 34px; }
   .not-found nav { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 40px; border-top: 1px solid var(--color-ink); }
@@ -24,5 +24,5 @@ import { withBase } from '@/lib/paths';
   .not-found nav a:nth-child(3n) { border-right: 0; }
   .not-found nav b { color: var(--color-blue); }
   @media (max-width: 800px) { .not-found { grid-template-columns: 1fr; } .not-found nav { grid-column: 1; grid-template-columns: 1fr 1fr; } .not-found nav a:nth-child(3n) { border-right: 1px solid var(--color-border); } .not-found nav a:nth-child(2n) { border-right: 0; } }
-  @media (max-width: 560px) { .not-found__code { font-size: 7rem; } .not-found h1 { font-size: 1.875rem; } .not-found h1 br { display: none; } .not-found nav { grid-template-columns: 1fr; } .not-found nav a { border-right: 0 !important; } }
+  @media (max-width: 560px) { .not-found__code { font-size: 7rem; } .not-found h1 { font-size: 1.875rem; letter-spacing: -0.02em; } .not-found h1 br { display: none; } .not-found nav { grid-template-columns: 1fr; } .not-found nav a { border-right: 0 !important; } }
 </style>
